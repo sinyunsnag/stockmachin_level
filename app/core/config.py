@@ -8,6 +8,10 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class RiskConfig(BaseModel):
     max_order_notional_ratio: float = Field(default=0.1, gt=0, le=1)
     daily_loss_limit_ratio: float = Field(default=0.03, gt=0, le=1)
+    weekly_loss_limit_ratio: float = Field(default=0.08, gt=0, le=1)
+    per_trade_risk_ratio: float = Field(default=0.015, gt=0, le=0.1)
+    max_concurrent_positions: int = Field(default=2, ge=1, le=20)
+    max_leverage: float = Field(default=3.0, ge=1.0, le=10.0)
     stop_loss_ratio: float = Field(default=0.02, gt=0, le=1)
     take_profit_ratio: float = Field(default=0.05, gt=0, le=1)
 
@@ -33,6 +37,24 @@ class MarketRegimeConfig(BaseModel):
     min_avg_return_ratio: float = Field(default=0.0, ge=-1.0, le=1.0)
     min_symbol_return_ratio: float = Field(default=0.01, ge=-1.0, le=2.0)
     top_symbols_per_market: int = Field(default=5, ge=1, le=100)
+
+
+class CoinSwingConfig(BaseModel):
+    enabled: bool = True
+    trend_ema_fast_window: int = Field(default=20, ge=5, le=200)
+    trend_ema_slow_window: int = Field(default=60, ge=20, le=400)
+    intraday_ema_window: int = Field(default=20, ge=5, le=100)
+    atr_window: int = Field(default=14, ge=5, le=100)
+    atr_stop_multiple: float = Field(default=1.3, ge=0.5, le=5.0)
+    pullback_atr_multiple: float = Field(default=0.7, ge=0.1, le=3.0)
+    volume_window: int = Field(default=20, ge=5, le=100)
+    min_volume_ratio: float = Field(default=1.1, ge=0.5, le=5.0)
+    min_setup_score: float = Field(default=0.7, ge=0.0, le=1.0)
+    min_expected_to_fee_multiple: float = Field(default=4.0, ge=1.0, le=10.0)
+    reentry_cooldown_bars: int = Field(default=2, ge=0, le=48)
+    bars_per_day: int = Field(default=6, ge=1, le=24)
+    assumed_risk_reward_ratio: float = Field(default=2.0, ge=0.5, le=10.0)
+    backtest_lookback_bars: int = Field(default=260, ge=100, le=1000)
 
 
 class SchedulerConfig(BaseModel):
@@ -104,9 +126,13 @@ class AppSettings(BaseSettings):
     coin_buy_volume: float = Field(default=0.0001, gt=0.0)
     coin_sell_volume: float = Field(default=0.0001, gt=0.0)
     stock_order_notional_ratio: float = Field(default=0.02, gt=0.0, le=0.2)
+    coin_taker_fee_ratio: float = Field(default=0.0005, ge=0.0, le=0.01)
+    coin_slippage_ratio: float = Field(default=0.0005, ge=0.0, le=0.02)
+    coin_default_leverage: float = Field(default=2.0, ge=1.0, le=5.0)
 
     short_term: ShortTermStrategyConfig = ShortTermStrategyConfig()
     long_term: LongTermStrategyConfig = LongTermStrategyConfig()
+    coin_swing: CoinSwingConfig = CoinSwingConfig()
     market_regime: MarketRegimeConfig = MarketRegimeConfig()
     risk: RiskConfig = RiskConfig()
     scheduler: SchedulerConfig = SchedulerConfig()

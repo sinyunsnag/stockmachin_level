@@ -68,6 +68,7 @@ class Position(BaseModel):
 class PortfolioSnapshot(BaseModel):
     total_equity: float = Field(ge=0)
     daily_pnl_ratio: float = 0.0
+    weekly_pnl_ratio: float = 0.0
     positions: list[Position] = Field(default_factory=list)
 
 

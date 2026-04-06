@@ -47,6 +47,10 @@ class BacktestResultItem(BaseModel):
     total_return_ratio: float
     max_drawdown_ratio: float
     win_rate_ratio: float
+    trade_count: int = 0
+    avg_r_multiple: float = 0.0
+    expectancy_ratio: float = 0.0
+    recommended_trades_per_week: str = "1-3"
 
 
 class BacktestResponse(BaseModel):

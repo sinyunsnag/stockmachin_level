@@ -1,5 +1,6 @@
 from app.core.config import AppSettings
 from app.models.enums import HorizonType, MarketType, SignalAction
+from app.models.market import PriceBar
 from app.models.strategy import StrategySignal
 from app.utils.indicators import momentum, moving_average
 
@@ -8,7 +9,13 @@ class UsShortTermStrategy:
     market = MarketType.US_STOCK
     horizon = HorizonType.SHORT_TERM
 
-    def generate_signal(self, symbol: str, prices: list[float], settings: AppSettings) -> StrategySignal:
+    def generate_signal(
+        self,
+        symbol: str,
+        prices: list[float],
+        settings: AppSettings,
+        bars: list[PriceBar] | None = None,
+    ) -> StrategySignal:
         short_ma = moving_average(prices, settings.short_term.short_ma_window)
         long_ma = moving_average(prices, settings.short_term.long_ma_window)
         mom = momentum(prices, settings.short_term.momentum_window)

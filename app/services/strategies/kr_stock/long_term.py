@@ -1,5 +1,6 @@
 from app.core.config import AppSettings
 from app.models.enums import HorizonType, MarketType, SignalAction
+from app.models.market import PriceBar
 from app.models.strategy import StrategySignal
 from app.utils.indicators import moving_average, volatility
 
@@ -8,7 +9,13 @@ class KrLongTermStrategy:
     market = MarketType.KR_STOCK
     horizon = HorizonType.LONG_TERM
 
-    def generate_signal(self, symbol: str, prices: list[float], settings: AppSettings) -> StrategySignal:
+    def generate_signal(
+        self,
+        symbol: str,
+        prices: list[float],
+        settings: AppSettings,
+        bars: list[PriceBar] | None = None,
+    ) -> StrategySignal:
         trend_ma = moving_average(prices, settings.long_term.trend_window)
         current = prices[-1] if prices else 0.0
         vol = volatility(prices[-20:]) if len(prices) >= 20 else volatility(prices)

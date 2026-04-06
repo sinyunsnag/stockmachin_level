@@ -1,5 +1,6 @@
 from app.core.config import AppSettings
 from app.models.enums import HorizonType, MarketType, SignalAction
+from app.models.market import PriceBar
 from app.models.strategy import StrategySignal
 from app.utils.indicators import moving_average, volatility
 
@@ -8,7 +9,13 @@ class CoinLongTermStrategy:
     market = MarketType.COIN
     horizon = HorizonType.LONG_TERM
 
-    def generate_signal(self, symbol: str, prices: list[float], settings: AppSettings) -> StrategySignal:
+    def generate_signal(
+        self,
+        symbol: str,
+        prices: list[float],
+        settings: AppSettings,
+        bars: list[PriceBar] | None = None,
+    ) -> StrategySignal:
         if not settings.coin_enabled:
             return StrategySignal(
                 strategy_key="COIN_LONG_TERM_DISABLED",

@@ -68,6 +68,62 @@ def test_risk_guard_accepts_coin_quote_amount(risk_service: RiskService) -> None
     assert risk_service.validate_order(order, portfolio, last_price=0) is True
 
 
+def test_risk_guard_blocks_weekly_loss_limit(risk_service: RiskService) -> None:
+    order = OrderRequest(
+        symbol="KRW-BTC",
+        market=MarketType.COIN,
+        horizon=HorizonType.SHORT_TERM,
+        side=OrderSide.BUY,
+        quantity=0,
+        quote_amount=10000,
+        idempotency_key="coin-weekly-loss-1",
+    )
+    portfolio = PortfolioSnapshot(
+        total_equity=10_000_000,
+        daily_pnl_ratio=0.0,
+        weekly_pnl_ratio=-0.1,
+        positions=[],
+    )
+    assert risk_service.validate_order(order, portfolio, last_price=0) is False
+
+
+def test_risk_guard_blocks_when_max_positions_reached(risk_service: RiskService) -> None:
+    order = OrderRequest(
+        symbol="KRW-ADA",
+        market=MarketType.COIN,
+        horizon=HorizonType.SHORT_TERM,
+        side=OrderSide.BUY,
+        quantity=0,
+        quote_amount=10000,
+        idempotency_key="coin-max-positions-1",
+    )
+    portfolio = PortfolioSnapshot(
+        total_equity=10_000_000,
+        daily_pnl_ratio=0.0,
+        positions=[
+            {
+                "symbol": "KRW-BTC",
+                "market": MarketType.COIN,
+                "quantity": 0.1,
+                "avg_price": 100000000,
+                "current_price": 101000000,
+                "pnl_ratio": 0.01,
+                "horizon": HorizonType.SHORT_TERM,
+            },
+            {
+                "symbol": "KRW-ETH",
+                "market": MarketType.COIN,
+                "quantity": 1.0,
+                "avg_price": 5000000,
+                "current_price": 5100000,
+                "pnl_ratio": 0.02,
+                "horizon": HorizonType.SHORT_TERM,
+            },
+        ],
+    )
+    assert risk_service.validate_order(order, portfolio, last_price=0) is False
+
+
 def test_stock_buy_quantity_is_sized_by_notional(order_execution_service) -> None:
     strategy_response = StrategyRunResponse(
         market=MarketType.KR_STOCK,
