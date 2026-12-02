@@ -1,0 +1,169 @@
+{
+ "note": "2026-12-02 Claude(Claude Code 세션)가 웹 검색으로 직접 조사해 작성. 이후 실행부터는 ANTHROPIC_API_KEY 설정 시 자동 생성.",
+ "market": {
+  "stance": "중립",
+  "market_view": "검증된 6개 지표 기준 이후 12개월 기대치는 역사적 평균 수준이다(2.1 표 참조). 소비자심리가 1952년 이후 최저라는 점은 역발상 매수 근거지만, 실업률이 낮고(호황 정점권) 밸류에이션이 역사적 상위 14%, 물가 4.1%라는 점은 불리하다. 11월 S&P500은 AI 투자 수익성 의문·신규 관세·유가로 -3.1%, 3개월 연속 하락했고 12월 9일 FOMC 금리 인상이 거의 확실시된다. 단기 방향은 FOMC·CPI 결과에 달려 있어 비중을 줄이고 분할 매수하는 중립 대응이 적절하다.",
+  "key_risks": [
+   "12/9 FOMC에서 0.25%p 초과 인상 또는 2027년 추가 인상 시사 시 밸류에이션 부담이 큰 종목부터 하락 가능",
+   "AI 설비투자 증가율 둔화(UBS: 2027년 +25%, 2028년 +6%) — BofA는 AI 인프라 비용 20% 감소 시 칩 회사 이익 35~40% 감소 가능성 경고",
+   "14개국 대상 신규 관세와 이란 전쟁 관련 유가 변동이 물가를 다시 밀어올릴 위험",
+   "지표 조합이 가장 비슷한 위험 시나리오는 2021년 9월(비싼 주가+고물가+금리 인상, 이후 1년 -18.6%)"
+  ],
+  "key_events": [
+   {"date": "2026-12-04", "event": "11월 고용지표", "why": "고용이 강하면 연준의 추가 인상 우려 확대"},
+   {"date": "2026-12-09", "event": "FOMC 금리 결정 + 2027년 전망", "why": "시장 확률 94~97%로 0.25%p 인상 반영 — 인상 폭과 2027년 점도표가 관건"},
+   {"date": "2026-12-10", "event": "11월 CPI", "why": "10월 물가 3.8%~4.1% 수준 — 재가속 여부가 연준 경로를 결정"}
+  ],
+  "sector_notes": [
+   {"sector": "IT(반도체)", "view": "중립", "reason": "추천 종목 다수가 실적 상회·가이던스 상향에도 AI 투자 둔화 우려로 주가가 하락한 상태. 바닥 매수 기회일 수 있지만 섹터 전체가 같은 변수(빅테크 2027년 투자 계획)에 묶여 있어 쏠림 위험이 크다."},
+   {"sector": "커뮤니케이션", "view": "중립", "reason": "ZoomInfo는 행동주의 투자자 개입으로 전략적 대안(매각 등) 가능성이 있지만 사업 성장은 정체."},
+   {"sector": "헬스케어", "view": "긍정", "reason": "최근 6개월 시장 대비 강세, 주요 증권사(BofA·스탠다드차타드) 비중확대 의견."},
+   {"sector": "경기소비재", "view": "중립", "reason": "금리 인상기 소비 둔화 위험과 낮은 실업률이 맞서는 구간."}
+  ],
+  "portfolio_advice": [
+   "상위 8종목 중 7개가 IT(반도체·통신장비·클라우드)라 같은 변수에 함께 움직인다 — IT는 2~3종목(이익 전망이 오르는 ON, PENG, VIAV, DOCN 중심)으로 제한하라.",
+   "나머지는 순위 9위 이하의 비IT 종목(National Vision, Planet Fitness, AdaptHealth, Collegium 등)으로 분산하되, 이익 전망이 하향 중인 Veracyte·Adeia·Cava는 하향이 멈출 때까지 보류하라.",
+   "시장 판단이 중립이므로 평소 비중의 50~70%로, 12/9 FOMC와 12/10 CPI 발표 전후 2~3회에 나눠 매수하라.",
+   "바닥권 종목은 60일 하위 10% 결과가 -20~-25%다. 손절가(최대 -15%)를 미리 정하고 기계적으로 지켜라."
+  ],
+  "sources": [
+   {"title": "Kalshi Fed rate odds", "url": "https://kalshi.com/economics/fed-rate-odds"},
+   {"title": "Forbes: Fed hike on December 9 firmly expected", "url": "https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/"},
+   {"title": "NJ Today: Wall Street ends November lower", "url": "https://njtoday.news/2026/11/30/wall-street-ends-november-lower-as-a-i-trade-unravels/"},
+   {"title": "ABC: AI rout and tariffs rattle markets", "url": "https://www.abc.net.au/news/2026-11-26/nasdaq-ai-tariffs-rattle-markets/107428016"},
+   {"title": "Globe and Mail: investors trim chip exposure", "url": "https://www.theglobeandmail.com/investing/article-some-ai-investors-trim-chip-stock-exposure-expecting-slower/"},
+   {"title": "JPM 2027 outlook 요약 (Longbridge)", "url": "https://longbridge.com/en/topics/45367187"},
+   {"title": "INDmoney: November review / December outlook", "url": "https://www.indmoney.com/blog/us-stock-market-review-november-2026"}
+  ]
+ },
+ "stocks": {
+  "VIAV": {
+   "verdict": "매수 고려",
+   "drop_cause": "10월 약 45달러에서 11월 초 30달러로 하락. 같은 시기 실적은 매출 +56.9%, 조정 EPS 0.47달러로 크게 개선되고 다음 분기 가이던스(5.1억 달러)도 컨센서스를 웃돌아, 급등 후 차익 실현과 AI·통신장비 섹터 매도세가 주 원인으로 보인다.",
+   "drop_nature": "일시적",
+   "fatal_risks": [],
+   "catalysts": ["5억 달러 자사주 매입 승인", "차기 분기(FY27 2분기) 실적 발표 — 가이던스 달성 여부"],
+   "early_signs": ["최근 30일 애널리스트 이익 전망 상향 5명, 하향 0명 (90일 +19%)", "Needham 목표가 60→53달러 하향했지만 매수 의견 유지, 애널리스트 평균 목표가 57.8달러"],
+   "key_dates": ["2027년 2월 초 FY27 2분기 실적 발표(예상)"],
+   "summary": "실적과 가이던스가 모두 좋은데 주가만 급락한 경우로 치명적 악재는 확인되지 않았다. 다만 무선 수요 약세, 현금흐름 변동, 주식 희석이 약점으로 지적된다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "StockStory: VIAV bullish Q3 CY2026", "url": "https://markets.financialcontent.com/stocks/article/stockstory-2026-11-4-viavi-solutions-nasdaqviav-reports-bullish-q3-cy2026-provides-optimistic-revenue-guidance-for-next-quarter"},
+    {"title": "Yahoo: VIAV falls 18.2% in 3 months", "url": "https://finance.yahoo.com/markets/stocks/articles/viavi-solutions-stock-falls-18-170300386.html"},
+    {"title": "MarketBeat: VIAV consensus target $57.83", "url": "https://marketbeat.com/instant-alerts/consensus-viavi-solutions-inc-nasdaq-viav-stock-has-average-target-price-of-5783-according-to-analysts-2026-12-01"}
+   ]
+  },
+  "KLIC": {
+   "verdict": "매수 고려",
+   "drop_cause": "135달러 고점 이후 반도체 장비주 조정. 11월 실적은 매출이 전년 대비 크게 늘며 예상을 웃돌았지만 B. Riley가 투자의견을 중립으로 낮추고(목표가 86→70달러) 실적 발표 후 -7.3% 하락.",
+   "drop_nature": "일시적",
+   "fatal_risks": [],
+   "catalysts": ["12월 분기 가이던스가 계절적 감소(통상 -5~-15%) 대신 '보합'으로 수요 강세 시사", "메모리·반도체 가동률 80% 수준 유지 시 장비 주문 지속"],
+   "early_signs": ["애널리스트 이익 전망 90일간 +43% 상향 — 주가와 반대 방향"],
+   "key_dates": ["2027년 2월 초 FY27 1분기 실적 발표(예상)"],
+   "summary": "이익 전망이 크게 오르는 중인데 주가는 고점 대비 -54%라 괴리가 크다. 다만 순이익 대비 영업현금흐름이 -36% 줄고 매출채권이 +132% 급증한 점은 이익의 질 측면에서 확인이 필요하다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "Alphastreet: KLIC dropping 7.3%", "url": "https://news.alphastreet.com/why-is-kulicke-and-soffa-industries-klic-dropping-7-3/"},
+    {"title": "Alphastreet: B. Riley maintains neutral", "url": "https://news.alphastreet.com/kulicke-and-soffa-industries-drops-6-5-after-b-riley-securities-maintains-neutral/"},
+    {"title": "Panabee: KLIC Q4 2026 earnings", "url": "https://www.panabee.com/news/kulicke-soffa-earnings-q4-2026"},
+    {"title": "Motley Fool community: KLIC Q4 2026", "url": "https://discussion.fool.com/t/kulicke-soffas-q4-2026-earnings/127363"}
+   ]
+  },
+  "GTM": {
+   "verdict": "관망",
+   "drop_cause": "연매출 약 12억 달러 수준에서 성장이 정체되며 연초 대비 크게 하락(52주 고점 10.76달러 → 3달러대). 애널리스트 평균 의견도 '비중축소'.",
+   "drop_nature": "구조적",
+   "fatal_risks": [],
+   "catalysts": ["행동주의 투자자(HighSage Ventures·Jennifer Stier, 약 6.7%+스왑) 13D — 지배구조 변화·비상장화 등 전략적 대안 논의 가능성", "Sachem Head 1,480만 주 신규 보유", "11월 실적에서 연간 가이던스 상향"],
+   "early_signs": ["13D/A(11/18) 제출 — 스왑 포함 추가 노출 공개", "주가 반등 시 행동주의 이슈로 급등 사례 있음(+7%)"],
+   "key_dates": ["2027년 2월 4분기·연간 실적 발표(예상)", "행동주의 투자자 요구·이사회 대응 공시 시"],
+   "summary": "사업 자체는 성장 정체라 바닥권 반등의 근거가 약하지만, 행동주의 투자자 개입으로 매각·비상장화 같은 이벤트 가능성이 있다. 정량 모델의 '주도 섹터 내 단독 급락' 경고에도 해당해, 이벤트 확인 전까지는 관망이 적절하다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "SEC: ZoomInfo Schedule 13D/A", "url": "https://www.sec.gov/Archives/edgar/data/0001794515/000090514826000945/primary_doc.xml"},
+    {"title": "Kalkine: GTM surged on activist interest", "url": "https://kalkine.com/news/technology/why-zoominfo-technologies-nasdaq-gtm-stock-surged-7-on-activist-investor-interest-and-institutional-buying"},
+    {"title": "SEC: ZoomInfo Q3 2026 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0001794515/000179451526000066/gtm-8kex991x20261104.htm"}
+   ]
+  },
+  "ON": {
+   "verdict": "매수 고려",
+   "drop_cause": "자동차·산업용 반도체 경기 둔화와 반도체 섹터 매도세로 고점 대비 약 -49%. 11월 3분기 실적은 4분기 연속 예상 상회(조정 EPS 0.90달러).",
+   "drop_nature": "일시적",
+   "fatal_risks": [],
+   "catalysts": ["AI 데이터센터 매출 전년 대비 +175% — 2026년 약 6.2억 달러 전망", "Ferric 인수(약 6억 달러) 4분기 마무리 예정"],
+   "early_signs": ["최근 30일 애널리스트 이익 전망 상향 18명, 하향 0명"],
+   "key_dates": ["2027년 2월 초 4분기 실적 발표(예상)"],
+   "summary": "실적은 꾸준히 예상을 넘고 애널리스트 전망도 일제히 상향 중이다. 다만 Synaptics 인수(약 57억 달러 현금으로 수정 보도)가 사실이면 재무 부담과 통합 위험을 확인해야 한다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "SEC: onsemi Q3 2026 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0001097864/000114036126041580/ef20084671_ex99-1.htm"},
+    {"title": "24/7 Wall St: onsemi AI data center sales +175%", "url": "https://247wallst.com/investing/2026/11/05/onsemis-ai-data-center-sales-reportedly-grew-175-is-that-the-chip-stocks-new-story/"}
+   ]
+  },
+  "VSH": {
+   "verdict": "매수 고려",
+   "drop_cause": "52주 저점 대비 크게 급등한 뒤 고점 대비 -64% 조정. 3분기 매출 9.79억 달러로 사상 최대·가이던스 상단 초과, EPS 0.37달러(예상 0.28)로 실적 악화는 확인되지 않아 하락 원인은 섹터 매도세로 추정된다.",
+   "drop_nature": "불분명",
+   "fatal_risks": [],
+   "catalysts": ["4분기 매출 가이던스 9.9억 달러, 매출총이익률 약 26%로 개선", "시장 점유율 확대·유통 채널 전략"],
+   "early_signs": ["애널리스트 이익 전망 90일간 +10%, 최근 30일 상향 5명·하향 0명"],
+   "key_dates": ["2027년 2월 4분기 실적 발표(예상)"],
+   "summary": "사상 최대 매출과 이익 개선에도 주가가 급락해 펀더멘털과 괴리가 크다. 하락의 구체적 원인을 확인하지 못해 확신도는 낮게 둔다.",
+   "confidence": "낮음",
+   "sources": [
+    {"title": "Investing.com: Vishay tops Q3 2026 estimates", "url": "https://za.investing.com/news/stock-market-news/earnings-call-transcript-vishay-intertechnology-tops-q3-2026-estimates-93CH-4550840"},
+    {"title": "TradingKey: VSH Q3 2026 record revenue", "url": "https://www.tradingkey.com/news/transcripts/262277455-"},
+    {"title": "SEC: Vishay 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0000103730/000010373026000079/exhibit99-1.htm"}
+   ]
+  },
+  "PENG": {
+   "verdict": "매수 고려",
+   "drop_cause": "AI·메모리 관련주 매도세로 고점 대비 -53%. 연초 보수적 가이던스에 -14% 하락한 적이 있지만 이후 연간 EPS 가이던스를 2.00→2.15→2.60달러로 연속 상향.",
+   "drop_nature": "일시적",
+   "fatal_risks": [],
+   "catalysts": ["Rosenblatt 매수 유지, FY2027 EPS 3.75~5.15달러 전망", "차기 분기 실적 발표"],
+   "early_signs": ["애널리스트 이익 전망 90일간 +34% 상향", "13D 공시는 SK하이닉스 9.1%(약 610만 주) 보유 — 10/29 SK텔레콤에서 넘겨받은 그룹 내 지분 이전으로 보이며, 추가 매수·경영 참여 계획 없다고 명시 (신규 매집 신호 아님)"],
+   "key_dates": ["2027년 1월 초 FY27 1분기 실적 발표(예상)"],
+   "summary": "가이던스를 계속 올리는데 주가는 섹터와 함께 빠진 경우로 치명적 악재는 없다. SK그룹이 9.1%를 보유한 전략적 주주라는 점은 안정 요인이지만, 13D 자체를 고래 신규 매집으로 해석하면 안 된다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "SEC: Penguin Solutions Q3 2026 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0001616533/000161653326000041/pengq3-26form8xkxex991.htm"},
+    {"title": "SEC: Schedule 13D (SK hynix)", "url": "https://www.sec.gov/Archives/edgar/data/1616533/000119312526444399/0001193125-26-444399-index.htm"},
+    {"title": "Defense World: Rosenblatt reaffirms Buy", "url": "https://www.defenseworld.net/2026/11/06/penguin-solutions-nasdaqpeng-stock-rating-reaffirmed-as-buy-by-rosenblatt-securities.html"}
+   ]
+  },
+  "MXL": {
+   "verdict": "관망",
+   "drop_cause": "3분기 실적이 예상을 웃돌고 광 데이터센터 매출 전망을 올렸지만 실적 발표 후 -15.6%, 한 달간 -24%. 생산능력 제약, 영업현금흐름 악화, 부채 증가, 차세대 광통신 제품 실행 위험이 지적됐다.",
+   "drop_nature": "불분명",
+   "fatal_risks": [],
+   "catalysts": ["4분기 매출 가이던스 2.4~2.6억 달러", "2026년 광 데이터센터 매출 전망 2.5~2.7억 달러로 상향"],
+   "early_signs": ["애널리스트 이익 전망 90일간 +66%로 20종목 중 가장 크게 상향"],
+   "key_dates": ["2027년 1월 말 4분기 실적 발표(예상)"],
+   "summary": "이익 전망은 가장 강하게 오르지만 상반기 GAAP 순손실 4,340만 달러, 마이너스 영업현금흐름, 부채 증가로 재무 체력이 약하고 베타가 약 3.9로 변동성이 매우 크다. 현금흐름 개선이 확인될 때까지 관망하거나 아주 작은 비중만 권한다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "Investing.com: MaxLinear tops Q3 but shares fall", "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-maxlinear-tops-q3-2026-estimates-but-shares-fall-93CH-4926978"},
+    {"title": "Zacks/MetaTrader: MXL drops 24% in a month", "url": "https://www.metatrader.com/en/news/zacks/5085798-maxlinear-stock-drops-24-in-a-month-should-you-buy-it-on"},
+    {"title": "Yahoo: MaxLinear Q3 tops estimates", "url": "https://finance.yahoo.com/markets/stocks/articles/maxlinears-q3-earnings-top-estimates-130700529.html"}
+   ]
+  },
+  "DOCN": {
+   "verdict": "매수 고려",
+   "drop_cause": "3분기 매출 +40%, 조정 EPS 0.45달러(예상 0.32), 연간 매출 가이던스 상향에도 실적 발표 후 -8%. 신규 데이터센터·GPU 증설로 GAAP 매출총이익률이 약 50%로 하락한 것이 주된 우려로 보인다.",
+   "drop_nature": "일시적",
+   "fatal_risks": [],
+   "catalysts": ["2026년 매출 가이던스 12.0~12.1억 달러로 상향", "AI·GPU 인프라 수요로 사상 최고 성장률"],
+   "early_signs": ["최근 30일 애널리스트 전망 상향 9명, 하향 3명"],
+   "key_dates": ["2027년 2월 4분기 실적 발표(예상)"],
+   "summary": "성장률은 가속 중이고 하락 원인은 설비 증설에 따른 단기 마진 압박이다. 신규 시설이 안정되면 마진이 회복될 수 있지만 추가 압박이 예고돼 있어 다음 실적에서 마진 추이를 확인해야 한다.",
+   "confidence": "보통",
+   "sources": [
+    {"title": "Investing.com: DigitalOcean falls despite beat and raise", "url": "https://www.investing.com/news/earnings/digitalocean-falls-8-despite-beat-and-raised-guidance-93CH-4995011"},
+    {"title": "Yahoo: DOCN Q3 2026 earnings call highlights", "url": "https://sg.finance.yahoo.com/news/digitalocean-holdings-inc-docn-q3-030422787.html"},
+    {"title": "SEC: DigitalOcean Q3 2026 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0001582961/000162828026069125/a2026-q3dopressrelease.htm"}
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+"""GICS 섹터 / 세부업종 한글명."""
+
+SECTOR_KO = {
+    "Communication Services": "커뮤니케이션", "Consumer Discretionary": "경기소비재",
+    "Consumer Staples": "필수소비재", "Energy": "에너지", "Financials": "금융",
+    "Health Care": "헬스케어", "Industrials": "산업재", "Information Technology": "IT",
+    "Materials": "소재", "Real Estate": "부동산", "Utilities": "유틸리티",
+}
+
+# 나스닥 스크리너 섹터명 → GICS 섹터
+NASDAQ_TO_GICS = {
+    "Technology": "Information Technology", "Finance": "Financials", "Health Care": "Health Care",
+    "Consumer Discretionary": "Consumer Discretionary", "Consumer Staples": "Consumer Staples",
+    "Industrials": "Industrials", "Energy": "Energy", "Utilities": "Utilities",
+    "Real Estate": "Real Estate", "Basic Materials": "Materials",
+    "Telecommunications": "Communication Services",
+}
+
+INDUSTRY_KO = {
+    "Advertising": "광고", "Aerospace & Defense": "항공우주·방산",
+    "Agricultural & Farm Machinery": "농기계", "Agricultural Products & Services": "농산물",
+    "Air Freight & Logistics": "항공화물·물류", "Alternative Carriers": "대체 통신사업자",
+    "Aluminum": "알루미늄", "Apparel Retail": "의류 소매", "Apparel, Accessories & Luxury Goods": "의류·명품",
+    "Application Software": "응용 소프트웨어", "Asset Management & Custody Banks": "자산운용·수탁",
+    "Automobile Manufacturers": "자동차", "Automotive Parts & Equipment": "자동차 부품",
+    "Automotive Retail": "자동차 소매", "Biotechnology": "바이오", "Broadcasting": "방송",
+    "Broadline Retail": "종합 소매·이커머스", "Building Products": "건축자재", "Cable & Satellite": "케이블·위성",
+    "Cargo Ground Transportation": "육상 화물운송", "Casinos & Gaming": "카지노·게이밍",
+    "Coal & Consumable Fuels": "석탄·우라늄 연료", "Commercial & Residential Mortgage Finance": "모기지 금융",
+    "Commercial Printing": "상업 인쇄", "Commodity Chemicals": "범용 화학",
+    "Communications Equipment": "통신장비", "Computer & Electronics Retail": "전자제품 소매",
+    "Construction & Engineering": "건설·엔지니어링",
+    "Construction Machinery & Heavy Transportation Equipment": "건설기계·중장비",
+    "Construction Materials": "건설자재", "Consumer Electronics": "가전·전자기기",
+    "Consumer Finance": "소비자 금융", "Consumer Staples Merchandise Retail": "할인점·생필품 소매",
+    "Copper": "구리", "Data Center REITs": "데이터센터 리츠",
+    "Data Processing & Outsourced Services": "데이터처리·아웃소싱", "Distillers & Vintners": "주류",
+    "Distributors": "유통", "Diversified Banks": "대형 은행", "Diversified Capital Markets": "종합 자본시장",
+    "Diversified Chemicals": "종합 화학", "Diversified Financial Services": "종합 금융서비스",
+    "Diversified Metals & Mining": "종합 광업", "Diversified REITs": "복합 리츠",
+    "Diversified Support Services": "종합 지원서비스", "Education Services": "교육",
+    "Electric Utilities": "전력", "Electrical Components & Equipment": "전기부품·장비",
+    "Electronic Components": "전자부품", "Electronic Equipment & Instruments": "전자장비·계측기",
+    "Electronic Manufacturing Services": "전자제품 위탁생산(EMS)",
+    "Environmental & Facilities Services": "환경·시설관리", "Fertilizers & Agricultural Chemicals": "비료·농약",
+    "Financial Exchanges & Data": "거래소·금융데이터", "Food Distributors": "식품 유통",
+    "Food Retail": "식품 소매", "Footwear": "신발", "Gas Utilities": "가스", "Gold": "금광",
+    "Health Care Distributors": "의약품 유통", "Health Care Equipment": "의료기기",
+    "Health Care Facilities": "병원·의료시설", "Health Care REITs": "헬스케어 리츠",
+    "Health Care Services": "의료서비스", "Health Care Supplies": "의료소모품",
+    "Health Care Technology": "헬스케어 IT", "Heavy Electrical Equipment": "중전기",
+    "Home Furnishings": "가구·인테리어", "Home Improvement Retail": "주택개량 소매",
+    "Homebuilding": "주택건설", "Homefurnishing Retail": "가구 소매", "Hotel & Resort REITs": "호텔 리츠",
+    "Hotels, Resorts & Cruise Lines": "호텔·리조트·크루즈", "Household Appliances": "생활가전",
+    "Household Products": "생활용품", "Housewares & Specialties": "주방·생활잡화",
+    "Human Resource & Employment Services": "인력·채용서비스", "IT Consulting & Other Services": "IT 컨설팅",
+    "Independent Power Producers & Energy Traders": "독립발전·에너지 트레이딩",
+    "Industrial Conglomerates": "복합 산업재", "Industrial Gases": "산업용 가스",
+    "Industrial Machinery & Supplies & Components": "산업기계·부품", "Industrial REITs": "물류·산업 리츠",
+    "Insurance Brokers": "보험중개", "Integrated Oil & Gas": "종합 석유가스",
+    "Integrated Telecommunication Services": "유무선 통신", "Interactive Home Entertainment": "게임",
+    "Interactive Media & Services": "인터넷 플랫폼", "Internet Services & Infrastructure": "인터넷 인프라·클라우드",
+    "Investment Banking & Brokerage": "투자은행·증권", "Leisure Facilities": "레저시설",
+    "Leisure Products": "레저용품", "Life & Health Insurance": "생명·건강보험",
+    "Life Sciences Tools & Services": "생명과학 장비·서비스", "Managed Health Care": "건강보험(관리의료)",
+    "Marine Transportation": "해운", "Metal, Glass & Plastic Containers": "금속·유리·플라스틱 용기",
+    "Mortgage REITs": "모기지 리츠", "Motorcycle Manufacturers": "오토바이",
+    "Movies & Entertainment": "영화·엔터테인먼트", "Multi-Family Residential REITs": "임대주택 리츠",
+    "Multi-Sector Holdings": "복합 지주", "Multi-Utilities": "복합 유틸리티", "Multi-line Insurance": "종합 보험",
+    "Office REITs": "오피스 리츠", "Office Services & Supplies": "사무서비스·용품",
+    "Oil & Gas Drilling": "석유가스 시추", "Oil & Gas Equipment & Services": "석유가스 장비·서비스",
+    "Oil & Gas Exploration & Production": "석유가스 탐사·생산", "Oil & Gas Refining & Marketing": "정유",
+    "Oil & Gas Storage & Transportation": "석유가스 저장·운송", "Other Specialized REITs": "기타 특수 리츠",
+    "Other Specialty Retail": "기타 전문 소매", "Packaged Foods & Meats": "가공식품·육류",
+    "Paper & Plastic Packaging Products & Materials": "종이·플라스틱 포장재", "Paper Products": "제지",
+    "Passenger Airlines": "항공사", "Passenger Ground Transportation": "여객 육상운송",
+    "Personal Care Products": "개인용품·화장품", "Pharmaceuticals": "제약",
+    "Property & Casualty Insurance": "손해보험", "Publishing": "출판", "Rail Transportation": "철도",
+    "Real Estate Development": "부동산 개발", "Real Estate Services": "부동산 서비스",
+    "Regional Banks": "지방 은행", "Reinsurance": "재보험", "Renewable Electricity": "신재생 발전",
+    "Research & Consulting Services": "리서치·컨설팅", "Restaurants": "외식", "Retail REITs": "상업시설 리츠",
+    "Security & Alarm Services": "보안서비스", "Self-Storage REITs": "창고 리츠",
+    "Semiconductor Materials & Equipment": "반도체 장비·소재", "Semiconductors": "반도체", "Silver": "은광",
+    "Single-Family Residential REITs": "단독주택 리츠",
+    "Soft Drinks & Non-alcoholic Beverages": "음료", "Specialized Consumer Services": "특수 소비자서비스",
+    "Specialized Finance": "특수 금융", "Specialty Chemicals": "특수 화학", "Steel": "철강",
+    "Systems Software": "시스템 소프트웨어", "Technology Distributors": "IT 유통",
+    "Technology Hardware, Storage & Peripherals": "컴퓨터 하드웨어·스토리지",
+    "Telecom Tower REITs": "통신탑 리츠", "Timber REITs": "산림 리츠", "Tires & Rubber": "타이어·고무",
+    "Tobacco": "담배", "Trading Companies & Distributors": "상사·산업재 유통",
+    "Transaction & Payment Processing Services": "결제·지급처리", "Water Utilities": "수도",
+    "Wireless Telecommunication Services": "무선 통신",
+}
+
+
+def sector_ko(s: str | None) -> str:
+    return SECTOR_KO.get(s or "", s or "-")
+
+
+def industry_ko(s: str | None) -> str:
+    return INDUSTRY_KO.get(s or "", s or "-")
