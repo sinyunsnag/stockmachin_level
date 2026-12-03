@@ -7,3 +7,4 @@ reports/
 .env
 research/*.pkl
 data/long/
+logs/
