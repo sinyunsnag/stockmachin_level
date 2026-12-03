@@ -91,9 +91,13 @@ def attention(views: pd.Series, at: pd.Timestamp | None = None) -> dict:
 _FORMS = ("SC 13D", "SC 13G", "SCHEDULE 13D", "SCHEDULE 13G")
 
 
-def _cik_to_ticker() -> dict[int, str]:
-    j = _cached("sec_company_tickers", lambda: requests.get(
+def _sec_company_tickers() -> dict:
+    return _cached("sec_company_tickers", lambda: requests.get(
         "https://www.sec.gov/files/company_tickers.json", headers=BOT_UA, timeout=60).json())
+
+
+def _cik_to_ticker() -> dict[int, str]:
+    j = _sec_company_tickers()
     return {int(v["cik_str"]): _yf_symbol(v["ticker"]) for v in j.values()}
 
 

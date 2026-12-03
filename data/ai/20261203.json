@@ -1,0 +1,1452 @@
+{
+ "market": {
+  "stance": "중립",
+  "market_view": "[결론] 향후 1~3개월은 '중립'을 권합니다. 지금은 분할 매수로 천천히 들어갈 구간이지 한꺼번에 사들일 구간은 아닙니다. 정량 지표와 최근 뉴스가 서로 다른 방향을 가리키고 있습니다.\n\n[정량 지표] 6개 지표를 같은 비중으로 합친 과거 12개월 기대수익률은 +10.9%, 하락 빈도는 27%입니다. 역사적 평균(+12.3%, 24%)보다 조금 못하지만 여전히 플러스입니다. 지표별로 보면 방향이 갈립니다.\n- 반등 쪽 신호: 소비자심리가 역사적 최저 수준(백분위 0%)이고, 과거 이 수준에서는 이후 12개월 +17.3%, 하락 빈도 15%였습니다. 산업생산도 +15.3%로 좋은 신호입니다.\n- 부담 쪽 신호: 밸류에이션(실질가격/10년평균, 백분위 86%), 과거 36개월 수익률(백분위 80%), 물가(백분위 70%)는 이후 수익률이 낮고 하락 빈도가 32~37%로 높았습니다.\n\n[뉴스·매크로]\n- 금리: 연준은 금리 인하가 아니라 인상 사이클에 있습니다. 9월에 0.25%p 올렸고 10월에는 동결했습니다. 시장은 12월 9일 FOMC에서 0.25%p 추가 인상(3.75~4.00% → 4.00~4.25%)을 사실상 확실하게 보고 있으며, 1월 추가 인상까지 반영하고 있습니다. Waller 이사는 0.5%p 인상도 거론했습니다.\n- 물가: 10월 근원 CPI는 전월 대비 +0.3%로 예상(+0.2%)을 웃돌며 3개월 연속 같은 속도였습니다. 10월 근원 PCE는 전년 대비 3.3%입니다. 2025년 셧다운으로 CPI 전년 대비 공식치는 발표되지 않았고, 추정치는 헤드라인 약 3.9~4.0%입니다.\n- 금리·유가: 10년물 국채금리는 5%를 넘었습니다(12/2 약 5.08%). 이란 분쟁과 호르무즈 해협 통행료 때문에 유가는 배럴당 83달러 이상입니다.\n- 지수 흐름: S&P500은 11월 20일 6,910으로 10월 6일 고점(7,818.93) 대비 -11.6%를 기록해 조정 국면에 들어갔습니다. 이후 12월 1일 7,404까지 회복했습니다.\n- 하락 원인: 시장 전체보다는 AI·반도체에 집중됐습니다. AI 설비투자 회수 의문, Anthropic IPO를 계기로 한 차익실현 우려, 엔비디아 관련 악재(CEO 사임 보도, SEC 회계 조사 보도), 중국 수출 규제, 민주당 중간선거 약진에 따른 데이터센터 규제 우려가 겹쳤습니다. 11월 중간값 종목은 오히려 +0.7%였습니다.\n- 실물 경기: 아직 견조합니다. 11월 종합 PMI 54.6, 10월 고용 +16.5만 명(프리뷰 기준), 실업률 4.1%입니다.\n\n[엇갈림 명시] 정량 모델은 '심리 바닥 = 반등'을 가리킵니다. 하지만 지금 국면은 과거 평균과 다른 점이 있습니다. 연준 인상 사이클, 10년물 5% 이상, 4%대 인플레이션, 높은 밸류에이션이 동시에 나타나고 있습니다. Deutsche Bank는 약세장이 대부분 '경기침체·지표 악화·연준 인상 사이클' 중 하나와 겹쳤다고 지적했는데, 이 가운데 연준 인상은 이미 진행 중입니다. 따라서 정량 지표가 말하는 12개월 수익률(+10.9%)은 유효할 수 있어도, 1~3개월 경로는 금리와 물가 지표 때문에 변동성이 클 가능성이 높습니다.\n\n[1~3개월 시나리오]\n- 기본: 7,100~7,700 박스권 등락\n- 상방: 11월 CPI 둔화 + 0.25%p 인상 후 '인상 종료' 시사\n- 하방: 0.5%p 인상, 10년물 5.2% 돌파, 유가 급등 → 11월 저점(6,900대) 재시험",
+  "key_risks": [
+   "연준 매파 서프라이즈: 12/9 FOMC에서 0.5%p 인상(Waller 이사 언급)이 나오거나 점도표에서 2027년 추가 인상이 시사되면, 고밸류 성장주와 소형 반도체주가 먼저 타격받습니다.",
+   "장기금리 5% 이상 고착: 10년물이 5.0~5.1%에 머물면 PER 축소 압력이 이어집니다. 특히 적자이거나 레버리지가 높은 소형주(AHCO, EYE 등)의 조달 비용이 늘어납니다.",
+   "인플레이션 재가속: 근원 CPI가 3개월 연속 전월 대비 +0.3%이고, 유가는 83달러 이상(이란·호르무즈 리스크)입니다. 12/10 발표되는 11월 CPI가 높게 나오면 1월 인상 가능성이 굳어집니다.",
+   "AI·반도체 심리 붕괴 연장: 엔비디아 관련 보도(CEO 사임, SEC 회계 조사), 중국 수출 규제, 중간선거 이후 데이터센터 규제 강화 가능성이 있습니다. 반도체 장비·부품주(KLIC, ICHR, UCTT, VECO, PENG)는 대형주보다 낙폭이 클 수 있습니다.",
+   "높은 밸류에이션: 실질가격/10년평균이 역사적 백분위 86%로, 이익 성장 둔화가 확인되면 하락 여지가 큽니다.",
+   "지정학 리스크: 미국의 대이란 추가 타격 검토 보도(FT)가 있었고, 현실화되면 유가와 금리가 함께 오를 수 있습니다.",
+   "포지셔닝·기술적 리스크: CTA가 일부 되샀지만 총 포지션은 여전히 크게 마이너스입니다. 200일선 아래로 다시 이탈하면 기계적 매도가 재개될 수 있습니다.",
+   "데이터 품질: 2025년 셧다운 영향으로 CPI 전년 대비 공식치가 일부 없어, 지표 해석을 둘러싼 불확실성이 큽니다."
+  ],
+  "key_events": [
+   {
+    "date": "2026-12-04",
+    "event": "11월 고용보고서(비농업 고용·실업률)",
+    "why": "'좋은 지표가 악재'인 국면입니다. 고용이 강하면 인상 우려가 커지고, 고용이 둔화하면 인상 압력이 줄어듭니다. 현재 실업률은 4.1%입니다."
+   },
+   {
+    "date": "2026-12-08~09",
+    "event": "FOMC 회의(12/9 결정, 점도표·파월 후임 체제 기자회견 포함)",
+    "why": "0.25%p 인상은 가격에 반영돼 있습니다. 핵심은 인상 폭이 0.5%p인지, 그리고 2027년 점도표가 인상 종료를 시사하는지입니다."
+   },
+   {
+    "date": "2026-12-10",
+    "event": "11월 CPI 발표",
+    "why": "근원 CPI가 4개월 연속 +0.3% 이상이면 1월 인상이 굳어지고, 둔화하면 성장주 반등의 계기가 될 수 있습니다."
+   },
+   {
+    "date": "2026-12-18",
+    "event": "분기 선물·옵션 동시 만기(쿼드러플 위칭)",
+    "why": "포지셔닝이 크게 마이너스인 상태라 변동성이 커질 수 있습니다."
+   },
+   {
+    "date": "2026-12 하순(정확한 날짜 확인 불가)",
+    "event": "11월 PCE 물가",
+    "why": "연준이 선호하는 물가 지표입니다. 10월 근원 PCE는 3.3%였습니다."
+   },
+   {
+    "date": "2027-01 중순~하순(정확한 날짜 확인 불가)",
+    "event": "4분기 실적 시즌 개막 및 1월 FOMC",
+    "why": "반도체 장비·부품주의 2027년 WFE 가이던스(Lam은 2027년 2,000억 달러 이상 전망)와 연준의 추가 인상 여부가 함께 결정됩니다."
+   }
+  ],
+  "sector_notes": [
+   {
+    "sector": "IT – 반도체 장비·부품 (KLIC, ICHR, UCTT, VECO, PENG)",
+    "view": "중립",
+    "reason": "중장기 수요는 견조합니다. Lam은 2026년 WFE(반도체 장비 투자) 약 1,500억 달러 중반, 2027년 2,000억 달러 이상을 제시했고 Goldman은 2027년 2,180억 달러를 전망했습니다. 하지만 11월 AI 매도세로 대형 장비주도 고점 대비 크게 빠졌고, 소형 부품주는 베타가 더 높습니다. 중국 규제, 데이터센터 규제, 금리 5%가 단기 역풍입니다. 펀더멘털 대비 낙폭이 과도할 가능성은 있지만, 바닥 확인은 FOMC 이후로 미루는 편이 낫습니다."
+   },
+   {
+    "sector": "IT – 아날로그·전력·통신 반도체 (ON, VSH, AOSL, MXL, VIAV)",
+    "view": "긍정",
+    "reason": "AI 대형주와 달리 사이클 회복 초기 국면입니다. Vishay는 3분기 사상 최대 매출 9.79억 달러로 가이던스 상단을 넘었고, 4분기 가이던스(9.75억~10.05억 달러)도 3분기보다 높습니다. onsemi는 3분기 매출 약 17.2억 달러, 아날로그 부문이 전 분기 대비 +9%였고 경영진은 '회복 모멘텀'을 언급했습니다(4분기 가이던스 수치는 확인 불가). 다만 산업·자동차 수요가 금리에 민감하다는 점은 위험 요인입니다."
+   },
+   {
+    "sector": "IT·커뮤니케이션 – 소프트웨어·IP·미디어 (GTM, ADEA, UPWK, VSNT)",
+    "view": "중립",
+    "reason": "AI 하드웨어 매도세와 직접 관련은 적습니다. 다만 장기금리 5% 이상은 듀레이션이 긴 소프트웨어주에 부담입니다. ZoomInfo·Upwork는 AI 대체 우려라는 구조적 논쟁이 있습니다. Adeia는 소송·라이선스 결과에 따라 개별 이벤트에 좌우됩니다. 종목별 최근 공시는 이번 조사에서 확인하지 못했습니다(확인 불가)."
+   },
+   {
+    "sector": "경기소비재 (PLNT, EYE)",
+    "view": "중립",
+    "reason": "소비자심리가 역사적 최저라는 점은 정량적으로 강한 역발상 매수 신호입니다(이후 12개월 +17.3%). 하지만 4% 안팎의 인플레이션, 금리 상승, 유가 83달러 이상은 저가·필수형 소비를 제외한 실질 소비 여력을 압박합니다. Planet Fitness는 저가 구독 모델이라 방어력이 상대적으로 낫습니다. National Vision은 부채와 금리 민감도를 점검해야 합니다."
+   },
+   {
+    "sector": "헬스케어 (COLL, VCYT, DOCS, AHCO)",
+    "view": "긍정",
+    "reason": "11월 매도세의 중심(AI·반도체)에서 벗어나 있어 포트폴리오 내 분산 역할을 합니다. Veracyte·Doximity는 순현금 성장주라 금리 부담을 상대적으로 잘 견딥니다. AdaptHealth는 레버리지가 있어 고금리에 취약합니다. 약가·메디케어 정책 변화가 개별 리스크이며, 종목별 최근 90일 공시는 확인 불가입니다."
+   }
+  ],
+  "portfolio_advice": [
+   "섹터 쏠림 경고: 추천 20종목 중 반도체·하드웨어가 약 10개(KLIC, ICHR, UCTT, VECO, PENG, ON, VSH, AOSL, MXL, VIAV)로 절반입니다. 이들은 사실상 하나의 팩터(반도체 사이클 + AI 심리)에 묶여 함께 움직입니다. 종목 수대로 똑같이 담으면 포트폴리오의 실질 위험 대부분이 반도체 한 섹터에 몰립니다.",
+   "권장 비중(주식 배분 내): 반도체 장비·부품 20~25%, 아날로그·전력·통신 반도체 15~20%, 헬스케어 25~30%, 소비재 10~15%, 소프트웨어·IP·미디어 15%. 반도체 전체를 40% 이내로 묶으세요.",
+   "반도체 안에서는 회복 초기 실적이 확인된 아날로그·전력(VSH, ON)을 우선하세요. 장비·부품 소형주(ICHR, UCTT, KLIC, VECO, PENG)는 고객 집중도와 베타가 높으니 종목당 3% 이하로 제한하는 것이 좋습니다.",
+   "종목당 비중은 3~6%로 하고, 레버리지가 높은 종목(AHCO, EYE)과 이벤트 의존 종목(ADEA)은 낮은 쪽으로 두세요.",
+   "매수 시점은 3단계 분할을 권합니다. ①지금 목표 비중의 약 1/3을 헬스케어·아날로그 위주로 매수. ②12/9 FOMC와 12/10 CPI 확인 후 1/3 추가(0.25%p 인상에 그치고 CPI가 둔화하면 반도체 장비 비중 확대). ③1월 실적 시즌의 2027년 가이던스 확인 후 나머지 1/3. 0.5%p 인상이나 10년물 5.2% 돌파가 나오면 2단계를 미루세요.",
+   "현금 10~20%를 남겨 두세요. 11월 저점(S&P500 6,900대)을 다시 시험할 때 추가 매수 여력이 필요합니다.",
+   "스크리너는 뉴스와 공시를 보지 못합니다. 매수 전 각 종목의 최근 10-Q 계속기업(going concern) 문구, S-3 유상증자, 13D 행동주의 지분, 내부자 매매(Form 4)를 직접 확인하세요. 이번 종합 리포트는 매크로·섹터 중심이라 종목별 실사는 대부분 확인 불가 상태입니다.",
+   "손절·재평가 기준: 개별 종목이 매수가 대비 -15~20% 하락하거나 가이던스가 하향되면 재검토하세요. 정량 모델의 기대수익률은 12개월 관점이므로 1~2개월 변동에 과민하게 반응할 필요는 없지만, 구조적 악재가 공시되면 예외입니다."
+  ],
+  "sources": [
+   {
+    "title": "CNBC – S&P 500 correction: Five forces behind the market sell-off (2026-11-20)",
+    "url": "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+   },
+   {
+    "title": "CNBC – The S&P 500 is in a correction. Bear markets and recessions don't always follow (2026-11-27)",
+    "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
+   },
+   {
+    "title": "CNBC – October CPI report preview (2026-11-09)",
+    "url": "https://www.cnbc.com/2026/11/09/october-cpi-report-2026-inflation.html"
+   },
+   {
+    "title": "EY – Consumer Price Index October 2026",
+    "url": "https://www.ey.com/en_us/insights/strategy/macroeconomics/cpi-report"
+   },
+   {
+    "title": "Kalshi – Fed Meeting December 2026 odds",
+    "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+   },
+   {
+    "title": "Forbes – What to expect from the Fed's December meeting (2026-11-09)",
+    "url": "https://www.forbes.com/sites/simonmoore/2026/11/09/what-to-expect-from-the-feds-december-meeting/"
+   },
+   {
+    "title": "Forbes – S&P 500 Falls To 7-Month Low As Tech And AI Concerns Fuel Sell-Off",
+    "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/20/sp-500-falls-to-7-month-low-as-tech-and-ai-concerns-fuel-sell-off/"
+   },
+   {
+    "title": "Seeking Alpha – S&P 500 faces a mixed December as November selloff clouds outlook",
+    "url": "https://seekingalpha.com/news/4677872-sp-500-faces-a-mixed-december-as-november-selloff-clouds-outlook"
+   },
+   {
+    "title": "Seeking Alpha – Wall Street positioning begins to recover after November selloff",
+    "url": "https://seekingalpha.com/news/4678719-wall-street-positioning-begins-to-recover-after-november-selloff?feed_item_type=news"
+   },
+   {
+    "title": "Inc. – The S&P 500 Had a Terrible November. Most Stocks Actually Went Up",
+    "url": "https://www.inc.com/phil-rosen/stock-market-outlook-sp-500-november-ai-sell-off/91444454"
+   },
+   {
+    "title": "Time News – Wall Street Closes Higher; 10-Year Yield Jumps to 5.06%",
+    "url": "https://time.news/wall-street-closes-higher-10-year-yield-jumps-to-5-06/"
+   },
+   {
+    "title": "KSAT/AP – Much of Wall Street rises, but Nvidia's drop keeps market mixed (2026-12-02)",
+    "url": "https://ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street"
+   },
+   {
+    "title": "VanEck – 2026 Semiconductor Stock Selloff: The Long-Term Outlook",
+    "url": "https://www.vaneck.com/us/en/blogs/thematic-investing/2026-semiconductor-stock-selloff-the-long-term-outlook/"
+   },
+   {
+    "title": "Yahoo Finance – Bernstein names top semiconductor equipment stocks",
+    "url": "https://sg.finance.yahoo.com/news/bernstein-names-top-semiconductor-equipment-053943546.html"
+   },
+   {
+    "title": "Motley Fool – ON Semiconductor Q3 2026 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/11/02/on-semiconductor-on-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "title": "Motley Fool – Vishay Q3 2026 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/vishay-vsh-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "title": "Investing.com – Vishay Q3 2026 slides: record revenue",
+    "url": "https://au.investing.com/news/stock-market-news/vishay-q3-2026-slides-record-revenue-255-margin-expansion-93CH-4743260"
+   },
+   {
+    "title": "Intellectia – December 2026 Stock Market Outlook: Key Dates",
+    "url": "https://intellectia.ai/blog/december-2026-stock-market-outlook-key-dates-fed-cpi-quad-witching"
+   }
+  ]
+ },
+ "stocks": {
+  "ICHR": {
+   "verdict": "관망",
+   "drop_cause": "2026년 7월 1일 고점 $113.58 이후 하락. 원인은 ① 2분기(8/3) 실적에서 매출이 예상을 밑돌아(EPS는 상회) 다음 날 약 11~13% 하락, ② 3분기(11/2) 실적에서도 매출 $328.7M으로 예상 약 $330M을 소폭 하회하고 4분기 매출 가이던스 중간값 $355M이 컨센서스 약 $370M을 밑돌아 증권사 목표가가 대폭 하향(TD Cowen $100→$55, B. Riley $70→$60), ③ 11월 중순 이후 반도체 장비 업종 급락(11/20 -12.6%, 11/24 -16%). 업종 급락의 배경으로는 부채로 조달한 AI 인프라 투자의 수익성 의문, 미국 첨단 칩 수출 라이선스 규제, 관세 불확실성이 거론됨. 업종 급락일에 회사 고유 악재 공시는 없었음. 5~6월 고점 부근에서 ATM으로 주식을 팔아 약 6.6% 희석된 점도 주가 부담 요인.",
+   "drop_nature": "일시적",
+   "fatal_risks": [
+    "치명적 악재(회계 문제, 파산 위험, 소송, 규제 제재, 대규모 신규 희석)는 확인되지 않음",
+    "반도체 장비 업황 경기 순환 위험: AI 설비투자 우려가 실제 장비 주문 감소로 이어지면 실적이 크게 흔들릴 수 있음",
+    "고객 집중: 2025 회계연도 매출의 약 75%가 Applied Materials·Lam Research 두 곳이며, 두 고객과 장기 물량 약정이 없음",
+    "잉여현금흐름 적자: 3분기 -$39.5M, 9개월 누적 -$73.2M. 재고 약 $330M으로 운전자본 부담",
+    "얇은 이익률: 3분기 매출총이익률 15.8%, 영업이익률 6.9%(GAAP)",
+    "추가 증자 가능성: 등록된 증권신고서(shelf)가 아직 유효한지는 확인 불가"
+   ],
+   "catalysts": [
+    "2027년 2월 초 4분기 실적: 가이던스(매출 $345~365M, 비GAAP EPS $0.65~0.75) 상단 달성 여부",
+    "2027년 1분기 가이던스: CEO가 말한 '2027년 깊숙이까지 보이는 수요'가 숫자로 확인되는지",
+    "Applied Materials·Lam Research 실적과 웨이퍼 장비 업황 전망(2027년 초)",
+    "매출총이익률 16%대 중반 진입과 운전자본 감소로 인한 현금흐름 흑자 전환",
+    "미국 수출 규제·관세 관련 정책 변화"
+   ],
+   "early_signs": [
+    "최근 30일 이익 전망 상향 5건 vs 하향 1건(스크리너 입력값). 목표가는 낮췄어도 대부분의 증권사가 긍정 의견을 유지",
+    "3분기 비GAAP EPS $0.63으로 컨센서스 약 $0.45를 크게 상회. 매출총이익률이 4분기 연속 개선 중(2분기 14.1% → 3분기 16.0% → 4분기 목표 약 16.5%)",
+    "4분기 비GAAP EPS 가이던스 중간값 $0.70을 연환산하면 현재 주가는 약 10배 수준",
+    "내부자는 지난 6개월간 장내 매도만 있고 매수는 없음(CEO 매도 약 $9천 등 소규모). 긍정적 징후는 아님"
+   ],
+   "key_dates": [
+    "2027-02 초: 4분기·2026 연간 실적 발표(예상)",
+    "2027-01 하순~02 중순: Lam Research·Applied Materials 실적(업황 확인)",
+    "2026-12 FOMC(금리 경로, 성장주 투자심리)"
+   ],
+   "summary": "ICHR은 Applied Materials·Lam Research에 가스·유체 공급 시스템을 납품하는 회사입니다. 주가는 2026년 7월 $113.58 고점에서 약 75% 하락했습니다. 하락은 두 분기 연속 매출이 예상을 소폭 밑돈 데 따른 목표가 대폭 하향과 11월 반도체 장비 업종 급락이 겹친 결과이며, 회사 고유의 치명적 악재는 없습니다. 3분기 매출은 전년 대비 37% 늘었고 이익은 흑자로 돌아섰으며, 4분기 가이던스는 매출·이익률·EPS 모두 직전 분기보다 좋아지는 방향입니다. 다만 잉여현금흐름 적자, 얇은 이익률, 두 고객 의존도 약 75%라는 약점이 있어 AI 설비투자 우려가 이어지는 동안에는 주가가 업종 분위기에 끌려갈 가능성이 큽니다. 5~6월에 $80.70에 ATM 증자($195M)를 마쳤고, 이후 S-3·424B 공시는 없습니다. 2027년 2월 4분기 실적에서 성장 지속과 현금흐름 개선이 확인될 때까지 관망을 권합니다.",
+   "news_tone": -1,
+   "crowd_tone": 0,
+   "tone_shift": "나빠지는 중",
+   "dilution": "최근 증자·발행 있음",
+   "reversal_catalyst": "새로운 기술 발표, 대형 계약, 업황 반전 소식은 없음. 3분기 실적 발표 때 CEO가 '2027년 깊숙이까지 보이는 수요'와 자체 설계 부품 비중 확대를 언급한 것이 유일한 긍정 재료임",
+   "priced_in": "판단 불가",
+   "recovery_score": 3,
+   "resolution_path": "하락 원인은 업종 분위기와 기대치 조정이므로 해결 가능한 문제다. 반등 조건은 ① 4분기 실적이 가이던스 상단을 달성하고 2027년 1분기 매출 가이던스가 직전 분기 대비 증가할 것, ② 매출총이익률 16%대 중반 이상과 운전자본 감소로 잉여현금흐름이 흑자로 돌아설 것, ③ Lam Research·Applied Materials가 2027년 웨이퍼 장비 업황을 견조하게 제시해 AI 설비투자 우려가 진정될 것.",
+   "resolution_timing": "2027년 1월 하순~2월 초(Lam Research·Applied Materials 실적과 ICHR 4분기 실적 발표)",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "Ichor Q3 2026 earnings release (SEC 8-K Ex.99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652535/000165253526000076/ex-991_26q3xearnings.htm"
+    },
+    {
+     "title": "SEC EDGAR 공시 목록 (CIK 1652535)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652535&type=&dateb=&owner=include&count=40"
+    },
+    {
+     "title": "Ichor ATM 증권신고서 보충(424B5)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000046/ichor-prosupp424b5xatm.htm"
+    },
+    {
+     "title": "Ichor 2026년 2분기 10-Q (ATM 매각 내역)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652535/000165253526000069/ichr-20260626.htm"
+    },
+    {
+     "title": "Tickeron: ICHR Shares Drop -41.4% in 30 Days Amid Semiconductor Equipment Selloff",
+     "url": "https://tickeron.com/blogs/ichor-holdings-ichr-shares-drop-41-4-in-30-days-amid-semiconductor-equipment-selloff-48230/"
+    },
+    {
+     "title": "GuruFocus: ICHR Shares Drop 16% Amid Semiconductor Equipment Sector Selloff",
+     "url": "https://www.gurufocus.com/news/9217579/ichor-holdings-ichr-shares-drop-16-amid-semiconductor-equipment-sector-selloff"
+    },
+    {
+     "title": "Kalkine: Why Is ICHR Down 13% After an EPS Beat and Cut Price Targets",
+     "url": "https://kalkine.com.au/news/technology/why-is-ichor-holdings-nasdaqichr-stock-down-13-in-us-trading-after-an-eps-beat-and-cut-price-targets"
+    },
+    {
+     "title": "CNN Markets ICHR (목표가 하향 내역)",
+     "url": "https://www.cnn.com/markets/stocks/ICHR"
+    },
+    {
+     "title": "Chartmill: ICHR Shares Drop 12.8% as Q2 Revenue Miss Overshadows EPS Beat",
+     "url": "https://www.chartmill.com/news/ICHR/Chartmill-52490-Ichor-Holdings-NASDAQICHR-Shares-Drop-128-as-Q2-Revenue-Miss-Overshadows-EPS-Beat-and-Strong-Guidance"
+    },
+    {
+     "title": "TipRanks: Ichor Launches $200 Million ATM Program",
+     "url": "https://tipranks.com/news/company-announcements/ichor-holdings-launches-200-million-at-the-market-program?amp="
+    },
+    {
+     "title": "Investing.com: Ichor CEO Philip Barros sells shares",
+     "url": "https://uk.investing.com/news/stock-market-news/ichor-holdings-ceo-philip-barros-sells-9209-in-shares-93CH-4997009"
+    },
+    {
+     "title": "Quiver Quant: ICHR opinions / insider trades",
+     "url": "https://www.quiverquant.com/news/Ichor+Holdings+Stock+%28ICHR%29+Opinions+on+AI+Infrastructure+Gains"
+    }
+   ]
+  },
+  "UCTT": {
+   "verdict": "관망",
+   "drop_cause": "하락은 크게 두 가지가 겹친 결과입니다. ① 업종 전체 요인: 2026년 11월 AI 투자 지출에 대한 의구심으로 반도체 장비주가 함께 급락했습니다. LRCX는 6/30 고점 대비 약 -55%, AMAT는 한 주에 -15%를 기록했고, 11월 말에는 MATCH Act로 인한 대중국 장비 수출 규제 우려까지 더해졌습니다. UCTT는 회사 고유 뉴스 없이 업종 매도 때 하루 -8~-13% 폭락을 여러 차례 겪었습니다. ② 회사 고유 요인: 첫째, 2026/8/14 시작한 $400M ATM(시장가 유상증자)입니다. 10/28 기준 약 $203M를 팔았고 $193M가 남아 추가 희석 우려가 큽니다. 둘째, 3분기 영업현금흐름이 약 -$42M이고 재고가 $93M 늘어 $723M에 달했습니다. 셋째, 2026년 3월 발행한 $600M 0% 전환사채로 부채가 높습니다. 반면 실적 자체는 강합니다. 3분기 매출은 사상 최대인 $759M(전년 대비 +49%), 비GAAP EPS는 $1.15로 예상치를 상회했고, 4분기 매출 가이던스는 $800~860M로 높여 잡았습니다.",
+   "drop_nature": "일시적",
+   "fatal_risks": [
+    "AI 데이터센터 투자 사이클이 실제로 꺾이면 2027년 WFE(반도체 웨이퍼 장비 투자) 전망치 $200B+ 하향 → 고객사 발주 감소(Lam·AMAT 고객 집중도 높음)",
+    "남은 ATM 한도 약 $193M를 낮은 주가에 소진할 경우 주당가치 희석이 확대됨",
+    "운전자본(재고) 증가로 현금 소진이 계속되고, $600M 전환사채 등 레버리지가 부담",
+    "MATCH Act 등 대중국 장비 수출 규제 강화 시 고객사 매출 감소가 UCTT로 전이",
+    "2025년 제기된 중국 수요 관련 증권집단소송은 미해결 상태(규모 확인 불가). 2026년 7월 소셜엔지니어링 데이터 유출 조사도 진행 중"
+   ],
+   "catalysts": [
+    "2026년 12월 중순 Micron 실적·설비투자 코멘트로 메모리 투자 방향 확인",
+    "2027년 1월 말 Lam Research·KLA, 2월 중순 AMAT 실적에서 고객사 WFE 전망 확인",
+    "2027년 2월 말 UCTT 4분기 실적: 가이던스($800~860M) 달성 여부와 영업현금흐름 흑자 전환 여부",
+    "말레이시아 클린룸 증설 효과와 마진 개선(3분기 총마진 16.9%)",
+    "ATM 소진 완료 또는 중단 공시 시 희석 우려 해소"
+   ],
+   "early_signs": [
+    "애널리스트 이익 전망 90일간 +12% 상향, 최근 30일 상향 4명 vs 하향 0명(스크리너 데이터). Zacks Rank #2(Buy)로 상향",
+    "Lam Research가 $25B 자사주 매입을 발표했고 11/28 장비주 반등 시도. 업종 바닥 탐색 신호이나 확정은 아님",
+    "11월 CAO(최고회계책임자) 신규 선임(Dennis Lake) 및 CIO 은퇴. 8월 신임 CFO 취임 등 재무 조직 재편",
+    "내부자 매수는 확인 불가. 최근 Form 4는 RSU 지급과 세금 원천징수뿐"
+   ],
+   "key_dates": [
+    "2026-12 중순: Micron FQ1 실적",
+    "2027-01 하순: Lam Research·KLA 실적",
+    "2027-02 중순: Applied Materials 실적",
+    "2027-02 하순(예상): UCTT 4분기·연간 실적 및 1분기 가이던스",
+    "미정: MATCH Act 입법 진행 상황"
+   ],
+   "summary": "UCTT는 실적만 보면 사상 최대 매출(+49%)에 가이던스 상향, 애널리스트 추정치 상향까지 이어지는 확장 국면입니다. 그런데도 주가가 고점 $144에서 $39로 -73% 하락한 것은 두 요인이 겹쳤기 때문입니다. 하나는 2026년 11월 AI 투자 의구심과 중국 규제 우려로 장비주 전체가 약세장에 들어간 것이고, 다른 하나는 회사의 현금 소진(재고 증가, 영업현금흐름 마이너스)과 $400M ATM 유상증자에 따른 희석입니다. 회계 문제, 파산 위험, 고객 이탈 같은 치명적 악재는 확인되지 않았습니다. 따라서 하락은 업황·심리 요인 중심의 일시적 성격으로 봅니다. 다만 업종이 아직 약세장 한가운데 있고, ATM 잔여분 약 $193M가 저가에서 추가 희석으로 이어질 수 있으며, 레버리지도 높습니다. 고베타 소형 공급사라서 업종이 바닥을 확인하기 전에 사면 '떨어지는 칼날'이 될 위험이 큽니다. 2027년 2월 말 4분기 실적에서 현금흐름 개선과 ATM 종료를 확인하는 시점이 핵심입니다. 판정은 관망입니다.",
+   "news_tone": -1,
+   "crowd_tone": 0,
+   "tone_shift": "나빠지는 중",
+   "dilution": "최근 증자·발행 있음",
+   "reversal_catalyst": "2027년 WFE $200B+ 전망(경영진 제시)과 4분기 가이던스 상향이 있으나 업종 매도에 묻힌 상태입니다. 새로운 대형 계약이나 신기술 발표는 없습니다.",
+   "priced_in": "아직 덜 반영",
+   "recovery_score": 3,
+   "resolution_path": "반등에는 세 가지 확인이 필요합니다. ① 고객사(LRCX·AMAT·KLA)와 메모리 업체 실적에서 2027년 WFE 투자 전망이 유지·상향될 것, ② UCTT 4분기 실적에서 가이던스($800~860M)를 달성하고 재고 감소와 함께 영업현금흐름이 흑자로 돌아설 것, ③ ATM 프로그램의 소진 완료 또는 중단으로 희석 부담이 해소될 것. 이 세 가지가 확인되면 이익 추정치 상향 대비 낮아진 밸류에이션이 재평가될 수 있습니다.",
+   "resolution_timing": "2027년 1월 하순~2월 하순(장비 대형주 실적과 UCTT 4분기 실적 발표). 업종 심리는 12월 중순 Micron 실적이 1차 분기점입니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "UCTT Q3 2026 press release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001275014/000162828026067578/q32026pressrelease.htm"
+    },
+    {
+     "title": "Ultra Clean Q3 2026 results - StockTitan",
+     "url": "https://www.stocktitan.net/news/UCTT/ultra-clean-reports-third-quarter-2026-financial-zd84pgj8s60d.html"
+    },
+    {
+     "title": "UCTT SEC Filings list (10-Q ATM/convertible details, 8-K CAO)",
+     "url": "https://www.stocktitan.net/sec-filings/UCTT/"
+    },
+    {
+     "title": "UCTT $400M ATM 8-K",
+     "url": "https://www.stocktitan.net/sec-filings/UCTT/8-k-ultra-clean-holdings-inc-reports-material-event-bbfddf224083.html"
+    },
+    {
+     "title": "Zacks: UCTT Fell 31.6% in the Past Month",
+     "url": "https://www.zacks.com/stock/news/3020787/uctt-fell-31-6-in-the-past-month-is-the-sell-off-an-opportunity"
+    },
+    {
+     "title": "Simply Wall St: Stock Sinks As Cash Burn Clouds Profit Return",
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-uctt/ultra-clean-holdings/news/ultra-clean-holdings-uctt-stock-sinks-as-cash-burn-clouds-pr"
+    },
+    {
+     "title": "Kavout: record quarter meets $169M dilution overhang",
+     "url": "https://www.kavout.com/financial-agents/ultra-clean-s-record-quarter-meets-a-169-million-dilution-overhang"
+    },
+    {
+     "title": "Alphastreet: UCTT plunges 13.1% amid sector-wide selling",
+     "url": "https://news.alphastreet.com/ultra-clean-holdings-plunges-13-1-amid-sector-wide-selling/"
+    },
+    {
+     "title": "TIKR: Lam sinks 16%, AMAT 15% in a week; $25B buyback",
+     "url": "https://www.tikr.com/blog/lam-research-sinks-16-applied-materials-15-in-a-week-lam-responds-with-25-billion-buyback"
+    },
+    {
+     "title": "24/7 Wall St: China chip curbs hit equipment stocks (2026-11-25)",
+     "url": "https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/"
+    },
+    {
+     "title": "GuruFocus: UCTT after 3.2% decline, price $39.00",
+     "url": "https://www.gurufocus.com/news/9236484/a-look-at-ultra-clean-holdings-inc-uctt-after-32-decline-gf-value-5232-vs-price-3900"
+    },
+    {
+     "title": "Law360: Chipmaker supplier overhyped China biz",
+     "url": "https://www.law360.com/articles/2315573"
+    },
+    {
+     "title": "Ultra Clean data breach investigation 2026",
+     "url": "https://www.claimdepot.com/investigations/ultra-clean-data-breach-2026"
+    },
+    {
+     "title": "OpenInsider UCTT",
+     "url": "http://openinsider.com/UCTT"
+    }
+   ]
+  },
+  "SNDK": {
+   "verdict": "관망",
+   "drop_cause": "2026년 6월 고점(분할 조정 $294.3) 이후 하락. 주된 원인은 NAND 업황 정점 우려입니다. ① 10/29 FQ1'27 실적에서 매출 $11.0B(+378% YoY)로 예상을 넘었지만, AI발 수요와 고가 메모리 가격이 지속될지 의심받으며 다음 날 14% 넘게 하락했습니다. ② 11/17 GF Securities는 2027년 4개 분기 중 3개 분기의 NAND 가격 하락을 예상하며 샌디스크를 '가장 노출된 종목'으로 지목했습니다. ③ 11/19 TrendForce는 4Q26 계약가 상승 전망을 15~20%에서 8~13%로 낮추고, 1Q27 0~5% 하락과 2Q27부터 전 제품 가격 하락 사이클 진입을 전망했습니다. 2027년 공급 증가율 25~30%, 4Q27까지 20~25% 하락 전망도 함께 보도됐습니다. 현물가는 이미 20% 넘게 조정됐고, 중국 CSP의 eSSD 주문 축소도 원인으로 꼽힙니다. ④ AI·반도체 섹터 전반 매도(11/20 -10.5%, 12/2 엔비디아 관련 우려로 -4%)와 인플레이션 우려도 겹쳤습니다. 11/19 8대1 액면분할은 가치에 영향이 없습니다.",
+   "drop_nature": "일시적",
+   "fatal_risks": [
+    "치명적 악재(회계 문제·파산 위험·대규모 희석·중대 소송)는 확인되지 않았습니다. 현금 $5.2B에 부채 $0.2B인 순현금 구조이고, 분기 FCF는 $5.7B입니다.",
+    "메모리 사이클 리스크: 이익이 NAND 가격에 거의 전적으로 좌우되며(GM 가이던스 84.5~85.5%) DRAM·HBM 같은 완충 사업이 없습니다. 2Q27 이후 가격이 20~25% 하락하면 이익이 급감할 수 있고, 지금의 P/E 3배 미만은 '정점 이익의 저PER 함정'일 수 있습니다.",
+    "공급 측면: 2027년 업계 NAND 비트 공급이 25~30% 증가할 전망이고, Counterpoint 기준 3Q26 매출 점유율이 2%p 하락했습니다.",
+    "내부자 매도: 9~11월 Form 144(매도 예정 신고)와 Form 4가 반복 제출됐습니다. 내부자 매수 공시는 확인 불가입니다."
+   ],
+   "catalysts": [
+    "FQ2'27 실적 발표(2027년 1월 말~2월 초 예상, 정확한 날짜 확인 불가): 가이던스는 매출 $12.2~12.6B, non-GAAP GM 84.5~85.5%. 달성 여부와 FQ3 가격 가이던스가 핵심입니다.",
+    "TrendForce 1Q27 NAND 계약가 실측치(2026년 12월 말~2027년 1월): 0~5% 하락 전망보다 나은지 여부",
+    "$93.9B 이상 규모의 다년 공급계약(LTA): FY27 매출의 절반 이상, FY28 매출의 약 2/3를 최저가 기준으로 커버해 가격 하락 충격을 완충합니다.",
+    "8월 추가 승인된 $14B 자사주 매입 집행: 희석 주식 수가 1.54억 주에서 1.51억 주(분할 전 기준)로 감소 중입니다.",
+    "AI 데이터센터 eSSD 수요(FQ1 데이터센터 매출 $4.8B)가 북미 CSP 중심으로 지속되는지"
+   ],
+   "early_signs": [
+    "최근 30일 애널리스트 전망은 상향 15명 대 하향 3명(스크리너 제공)입니다. 컨센서스는 Strong Buy, 평균 목표가 $226.6, 최저 목표가 $144.4입니다. 다만 Evercore ISI는 11/24 목표가를 $200에서 $175로 내렸습니다.",
+    "경영진은 FY27 동안 가격이 소폭 상승한다는 입장으로, TrendForce·GF와 상반됩니다. 실적에서 경영진 주장이 맞는지 확인되면 반등 여지가 있습니다.",
+    "3Q26 비트 출하 점유율 +1%p(Counterpoint): 물량 점유율은 상승했습니다.",
+    "$14B 자사주 매입이 진행 중이며 주식 수가 감소하고 있습니다."
+   ],
+   "key_dates": [
+    "2026-11-19: 8대1 액면분할 효력 발생, TrendForce NAND 전망 하향",
+    "2026-12 말~2027-01 초: TrendForce 1Q27 계약가 업데이트(추정)",
+    "2027-01 말~02 초: FQ2'27 실적 발표(추정, 공식 일정 확인 불가)",
+    "2027-04 말: FQ3'27 실적 발표(2Q27 가격 하락 사이클 진입 여부 확인)"
+   ],
+   "summary": "고점 대비 -69% 하락은 펀더멘털 붕괴가 아닌 NAND 업황 정점 우려 때문입니다. TrendForce·GF는 2027년 가격 하락을 전망하고 있고, 여기에 AI 반도체 섹터 매도가 겹쳤습니다. 최근 실적은 사상 최대입니다(FQ1 매출 $11.0B, EPS 예상 상회, FCF $5.7B). FQ2 가이던스도 상향됐고, 순현금 구조에 $14B 자사주 매입을 진행 중이며, 180일 내 S-3/424B 등 희석 공시는 없습니다(EDGAR 확인). 다만 메모리주는 이익 정점에서 PER이 가장 낮아 보이는 전형적 패턴이 있습니다. 2Q27부터 가격 하락 사이클이 시작되면 이익 감소 폭이 클 수 있고, 내부자는 매도만 하고 있습니다. LTA $93.9B는 하방 완충 요인이지만 이미 알려진 정보입니다. 판단은 1Q27 계약가 실측치와 FQ2 실적의 FQ3 가이던스를 본 뒤로 미루는 것이 합리적입니다. 치명적 악재는 없으므로 제외는 아니지만, 사이클 방향이 확인되기 전까지 관망합니다.",
+   "news_tone": -1,
+   "crowd_tone": 0,
+   "tone_shift": "나빠지는 중",
+   "dilution": "없음",
+   "reversal_catalyst": "새로운 반전 소식은 없습니다. 기존 호재(대형 다년 공급계약 $93.9B+, $14B 자사주 매입, FQ2 가이던스 상향)는 모두 이미 공개됐습니다. 업황 반전 신호(계약가 하락 폭 축소, 감산 발표 등)도 아직 확인되지 않았습니다.",
+   "priced_in": "이미 반영",
+   "recovery_score": 3,
+   "resolution_path": "다음이 확인되면 반등할 수 있습니다. ① 1Q27 NAND 계약가가 TrendForce 전망(0~5% 하락)보다 견조하게 나옴 ② FQ2 실적에서 가이던스($12.2~12.6B, GM 85%)를 달성하고, 경영진이 FQ3에도 가격 유지 또는 상승을 가이드 ③ LTA 최저가 조항이 실제 가격 방어로 이어짐 ④ 업계 감산·Capex 절제로 2027년 공급 증가율 전망이 하향됨. 반대로 FQ3 가이던스에서 가격 하락이 나오면 하락 사이클이 확인되면서 추가 하락할 수 있습니다.",
+   "resolution_timing": "2027년 1월 말~2월 초 FQ2'27 실적 발표(정확한 날짜 미확인)와 2027년 1월 TrendForce 1Q27 계약가 실측치. 하락 사이클이 실제로 오는지는 2027년 4월 FQ3 실적에서 최종 확인될 전망입니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results (IR)",
+     "url": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+    },
+    {
+     "title": "Earnings call transcript: Sandisk beats Q1 2027 estimates, shares fall (Investing.com)",
+     "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-sandisk-beats-q1-2027-estimates-shares-fall-93CH-5666108"
+    },
+    {
+     "title": "Sandisk Trades at Under 3x Earnings After an 8-for-1 Split and a 70% Crash (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-trades-under-3x-earnings-193003129.html"
+    },
+    {
+     "title": "TrendForce: NAND Flash Prices Set to Decline in 2027",
+     "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
+    },
+    {
+     "title": "TrendForce forecasts NAND contract prices to drop 20%-25% by Q4 2027",
+     "url": "https://cryptobriefing.com/trendforce-nand-contract-prices-drop-2027/"
+    },
+    {
+     "title": "What's Going On With Sandisk Stock Wednesday? (Benzinga)",
+     "url": "https://www.benzinga.com/markets/tech/26/12/63782465/whats-going-on-with-sandisk-stock-wednesday-6"
+    },
+    {
+     "title": "Sandisk Stock Is Down 35% in 1 Month (Motley Fool)",
+     "url": "https://www.fool.com/investing/2026/12/02/sandisk-stock-is-down-35-in-1-month-history-says-this-is-what-happens-next/"
+    },
+    {
+     "title": "Jay Woods Eyes 25% Bounce in SanDisk Stock",
+     "url": "https://beincrypto.com/jay-woods-sandisk-stock-bounce-call/"
+    },
+    {
+     "title": "SNDK Stock Quote and Forecast (CNN, Evercore target cut)",
+     "url": "https://www.cnn.com/markets/stocks/SNDK"
+    },
+    {
+     "title": "SEC EDGAR Sandisk Corp filings (CIK 0002023554)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002023554&type=&dateb=&owner=include&count=60"
+    },
+    {
+     "title": "Sandisk 8-K 2026-08-05 ($14B additional buyback)",
+     "url": "https://investor.sandisk.com/static-files/3a03584e-2bb8-454d-a003-4911c9b08948"
+    },
+    {
+     "title": "SNDK Stock Worst Week - Morningstar sees NAND memory bust (Stocktwits)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-nand-price-downcycle-forecast-morningstar/cNbYVUtR9S2"
+    },
+    {
+     "title": "SNDK Tumbles Despite Upbeat Q1; Retail Turns Bullish (Stocktwits)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/sndk-tumbles-amid-tech-selloff-despite-upbeat-q1-report-retail-turns-bullish/cZUhheRR9RZ"
+    }
+   ]
+  },
+  "GTM": {
+   "verdict": "관망",
+   "drop_cause": "2026년 5월 12일 1분기 실적 발표 때 연간 매출 가이던스를 12.47억~12.67억 달러에서 11.85억~12.05억 달러로 낮춰 주가가 하루에 약 33% 빠졌습니다(6.04→4.06달러). 회사는 고객사들이 AI·에이전트 도입 방향을 정하지 못해 구매를 미루고 있다고 설명했습니다. 애널리스트들은 Apollo·Clay 같은 AI 기반 경쟁사의 압박과, AI 에이전트가 연락처 데이터를 즉석에서 모아 오면서 독점 데이터베이스의 프리미엄이 깎이는 점을 지적했습니다. 같은 시기 600명(인력의 약 20%) 구조조정과 6.5억 달러 영업권 손상이 있었고 증권 집단소송도 제기됐습니다. 3분기에는 매출이 전년보다 3% 줄었고, 기존 고객 매출 유지율(NRR)은 88%로 떨어졌으며, 중소형 고객 계약액(ACV)은 14% 감소했습니다.",
+   "drop_nature": "구조적",
+   "fatal_risks": [
+    "AI 대체 위험(구조적): AI 기반 경쟁사(Apollo·Clay)와 AI 에이전트가 직접 데이터를 모으면서 1인당 과금 모델과 데이터 프리미엄이 깎이고 있습니다. 매출 역성장과 NRR 하락(89%→88%)이 이어지고 있습니다.",
+    "4분기 매출 가이던스(2.94억~2.97억 달러)는 3분기보다 낮아 아직 바닥을 확인하지 못했습니다. 전체 매출의 약 30%인 소프트웨어 업종 고객이 계속 부진합니다.",
+    "부채: 총부채 약 12.3억 달러에 현금은 약 1.4억 달러입니다. 순레버리지는 2.2배로 관리 가능한 수준이고 만기는 2028년(리볼버 1억 달러), 2029년(사채 5.57억 달러), 2030년(텀론 5.78억 달러)입니다. 다만 매출 감소가 길어지면 차환 부담이 커집니다.",
+    "증권 집단소송은 4,400만 달러 합의 MOU를 맺었고 그중 2,500만 달러는 보험으로 회수 가능합니다. 법원 승인이 남아 있지만 치명적 규모는 아닙니다.",
+    "현재 확인된 치명적 악재(회계 부정, 파산 위험, 대규모 희석)는 없습니다."
+   ],
+   "catalysts": [
+    "2026년 12월 1일 출시한 AI 통합 플랫폼 'GTM One'과 새 크레딧 기반 요금제(1인당 과금 폐지, 초과요금 없음, 연 3천 달러부터)의 초기 채택 성과. 회사 가이던스에는 GTM One 효과가 반영되지 않았습니다.",
+    "2027년 2월 4분기 실적 발표와 2027년 연간 가이던스: 매출 감소 폭이 줄어드는지, NRR이 안정되는지가 관건입니다.",
+    "자사주 매입(올해 누적 1.306억 달러, 3분기 평균 2.94달러)과 사채 할인 매입 계속. 연간 비레버리지 FCF 가이던스는 4.05억~4.25억 달러로 시가총액(약 9.3억 달러) 대비 매우 큽니다.",
+    "HighSage Ventures(이사회에 인원 보유)의 추가 지분 매입 여부와, 낮은 가치평가를 고려한 비상장화(사모 인수) 등 전략적 대안 가능성. 다만 인수 관련 사실은 확인되지 않았습니다.",
+    "증권소송 합의의 법원 승인으로 소송 불확실성 해소"
+   ],
+   "early_signs": [
+    "HighSage Ventures(Jennifer Stier 계열, 13D 제출자)가 2026년 11월 6일과 9일 장내에서 260만 주를 주당 약 3.39~3.46달러에 추가 매수했습니다. 보유 지분은 HighSage 5.8%, Stier 합산 7.8%로 늘었습니다(13D/A, 11월 18일).",
+    "회사가 3분기에 자사주 250만 주를 평균 2.94달러에 매입했고, 사채를 액면가 대비 할인된 가격에 상환했습니다(3,480만 달러어치를 3,110만 달러에).",
+    "3분기 실적이 가이던스 상단을 넘었고 연간 매출·이익·FCF 가이던스를 상향했습니다(5월 하향 이후 처음 상향).",
+    "Piper Sandler가 Neutral로 상향하고 목표가를 3달러에서 4달러로 올렸고, Stifel은 목표가를 4달러에서 4.5달러로 올렸습니다. 반면 Morgan Stanley는 5달러에서 4달러로 낮췄습니다.",
+    "MCP 서버·CLI·API 등 새 채널의 사용량이 전 분기 대비 2배로 늘었고(이용 고객 1만 곳 이상), 연 100만 달러 이상 고객 수는 역대 최대입니다.",
+    "공동창업자 겸 CEO Henry Schuck이 지분 9.4%를 보유하고 있습니다. 다만 최근 내부자 매수(Form 4)는 확인 불가입니다."
+   ],
+   "key_dates": [
+    "2026-12-01: GTM One 정식 출시",
+    "2026-12-02: GTM One 크레딧 기반 요금제 발표",
+    "2027년 2월 초(추정, 전년은 2월 9일): 4분기 실적 및 2027년 가이던스 발표",
+    "증권소송 합의안 법원 승인 시점: 확인 불가",
+    "2027년 5월(추정): 1분기 실적 발표로 GTM One 효과 첫 확인",
+    "2028년: 리볼버 만기(1억 달러)"
+   ],
+   "summary": "ZoomInfo는 2026년 5월 AI 대체 우려와 연간 가이던스 하향으로 주가가 33% 폭락했고, 이후 3달러 안팎에서 바닥을 다지고 있습니다. 하락 원인은 AI 기반 경쟁사의 등장과 1인당 과금 모델의 약화로 구조적 성격이 강합니다. 매출은 전년보다 3% 줄었고 NRR은 88%, 4분기 가이던스는 3분기보다 더 낮습니다. 반면 현금 창출력은 여전히 강합니다. 연간 비레버리지 FCF 가이던스가 4억 달러를 넘어 시가총액 약 9.3억 달러, 기업가치(EV) 약 20억 달러와 비교하면 매우 큽니다. 영업이익률은 39%, 순레버리지는 2.2배이고 가장 이른 부채 만기는 2028년입니다. 3분기에는 가이던스를 넘는 실적과 함께 연간 가이던스를 올렸습니다. 이사회에 인원을 둔 13D 제출자 HighSage는 11월 초 약 3.4달러에 260만 주를 추가로 샀고, 회사도 2.94달러에 자사주를 매입했습니다. 최근 180일 내 유상증자·S-3·424B는 없습니다. 증권소송은 4,400만 달러 합의 단계라 치명적이지 않습니다. 매우 싼 가치평가와 최대주주의 매집은 하방을 받쳐 주지만, 매출이 언제 바닥을 칠지는 아직 확인되지 않았습니다. 그래서 2027년 2월 4분기 실적과 2027년 가이던스, GTM One 초기 지표를 확인할 때까지 관망을 권합니다.",
+   "news_tone": 0,
+   "crowd_tone": 0,
+   "tone_shift": "좋아지는 중",
+   "dilution": "없음",
+   "reversal_catalyst": "2026년 12월 1~2일 AI 통합 플랫폼 GTM One을 출시하고, 1인당 과금을 폐지한 크레딧 기반 요금제로 바꿨습니다. 또 HighSage가 11월 6~9일 약 3.4달러에 260만 주를 추가 매수했습니다.",
+   "priced_in": "판단 불가",
+   "recovery_score": 3,
+   "resolution_path": "반등하려면 세 가지가 확인돼야 합니다. ① 2027년 가이던스에서 매출 감소 폭이 줄거나 다시 성장으로 돌아서고, NRR이 88%에서 안정·반등해 AI 대체 우려가 과장됐다는 점이 드러나야 합니다. ② GTM One과 크레딧 요금제가 실제 고객 확대와 사용량 증가로 이어져야 합니다. ③ 연 4억 달러 수준의 FCF로 자사주 매입과 부채 감축을 계속해 주당 가치를 끌어올려야 합니다. 추가로 HighSage 등 대주주가 지분을 더 늘리거나 전략적 대안(사모 인수 등)이 나오면 빠르게 재평가될 수 있습니다.",
+   "resolution_timing": "2027년 2월 초 4분기 실적 및 2027년 가이던스 발표(1차 확인), 2027년 5월 1분기 실적(GTM One 효과 확인)",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "ZoomInfo Q3 2026 실적 보도자료 (SEC 8-K Ex.99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001794515/000179451526000066/gtm-8kex991x20261104.htm"
+    },
+    {
+     "title": "GuruFocus - ZoomInfo Q3 2026 Earnings Call Highlights",
+     "url": "https://www.gurufocus.com/news/9173951/zoominfo-technologies-inc-gtm-q3-2026-earnings-call-highlights-revenue-tops-guidance-despite-3-decline-as-upmarket-mix-hits-77"
+    },
+    {
+     "title": "Benzinga - Analysts Revise Forecasts On ZoomInfo After Q3",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/62908462/these-analysts-revise-their-forecasts-on-zoominfo-after-q3-results"
+    },
+    {
+     "title": "Schedule 13D/A Amendment No.3 - HighSage Ventures (2026-11-18)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001794515/000114036126044711/primary_doc.xml"
+    },
+    {
+     "title": "ZoomInfo 10-Q (2026-09-30)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001794515/000179451526000067/zi-20260930.htm"
+    },
+    {
+     "title": "Yahoo Finance - ZoomInfo shares plunge: Analysts downgrade stock on guidance cut",
+     "url": "https://ca.finance.yahoo.com/news/zoominfo-shares-plunge-analysts-downgrade-184013346.html"
+    },
+    {
+     "title": "Intellectia - ZoomInfo Cuts FY 2026 Guidance, Shares Plunge 33%",
+     "url": "https://intellectia.ai/news/monitor/zoominfo-cuts-fy-2026-guidance-shares-plunge-33"
+    },
+    {
+     "title": "PR Newswire - GTM securities class action",
+     "url": "https://www.prnewswire.com/news-releases/gtm-stock-drop-zoominfo-ai-integration-issues-lead-to-33-stock-drop-and-securities-fraud-class-action-for-investors-302841895.html"
+    },
+    {
+     "title": "BusinessWire - ZoomInfo Launches GTM One",
+     "url": "https://www.businesswire.com/news/home/20261201075280/en/ZoomInfo-Launches-GTM-One-the-All-in-One-AI-GTM-Platform-Built-on-the-GTM-Context-Graph"
+    },
+    {
+     "title": "Morningstar/BusinessWire - ZoomInfo Introduces Flexible Pricing for GTM One",
+     "url": "https://www.morningstar.com/news/business-wire/20261202520583/zoominfo-introduces-flexible-pricing-for-gtm-one-every-contact-and-company-paid-for-once"
+    },
+    {
+     "title": "The Inference - ZoomInfo prices GTM One from $3,000 a year",
+     "url": "https://theinference.org/article/zoominfo-prices-gtm-one-from-3-000-a-year-with-no-overage-charges"
+    },
+    {
+     "title": "SEC EDGAR - ZoomInfo S-3 filing list",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001794515&type=S-3&dateb=&owner=include&count=40"
+    },
+    {
+     "title": "CNBC - GTM quote & news",
+     "url": "https://www.cnbc.com/quotes/GTM"
+    }
+   ]
+  },
+  "MXL": {
+   "verdict": "매수 고려",
+   "drop_cause": "2026년 6월 30일 고점 128.3달러는 연초 대비 400% 넘게 오른 AI 광 DSP 랠리의 정점이었습니다. 이후 1차로 밀렸다가 10월 초 약 109~113달러까지 다시 올랐고, 10월 22일 3분기 실적 발표 뒤 하락이 본격화됐습니다. 실적은 매출 2억1810만달러(전년 대비 +72%)와 비GAAP EPS 0.62달러로 예상을 넘었지만 주가는 크게 빠졌습니다. 이유는 네 가지입니다. ① 'sell the news'에 따른 밸류에이션 재평가. ② 파운드리 웨이퍼 생산능력이 성장의 '병목'이라는 경영진 발언. ③ 웨이퍼 선급금이 1억2160만달러로 늘면서 영업현금흐름이 -1360만달러로 돌아서고, 리볼버 4000만달러 차입으로 장기부채가 1억6410만달러로 증가. ④ 10~11월 AI·반도체 업종 전체의 매도세. 회사 고유의 악재(가이던스 하향, 고객 이탈 등)는 확인되지 않았습니다.",
+   "drop_nature": "일시적",
+   "fatal_risks": [
+    "Silicon Motion 합병 해지 관련 SIAC 중재가 아직 끝나지 않았음(3분기 10-Q 기준 계류 중, 충당금 미설정). 상대방은 해지수수료와 추가 손해배상을 요구 중이며, 패소하면 현금 8110만달러 수준의 회사에 큰 부담이 되고 추가 자금조달(희석) 가능성이 생김. 2026년 1분기로 예상됐던 결론 시점은 이미 지났음",
+    "웨이퍼 선급금이 계속 늘면서 영업현금흐름 적자와 부채가 커지는 구조. 경영진도 선급금이 더 늘어날 것으로 예상",
+    "소수 하이퍼스케일러 고객에 매출이 집중돼 있음",
+    "최근 12개월 내부자 순매도 약 6010만달러(GuruFocus 집계), 최근 매수 없음",
+    "AI 반도체 업종의 모멘텀과 베타에 크게 좌우됨"
+   ],
+   "catalysts": [
+    "4분기 실적: 가이던스 매출 2억4000만~2억6000만달러(전분기 대비 약 +10~19%), 비GAAP 총마진 59~62%. 상단 달성이나 2027년 전망을 내놓는지가 관건",
+    "Rushmore 1.6T DSP 첫 디자인윈(TIA 동반 탑재) 출하가 2027년 상반기로 당겨짐. 1.6T 평균판매가격(ASP)은 800G의 2배 이상",
+    "수주 가시성이 2027년을 넘어 2028년까지 확대. 2026년 광 데이터센터 매출 전망을 2억5000만~2억7000만달러로 상향",
+    "1.6T용 맞춤형 전력관리 IC 'Jeju' 공개(11월)",
+    "XGS-PON 하이퍼스케일 컨트롤플레인 수주로 2027년 백로그 확보, 브로드밴드 점유율 확대",
+    "Silicon Motion 중재가 유리하게 끝나면 큰 불확실성 하나가 사라짐"
+   ],
+   "early_signs": [
+    "애널리스트 이익 전망 90일간 +66% 상향, 30일간 상향 10건·하향 0건(스크리너 데이터). 주가가 -62% 빠지는 동안 이익 추정치는 반대로 오름",
+    "신용한도를 7000만달러 늘려 2억달러로 확대(10/22 8-K, Item 1.01/2.03). 유상증자가 아닌 부채로 운전자본을 마련한 것으로, 단기 희석 부담을 낮춤",
+    "수주 가시성이 직전 분기 약 6개월에서 2028년까지로 길어짐",
+    "10월 30일 13G/A 등 기관 지분 공시가 이어짐(세부 증감은 확인 불가)"
+   ],
+   "key_dates": [
+    "2027년 1월 말~2월 초(추정, 미공시): 4분기·연간 실적 발표 및 2027년 1분기 가이던스",
+    "2027년 3월(예정): OFC 2027, 1.6T 광 DSP 경쟁 구도와 신제품 공개",
+    "2027년 상반기: Rushmore 1.6T 첫 양산 출하 목표",
+    "시점 불명: Silicon Motion SIAC 중재 결과(비공개 절차라 10-K·10-Q로 확인해야 함)",
+    "2027년 2월 경(추정): 10-K에서 중재·현금흐름·선급금 업데이트"
+   ],
+   "summary": "MXL의 고점 대비 -62% 하락은 실적이 나빠져서 생긴 것이 아닙니다. 연초 대비 400% 넘게 오른 뒤 밸류에이션 부담, 3분기 실적 이후 차익실현, AI 반도체 업종 매도세가 겹친 결과입니다. 펀더멘털은 오히려 좋아지고 있습니다. 3분기 매출은 전년 대비 +72%, 인프라 부문은 +210%였고, 4분기 가이던스는 2억4000만~2억6000만달러로 전분기 대비 두 자릿수 성장입니다. 2026년 광 매출 전망도 올렸고 1.6T 출하 시점은 앞당겼습니다. 4분기 가이던스 중간값을 연율로 환산한 비GAAP EPS로 보면 현재 주가는 약 10배대 중후반 PER로 추정됩니다(추정치 기준). 다만 걸리는 점이 세 가지 있습니다. 웨이퍼 선급금 때문에 현금흐름이 적자로 돌아섰고 부채가 늘었습니다. Silicon Motion 중재는 결론이 늦어지면서 남아 있는 최대 꼬리위험입니다. 내부자 매도도 이어졌습니다. 최근 180일 동안 S-3, 424B, 전환사채(CB) 발행은 없었고, 자금은 리볼버 차입으로 조달했습니다. 치명적 악재가 확인된 것은 아니어서 제외 사유는 없습니다. 하지만 업종 모멘텀과 중재 결과에 따라 변동성이 매우 클 수 있으므로, 4분기 실적 발표 전후로 나눠 사는 방식이 적절합니다.",
+   "news_tone": 0,
+   "crowd_tone": 0,
+   "tone_shift": "변화 없음",
+   "dilution": "없음",
+   "reversal_catalyst": "새 소식은 1.6T 광 DSP(Rushmore) 출하가 2027년 상반기로 당겨진 것, 1.6T용 맞춤형 전력관리 IC 'Jeju' 공개, 수주 가시성이 2028년까지 늘어난 것입니다. 모두 10~11월에 공개됐지만 그 뒤에도 주가는 업종 매도세 때문에 계속 하락했습니다. 이익 추정치가 크게 오른 것도 아직 주가에 반영되지 않은 것으로 보입니다.",
+   "priced_in": "아직 덜 반영",
+   "recovery_score": 3,
+   "resolution_path": "다음 네 가지가 확인되면 반등할 수 있습니다. ① 4분기 매출이 가이던스 상단(2억6000만달러 근처)에 도달하고, 2027년 1분기도 성장 가이던스를 내놓을 것. ② 웨이퍼 확보로 공급 병목이 풀리고, 선급금이 매출로 바뀌면서 영업현금흐름이 흑자로 돌아설 것. ③ Silicon Motion 중재가 감당 가능한 수준에서 끝나거나 화해할 것. ④ AI 반도체 업종 심리가 회복될 것. 반대로 중재에서 큰 금액으로 지거나, 자금 부족으로 증자를 하거나, 핵심 하이퍼스케일러 고객이 이탈하면 회복 전망은 무너집니다.",
+   "resolution_timing": "2027년 1월 말~2월 초 4분기 실적 발표(날짜 미공시)가 1차 확인 시점이고, 2027년 상반기 1.6T 출하가 2차 확인 시점입니다. 중재 결과가 나오는 시점은 알 수 없습니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "MaxLinear 3분기 2026 실적 보도자료 (8-K Ex.99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001288469/000128846926000060/a09302026exhibit991.htm"
+    },
+    {
+     "title": "MaxLinear 10-Q (2026-09-30), Silicon Motion 중재 계류",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001288469/000128846926000061/mxl-20260930.htm"
+    },
+    {
+     "title": "SEC EDGAR MaxLinear 공시 목록",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001288469&type=&dateb=&owner=include&count=40"
+    },
+    {
+     "title": "Earnings Whispers: AI Optical Ramp Accelerates but Wafer Prepayments Turn Cash Flow Negative",
+     "url": "https://finviz.com/news/407077/maxlinears-ai-optical-ramp-accelerates-again-but-wafer-prepayments-turn-cash-flow-negative"
+    },
+    {
+     "title": "Investing.com: MaxLinear tops Q3 2026 estimates but shares fall",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-maxlinear-tops-q3-2026-estimates-but-shares-fall-93CH-4967668"
+    },
+    {
+     "title": "Seeking Alpha: MaxLinear retreats another 9% as post-earnings bloodbath continues",
+     "url": "https://seekingalpha.com/news/4618982-maxlinear-retreats-another-9-as-post-earnings-bloodbath-continues"
+    },
+    {
+     "title": "Kavout: MaxLinear's Post-Earnings Plunge",
+     "url": "https://www.kavout.com/market-lens/maxlinear-s-post-earnings-plunge-the-price-of-perfection-in-an-ai-boom"
+    },
+    {
+     "title": "GuruFocus: MXL Surges 13% on AI Rally and New Power-Management IC Launch",
+     "url": "https://www.gurufocus.com/news/9192903/maxlinear-mxl-surges-13-on-ai-stock-rally-and-new-powermanagement-ic-launch"
+    },
+    {
+     "title": "GuruFocus: MXL Shares Drop Over 10% Amid Sector Weakness and Valuation Concerns",
+     "url": "https://www.gurufocus.com/news/9201986/maxlinear-mxl-shares-drop-over-10-amid-sector-weakness-and-elevated-valuation-concerns"
+    },
+    {
+     "title": "GuruFocus: MXL Stock Up 5.2% (11/30), 내부자 매도 언급",
+     "url": "https://www.gurufocus.com/news/9231105/maxlinear-inc-mxl-stock-up-52-but-gf-value-says-overvalued-gf-score-62100"
+    },
+    {
+     "title": "Nasdaq/Zacks: MaxLinear Stock Drops 23% in a Month",
+     "url": "https://www.nasdaq.com/articles/maxlinear-stock-drops-23-month-should-you-buy-it-dip"
+    },
+    {
+     "title": "Investing.com MXL 컨센서스",
+     "url": "https://www.investing.com/equities/maxlinear-inc-consensus-estimates"
+    }
+   ]
+  },
+  "ACMR": {
+   "verdict": "관망",
+   "drop_cause": "2026-06-29 모건스탠리 상향 직후 기록한 사상 최고가 $127.19에서 거품이 빠진 영향이 큽니다. 여기에 10~11월 반도체 장비 업종 전체의 연속 급락이 겹쳤습니다(10/5 -8.7%, 10/29 -7.0%, 11/20 -9.6%, 11/25 -7.9%). 이 날짜들에는 회사 고유 악재가 확인되지 않았습니다. 하락을 키운 요인은 네 가지입니다. ① 3분기 GAAP 매출총이익률이 41.5%로 2분기 46%보다 낮아져 장기 목표 범위(42~48%) 아래로 내려갔습니다. ② ACM Shanghai가 보유한 투자자산에서 평가손실이 나 GAAP 순이익이 150만 달러에 그쳤습니다. ③ 내부자 매도가 이어졌습니다(10월 약 520만 달러, 11/18 David Wang 6.5만 주를 주당 $43.45에 매도). ④ 매출의 약 99.6%가 중국 본토에서 나와 수출통제 위험이 상시 부담입니다. 반면 실적 자체는 좋았습니다. 3분기 매출은 3.677억 달러로 전년 대비 36.6% 늘었고, 2026년 매출 가이던스도 12.4억~12.8억 달러로 올렸습니다.",
+   "drop_nature": "일시적",
+   "fatal_risks": [
+    "수출통제 강화: 美 상무부 산업안보국(BIS)의 Affiliates(50%) Rule 적용 유예가 2027-01-10에 끝납니다. 다시 시행되면 ACM Shanghai 계열과 고객사의 부품·기술 조달이 어려워질 수 있습니다. ACM Shanghai는 2024년 12월부터 이미 Entity List(수출 제한 명단)에 올라 있습니다.",
+    "매출의 약 99.6%가 중국 본토에서 나옵니다. 중국 팹(반도체 공장) 투자가 줄거나 미·중 관계가 나빠지면 그대로 타격을 받습니다.",
+    "상장사 ACMR는 매출을 내는 자회사 ACM Shanghai(상하이 상장)의 지분 약 74.5%만 보유합니다. 이 지주회사 구조 때문에 주가가 자회사 가치보다 할인받는 구조가 이어지고, 자회사가 증자할 때마다 ACMR의 지분율이 희석될 수 있습니다.",
+    "운전자본 부담: 2025년 말 대비 매출채권이 39.8%, 재고가 21.1% 늘어 매출 증가 속도를 앞질렀고, 고객 선수금은 줄었습니다.",
+    "현재 파산 위험, 회계 문제, 대규모 희석이 사실로 확인된 것은 없습니다. 순현금은 약 9억 달러입니다."
+   ],
+   "catalysts": [
+    "4분기·연간 실적과 2027년 가이던스 발표: 회사는 4분기 출하가 '강하게 증가'할 것으로 예상했습니다. 상향된 연간 가이던스를 달성하는지, 2027년 성장 전망이 어떻게 나오는지가 관건입니다.",
+    "Affiliates Rule 유예 연장 또는 영구 철회 여부(2027-01-10 기한)",
+    "매출총이익률이 42~48% 범위로 돌아오는지: 3분기 하락은 제품 구성과 환율 탓이라고 회사가 설명했습니다. 다만 Lingang 공장 2동 가동으로 감가상각 부담이 커집니다.",
+    "패널 레벨 패키징 장비 첫 고객 인수(검수 완료)와 매출 인식, 싱가포르 등 중국 밖 고객 확대",
+    "반도체 장비 업종의 반등(11월 업종 전체 매도세가 진정되는지)"
+   ],
+   "early_signs": [
+    "2026-11-09 BIS가 Affiliates Rule 유예를 2027-01-10까지 연장했습니다. 11/10에 다시 시행될 위험은 일단 피했지만, 주가는 그 뒤에도 업종과 함께 떨어졌습니다.",
+    "3분기 매출이 회사가 10월에 미리 낸 예비치(3.60억~3.65억 달러)를 넘었고, 연간 가이던스는 약 1억 달러 올랐습니다. 그런데도 주가는 실적 발표 전 수준 아래에 머물러 있습니다.",
+    "수주잔고가 전년 대비 88% 늘어 약 25억 달러라는 보도가 있습니다(GuruFocus 기준, 회사 원문으로는 미확인). 회사는 ACM Shanghai 고객의 납기 대기가 약 7~8개월이라고 언급했습니다.",
+    "2026-07-31 신규 SCHEDULE 13G(5% 이상 지분을 보유한 소극적 투자자의 신고)가 제출됐습니다. 제출자는 확인 불가입니다.",
+    "부정적 징후: 11월 17~18일 Form 144(내부자 매도 예정 신고)가 3건 나왔고, 11/18에 CEO 측 David Wang이 6.5만 주를 매도했습니다. 내부자 매수는 확인되지 않았습니다."
+   ],
+   "key_dates": [
+    "2027-01 초순(추정): 4분기 예비 매출 발표 가능성. 3분기에는 9/30에 예비치를 냈습니다.",
+    "2027-01-10: BIS Affiliates Rule 유예 만료",
+    "2027-02 하순(추정): 4분기·FY2026 실적 발표와 2027 가이던스. 2026년에는 2/26에 발표했습니다.",
+    "2027-03경(추정): 기존 S-3 일괄신고(333-278041, 2024년 3월 제출)의 3년 유효기간 만료. 새로 등록하는지 확인이 필요합니다."
+   ],
+   "summary": "ACMR는 6월 말 사상 최고가 $127에서 약 65% 떨어졌습니다. 그사이 실적은 오히려 좋아졌습니다. 3분기 매출은 전년 대비 36.6% 늘었고, 연간 가이던스는 12.4억~12.8억 달러로 올랐으며, 순현금은 약 9억 달러입니다. 따라서 이번 하락은 경쟁력 상실 같은 구조적 문제라기보다 다음 요인이 겹친 결과로 보입니다. ① 과열됐던 밸류에이션의 정상화 ② 10~11월 반도체 장비 업종 전체의 매도 ③ 매출총이익률 일시 하락(41.5%)과 투자자산 평가손실 ④ 내부자 매도 ⑤ 중국·수출통제 할인. 치명적 악재는 확인되지 않았습니다. 최근 180일 안에 EDGAR상 424B·S-3·전환사채 공시도 없습니다. 다만 2026년 5월 12일 주당 $52, 약 1.5억 달러 규모의 할인 직접공모가 있었는데, 오늘 기준 약 205일 전이라 180일 기준 밖입니다. 걸리는 점은 세 가지입니다. ① 2027-01-10 Affiliates Rule 유예 만료라는 결과가 크게 갈릴 이벤트가 남아 있습니다. ② 업종 하락세가 아직 멈추지 않았습니다. ③ 내부자 매도가 계속되고 있습니다. 그래서 1월 수출통제 결과와 4분기 마진·현금 회수를 확인할 때까지 관망을 권합니다. 11/24 8-K의 내용은 확인 불가입니다.",
+   "news_tone": 0,
+   "crowd_tone": 0,
+   "tone_shift": "나빠지는 중",
+   "dilution": "없음",
+   "reversal_catalyst": "3분기 실적이 예상을 넘었고 연간 가이던스가 약 1억 달러 올랐습니다(11/5). 수주잔고가 약 25억 달러로 늘었다는 보도도 있습니다. 11/9에는 BIS가 Affiliates Rule 유예를 2027-01-10까지 연장했습니다. 그러나 이후 주가가 업종 매도에 밀려 오히려 떨어졌기 때문에, 이 호재들은 아직 주가에 충분히 반영되지 않은 것으로 보입니다.",
+   "priced_in": "아직 덜 반영",
+   "recovery_score": 3,
+   "resolution_path": "세 가지가 확인되면 하락 원인이 풀리고 반등할 수 있습니다. ① 2027-01-10 Affiliates Rule 유예가 다시 연장되거나 철회돼 수출통제 강화 우려가 사라지는 것 ② 4분기 실적에서 가이던스 상단을 달성하고, 매출총이익률이 42% 이상으로 돌아오며, 매출채권이 회수돼 현금흐름이 좋아지는 것 ③ 2027년 가이던스에서 성장이 이어진다는 확인. 여기에 반도체 장비 업종 매도세가 진정되는 것이 함께 필요합니다.",
+   "resolution_timing": "1차는 2027-01-10 Affiliates Rule 결정, 2차는 2027년 2월 하순 4분기 실적과 2027 가이던스 발표 때(추정)입니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "ACM Research Reports Third Quarter 2026 Results (IR)",
+     "url": "https://ir.acmr.com/news-releases/news-release-details/acm-research-reports-third-quarter-2026-results"
+    },
+    {
+     "title": "ACM Research 8-K Q3 2026 earnings release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001680062/000162828026070600/acmr-q32026xearningsreleas.htm"
+    },
+    {
+     "title": "ACM Research 8-K Q3 2026 preliminary revenue (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001680062/000162828026067734/a1028_acmrq32026prelimreva.htm"
+    },
+    {
+     "title": "VLSI: ACM Q3 Revenue beats preliminary range — gross margin 41.5%",
+     "url": "https://www.vlsi.kr/en/acm-q3-2026-flash-en/"
+    },
+    {
+     "title": "GuruFocus: ACMR Reports Strong Q3 2026 Results, Raises Revenue Guidance",
+     "url": "https://www.gurufocus.com/news/9176131/acm-research-acmr-reports-strong-q3-2026-results-raises-revenue-guidance"
+    },
+    {
+     "title": "Motley Fool: ACMR Q3 2026 Earnings Call Transcript",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/acm-research-acmr-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "title": "Startup Fortune: ACM Research falls 9.6% as chip equipment makers sell off",
+     "url": "https://startupfortune.com/acm-research-stock-falls-96-as-chip-equipment-makers-sell-off-together/"
+    },
+    {
+     "title": "VLSI: Why ACMR fell 7.04% on Oct 29 — sector-wide selloff",
+     "url": "https://www.vlsi.kr/en/acmr-juga-7-04-harak-iyu-sekteo-maedo-en/"
+    },
+    {
+     "title": "MarketBeat: ACMR shares down 10.6% following insider selling",
+     "url": "https://www.marketbeat.com/instant-alerts/price-acm-research-nasdaq-acmr-shares-down-106-following-insider-selling-2026-11-20/"
+    },
+    {
+     "title": "Tickeron: ACMR pulls back from all-time highs",
+     "url": "https://tickeron.com/blogs/acm-research-acmr-pulls-back-from-all-time-highs-assessing-the-135-year-to-date-rally-14470/"
+    },
+    {
+     "title": "Stocktwits: ACMR discounted offering (May 2026)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/acmr-plans-to-raise-capital-as-it-eyes-us-global-expansion-but-discounted-offering-disappoints-investors/cZXXK1JReik"
+    },
+    {
+     "title": "SEC EDGAR ACMR filing list",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680062&type=&dateb=&owner=include&count=60"
+    },
+    {
+     "title": "AAEI: BIS Extends Suspension of the Affiliates Rule Until January 10, 2027",
+     "url": "https://aaei.org/bis-extends-suspension-of-the-affiliates-rule/"
+    },
+    {
+     "title": "ACM Research Comments on Updated U.S. Export Restrictions",
+     "url": "https://ir.acmr.com/news-releases/news-release-details/acm-research-comments-updated-us-export-restrictions"
+    },
+    {
+     "title": "SentiSense ACMR sentiment",
+     "url": "https://app.sentisense.ai/stocks/ACMR/sentiment"
+    }
+   ]
+  },
+  "CVI": {
+   "verdict": "관망",
+   "drop_cause": "회사 고유의 자금조달 이벤트가 주원인입니다. 2026-11-03에 사상 최대 3분기 실적(Wynnewood RFS 면제 약 2.53억 달러 일회성 이익 포함)과 함께 Marathon Petroleum의 St. Paul Park·Mandan 정유소와 브랜드 주유소 약 590곳 공급망을 약 42억 달러에 인수한다고 발표했습니다. 인수 자금은 ①보통주 1,050만 주를 주당 47.55달러에 발행(전일 종가 55.92달러 대비 15% 할인, 순조달 약 4.9억 달러) ②Trafigura 8억 달러 우선주(주당 53.37달러, 보통주 전환) ③IEP(아이칸) 최대 5억 달러 출자 ④25억 달러 담보부 차입(연 9.25% 2032년 만기 선순위 담보채 12.5억 달러 + Term Loan B 12.5억 달러)으로 마련합니다. 발표 당일 -13%, 11/4 -11.5%, 11/18 부채 조건 공개일 -11% 등 한 달 새 약 -45% 하락했습니다. 여기에 크랙스프레드가 사상 최고 수준에서 배럴당 약 41달러로 내려오고 원유 가격도 약세를 보이며 '사이클 고점에서 레버리지를 일으킨 인수'라는 우려가 더해졌습니다.",
+   "drop_nature": "불분명",
+   "fatal_risks": [
+    "정제마진이 정상화되거나 급락하면 순부채(CVR Partners 제외 약 38억 달러)와 연 9.25% 고금리 담보채의 이자 부담으로 이익과 현금흐름이 크게 악화될 수 있음. 회사가 제시한 '2026년 EBITDA 대비 부채 2배 미만'은 현재의 높은 마진을 전제로 한 수치임",
+    "HSR 반독점 심사가 지연되거나 거래가 무산되면 이미 마친 증자·차입에 대한 불확실성이 생기고, Trafigura 우선주에 지연 보상(6개월 이후 연 1%)이 발생함",
+    "약 3분의 1 규모의 주식 희석(신주 1,050만 주 + Trafigura 약 1,500만 주 전환 + IEP 출자). 현재 주가가 발행가 47.55달러와 53.37달러를 크게 밑돌아 오버행(대기 물량) 부담이 큼",
+    "대주주 아이칸(IEP)의 지배구조와 모회사 재무 이슈가 주가 변동성을 키울 수 있음",
+    "3분기 이익의 상당 부분이 RFS 면제라는 일회성 요인이라 이익 체력이 실제보다 과대평가됐을 가능성"
+   ],
+   "catalysts": [
+    "Marathon 정유소 2곳 인수 완료(목표: 2026년 말). 완료 시 처리능력이 하루 약 20.7만 배럴에서 38.4만 배럴로 늘어나고, 회사는 첫 완전 연도 EPS·FCF 50% 이상 증가와 연 7천만 달러 시너지를 제시함",
+    "HSR 대기기간 만료 → Trafigura 우선주의 보통주 전환과 8억 달러 납입 확정",
+    "2026년 4분기 실적과 2027년 가이던스(2027년 2월 말 예상): 통합 후 첫 수치, 부채 상환 계획, 배당 정책",
+    "겨울 정비 시즌 이후 2027년 봄~여름 드라이빙 시즌 크랙스프레드 흐름",
+    "추가 RFS 소규모 정유소 면제(SRE) 결정이나 RIN 가격 하락"
+   ],
+   "early_signs": [
+    "Mizuho가 11/16 투자의견을 Underperform에서 Neutral로 올림(목표가는 52달러에서 47달러로 하향)",
+    "현재 주가 약 32달러가 Trafigura 전환가 53.37달러와 공모가 47.55달러보다 33~40% 낮음. 전략적 투자자가 훨씬 높은 가격에 들어온 셈",
+    "IEP가 원래 계획한 2.5억 달러 구주 매출을 철회해 아이칸 측 지분이 유지됨",
+    "스크리너 기준 애널리스트 이익 전망 90일간 대폭 상향(30일 상향 5건, 하향 0건). 다만 RFS 일회성 이익과 인수 효과가 섞여 있을 수 있음",
+    "11/17 RSI 30 아래로 과매도 진입"
+   ],
+   "key_dates": [
+    "2026-12월 말: Marathon 인수 완료 목표일(HSR 승인 필요)",
+    "2026-11-25: 연 9.25% 선순위 담보채 12.5억 달러 발행 완료(예정일)",
+    "2027-02 하순(추정): 2026년 4분기 실적 발표",
+    "2027-05경: 거래 미완료 시 Trafigura 우선주 지연 보상 시작(계약 후 6개월)"
+   ],
+   "summary": "CVI는 사업이 망가져서 빠진 것이 아닙니다. 사상 최대 실적과 동시에 발표한 42억 달러 규모의 Marathon 정유소 인수 때문에 빠졌습니다. 인수 자금을 할인 증자, Trafigura 우선주, 고금리(9.25%) 담보채로 조달하면서 희석과 레버리지 부담이 커졌고, 마침 정제마진도 정점에서 내려오면서 한 달 만에 약 -45% 떨어졌습니다. 회계 문제, 파산 위험, 경쟁력 상실 같은 치명적 악재는 확인되지 않았습니다. 인수가 EBITDA 3.5배 미만이고, Trafigura가 주당 53달러에 들어왔으며, 회사가 EPS 50% 이상 증가를 제시한 점은 긍정적입니다. 다만 사이클 고점 인수 논란, 정제마진 정상화 시 이익 급감 위험, 상당 부분이 일회성인 3분기 이익을 감안하면 반등은 '인수 완료 + 마진 유지 + 부채 감축'이 확인돼야 가능합니다. 섹터가 강한데 이 종목만 빠진 이유는 이 자금조달 이벤트로 설명됩니다. 13D 공시는 Trafigura나 IEP 관련일 가능성이 있지만 실제 공시 주체는 확인하지 못했습니다. 개인투자자 여론, HSR 승인 여부, 최근 180일 EDGAR 증권신고서(S-3/424B) 원문도 직접 확인하지 못했습니다. 단기적으로 오버행과 정제마진 방향을 보면서 관망하고, 인수 완료와 4분기 가이던스를 확인한 뒤 진입을 판단하는 편이 적절합니다.",
+   "news_tone": -1,
+   "crowd_tone": 0,
+   "tone_shift": "변화 없음",
+   "dilution": "최근 증자·발행 있음",
+   "reversal_catalyst": "Marathon 정유소 인수(처리능력 약 85% 증가, 회사 제시 첫 완전 연도 EPS 50% 이상 증가)와 Trafigura의 전략적 지분 투자. 다만 이 소식 자체가 하락의 계기였고 시장은 희석과 부채 측면만 반영한 상태라, 증익 효과는 아직 덜 반영됐을 수 있음. 반대로 크랙스프레드 정상화는 이미 상당 부분 반영된 것으로 보임",
+   "priced_in": "판단 불가",
+   "recovery_score": 3,
+   "resolution_path": "①HSR 승인과 인수 완료로 거래 불확실성 해소 ②Trafigura 우선주 전환과 IEP 출자로 자금조달 마무리 → 추가 희석 우려 해소 ③4분기 실적과 2027년 가이던스에서 인수 정유소 기여와 부채 상환 계획(9.25% 채권과 TLB 조기 상환) 제시 ④크랙스프레드가 배럴당 25~30달러 이상 유지. 이 조건들이 확인되면 공모가(47.55달러) 쪽으로 재평가될 여지가 있음",
+   "resolution_timing": "인수 완료: 2026년 12월 말 목표. 실적·가이던스 확인: 2027년 2월 말 4분기 실적 발표. 마진 지속성: 2027년 2분기 드라이빙 시즌",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "CVR Energy posts a record refining quarter and bets the windfall on a levered Marathon deal (Finviz)",
+     "url": "https://finviz.com/news/414996/cvr-energy-posts-a-record-refining-quarter-and-bets-the-windfall-on-a-levered-marathon-deal"
+    },
+    {
+     "title": "CVR Energy Reports Third Quarter 2026 Results",
+     "url": "https://finviz.com/news/414111/cvr-energy-reports-third-quarter-2026-results"
+    },
+    {
+     "title": "CVR Energy announces pricing of offering of common stock",
+     "url": "https://finviz.com/news/415080/cvr-energy-announces-pricing-of-offering-of-common-stock"
+    },
+    {
+     "title": "CVR Energy 8-K (Marathon 인수·Trafigura 우선주 계약, 2026-11-02)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444428/d87305d8k.htm"
+    },
+    {
+     "title": "CVR Energy 보도자료 EX-99.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444428/d87305dex991.htm"
+    },
+    {
+     "title": "Stocktitan - $800M preferred-stock investment 8-K 요약",
+     "url": "https://www.stocktitan.net/sec-filings/CVI/8-k-cvr-energy-inc-reports-material-event-88a890c71f18.html"
+    },
+    {
+     "title": "Tickeron - CVI Drops -45.6% in 30 Days After Big Refinery Acquisition",
+     "url": "https://tickeron.com/blogs/cvr-energy-cvi-drops-45-6-in-30-days-after-big-refinery-acquisition-48200/"
+    },
+    {
+     "title": "IBTimes - CVR Energy Stock Falls 12% as Marathon Deal and Share Sale Overshadow Record Quarter",
+     "url": "https://www.ibtimes.com.au/cvr-energy-shares-fall-marathon-refinery-deal-1877874"
+    },
+    {
+     "title": "Why CVR Energy (CVI) Stock Dropped 11.2% on Nov 18, 2026",
+     "url": "https://koalagains.com/daily-top-movers/top-losers/details/6c6598c7-2a2f-4fe2-8fb8-ba1bc8caaf86"
+    },
+    {
+     "title": "F&L Asia - CVR to buy Marathon refineries with USD800m Trafigura stake",
+     "url": "https://www.fuelsandlubes.com/cvr-to-buy-marathon-refineries-with-usd800m-trafigura-stake/"
+    },
+    {
+     "title": "GuruFocus - CVR Energy valuation check at $30.43",
+     "url": "https://www.gurufocus.com/news/9227877/cvr-energy-cvi-valuation-check-is-the-stock-fairly-priced-at-3043"
+    },
+    {
+     "title": "MarketBeat - Icahn insider buying Feb 2026",
+     "url": "https://www.marketbeat.com/instant-alerts/insider-buying-cvr-energy-nysecvi-major-shareholder-purchases-275012-shares-of-stock-2026-02-24/"
+    }
+   ]
+  },
+  "GSHD": {
+   "verdict": "관망",
+   "drop_cause": "하락은 두 단계로 진행됐습니다. (1) 79.85달러 고점에서 2026년 5월 저점권(52주 저가 33.68달러)까지 빠졌다가 반등했지만, 9월 말에도 고점 대비 약 -45% 수준이었습니다. 이 구간에는 애널리스트 목표가 인하(Citizens JMP 100→80달러 등)와 7월 22일 발표된 CEO 교체가 있었습니다. CEO 교체는 Mark Miller가 2026년 말 퇴임하고 창업자 아들인 Mark Jones Jr.가 승계하는 내용입니다. 1차 하락의 구체적 원인을 다룬 기사는 확인하지 못했습니다(확인 불가). 2분기 실적은 시장 예상을 웃돌았습니다(조정 EPS 0.64달러 vs 예상 0.48달러). (2) 2026년 11월 9일 회사가 8-K Item 4.02를 공시했습니다. 2023~2025년과 2026년 상반기 재무제표를 '신뢰할 수 없다'고 밝히고 재작성을 발표했습니다. 같은 날 3분기 10-Q 제출 지연 통지(NT 10-Q)도 냈고, 주가는 다음 날 장중 약 15% 급락했습니다. 재작성 사유는 두 가지입니다. ① 계약 획득 커미션을 즉시 비용 처리했는데, 자본화한 뒤 상각해야 했습니다. ② 프랜차이즈에서 받은 기술료와 E&O 보험료를 비용에서 차감했는데, 매출로 인식해야 했습니다. 이후 로펌들이 집단소송 원고를 모으는 '조사' 발표를 잇달아 냈고, 11월 20일에는 나스닥에서 공시의무 미준수 통지를 받았습니다. 3분기 성장률도 둔화했습니다(총매출 +17%, 핵심매출 +13%, 2분기 총매출은 +21%). 최근 30일 동안 실적 전망을 낮춘 애널리스트는 12명, 올린 애널리스트는 0명입니다.",
+   "drop_nature": "불분명",
+   "fatal_risks": [
+    "재작성 범위가 커지거나 SEC 조사로 번질 위험: 이번 검토는 SEC 코멘트 레터에서 시작됐습니다. 회사가 회계정책 전반을 다시 보고 있어 추가 오류가 나올 수 있습니다.",
+    "내부통제의 '중대한 취약점(material weakness)'을 인정할 예정입니다. 이를 근거로 실제 증권 집단소송이 제기될 수 있습니다(현재는 로펌의 원고 모집 단계).",
+    "10-Q 제출이 장기간 늦어질 위험: 나스닥 준수계획 제출 기한은 2027년 1월 19일이고, 예외를 인정받아도 원래 마감일로부터 최대 180일까지만 유예됩니다. 이 기간을 넘기면 상장 유지에 문제가 생깁니다.",
+    "2027년 1월 1일 CEO가 바뀌는 시점에 회계 문제와 성장 둔화가 겹쳐 실행 리스크가 있습니다.",
+    "확인된 치명적 악재(파산 위험, 대규모 희석, 횡령 사실)는 아직 없습니다."
+   ],
+   "catalysts": [
+    "재작성을 마치고 지연된 3분기 10-Q, 정정 10-K/A(2025년), 정정 10-Q/A(2026년)를 제출하는 것",
+    "나스닥 준수계획 제출과 승인",
+    "4분기와 2026년 연간 실적 발표(통상 2월) 및 2027년 가이던스",
+    "2027년 1월 1일 Mark Jones Jr. 정식 CEO 취임 이후 첫 전략 발표",
+    "자사주 매입 재개 여부(잔여 한도 약 1억 9,830만 달러, 2027년 5월 1일까지)"
+   ],
+   "early_signs": [
+    "10% 이상 주주이자 이사인 Durable Capital Partners가 2026년 9월 22일 주당 47.32달러에 15만 주(약 710만 달러)를 장내 매수했습니다(현재가보다 높은 가격).",
+    "2026년 5월 저점권에서 내부자 매수가 있었습니다. Mark Jones Jr. 사장(COO)이 37.50달러에 2,650주, 법무책임자 Thornthwaite가 41.50달러에 5,000주를 샀습니다. 7월 말에는 이사 Lane이 62달러에 1,600주를 샀습니다.",
+    "회사는 재작성을 해도 현금흐름에는 영향이 없고, 오히려 2023~2025년 매출과 이익이 커진다고 설명했습니다. 커미션을 자본화하면 이익이 늘어나는 구조입니다. 2026년 연간 가이던스도 유지했습니다.",
+    "Piper Sandler가 목표가를 48달러에서 56달러로 올렸습니다(투자의견은 중립 유지). KBW는 목표가를 60달러로 내렸지만 '아웃퍼폼' 의견은 유지했습니다.",
+    "10~11월에 13G/13G/A 지분 공시가 여러 건 나왔습니다(신규 13G는 11월 16일). 다만 지분이 늘었는지 줄었는지는 확인하지 못했습니다."
+   ],
+   "key_dates": [
+    "2026-11-09: 3분기 잠정실적 발표, 8-K Item 4.02, NT 10-Q 공시",
+    "2026-11-20: 나스닥 Rule 5250(c)(1) 미준수 통지 수령(11월 25일 8-K 공시)",
+    "2026-12-31: Mark Miller CEO 퇴임",
+    "2027-01-01: Mark Jones Jr. CEO 취임",
+    "2027-01-19: 나스닥 준수계획 제출 기한",
+    "2027년 2월경(추정): 4분기·연간 실적 발표 및 10-K 제출",
+    "2027-05: 나스닥 예외 유예 최대 기한(원래 마감일인 2026-11-09로부터 180일)",
+    "2027-05-01: 현행 자사주 매입 프로그램 만료"
+   ],
+   "summary": "GSHD는 영업 자체는 아직 두 자릿수로 성장하고 있습니다. 3분기 총매출은 +17%, 수입보험료는 +11%, 보유계약은 +14%였고, 연간 가이던스도 유지했습니다. 주가를 끌어내린 것은 회계 재작성(8-K 4.02)과 10-Q 제출 지연, 나스닥 통지, 로펌들의 집단소송 원고 모집이 겹친 '회계 신뢰' 문제입니다. 회사 설명대로라면 재작성은 현금에 영향이 없는 분류·인식 시점 문제이고, 과거 매출과 이익이 오히려 늘어나는 방향입니다. 이것이 사실로 확인되면 해소될 수 있는 악재입니다. 다만 SEC 코멘트 레터에서 시작됐고, 내부통제 취약점 인정이 예정돼 있으며, 재작성 완료 시점을 제시하지 않았습니다. 따라서 범위가 더 커질 가능성을 배제할 수 없습니다. 9월에 대주주 Durable이 현재가보다 높은 47달러대에서 산 것과 5월 저점권의 내부자 매수는 긍정적입니다. 반면 실적 전망 하향(12대 0)과 CEO 교체가 겹쳐 단기 모멘텀은 약합니다. 지연된 10-Q와 정정 공시가 제출되고 오류 규모가 회사 설명과 같다는 것이 확인될 때까지 관망을 권합니다.",
+   "news_tone": -1,
+   "crowd_tone": 0,
+   "tone_shift": "변화 없음",
+   "dilution": "없음",
+   "reversal_catalyst": "새로운 긍정적 소식(신기술, 대형 계약 등)은 없습니다. 가장 가까운 반전 재료는 재작성 완료입니다. 지연된 10-Q가 제출되고, 회사 설명대로 현금흐름 영향 없이 과거 이익이 늘어나는 것으로 확인되는 경우입니다.",
+   "priced_in": "판단 불가",
+   "recovery_score": 3,
+   "resolution_path": "다음이 확인되면 반등할 수 있습니다. ① 재작성을 마치고 3분기 10-Q, 10-K/A, 10-Q/A를 제출해 나스닥 규정을 다시 충족하는 것. ② 오류가 회사 설명대로 커미션 자본화와 프랜차이즈 수수료 분류에 그치고, 현금이나 사업에 영향이 없는 것. ③ 추가 오류나 SEC 집행 조치가 없는 것. ④ 4분기 실적에서 성장률(수입보험료 두 자릿수)을 유지하고, 새 CEO 체제에서 2027년 가이던스를 무난하게 제시하는 것. 이 조건이 충족되면 회계 불확실성 할인이 줄어들 수 있습니다.",
+   "resolution_timing": "재작성 완료 시점을 회사가 밝히지 않아 정확한 시점은 알 수 없습니다(불명). 확인 시점은 다음과 같습니다. 2027년 1월 19일 나스닥 준수계획 제출 기한, 2027년 2월경(추정) 4분기 실적 발표, 2027년 5월경 나스닥 유예 최대 기한(2026년 11월 9일로부터 180일).",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "Goosehead 3Q26 잠정실적 및 재작성 발표 (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001726978/000172697826000072/prelim20260930-pressreleas.htm"
+    },
+    {
+     "title": "Goosehead IR - Preliminary Third Quarter 2026 Results",
+     "url": "https://ir.gooseheadinsurance.com/news-releases/news-release-details/goosehead-insurance-inc-releases-preliminary-third-quarter-2026"
+    },
+    {
+     "title": "TipRanks - Goosehead Delays Quarterly Report Amid Restatement Review",
+     "url": "https://www.tipranks.com/news/company-announcements/goosehead-insurance-delays-quarterly-report-amid-restatement-review"
+    },
+    {
+     "title": "Coverager - Goosehead to restate financial results dating back to 2023",
+     "url": "https://coverager.com/goosehead-to-restate-financial-results-dating-back-to-2023/"
+    },
+    {
+     "title": "Reinsurance News - Goosehead estimates Q3'26 revenue growth of 17%",
+     "url": "https://www.reinsurancene.ws/goosehead-estimates-q326-revenue-growth-of-17/"
+    },
+    {
+     "title": "BusinessWire - Frank R. Cruz investigation after 15.06% decline",
+     "url": "https://www.businesswire.com/news/home/20261110320522/en/Lost-Money-on-Goosehead-Insurance-Inc.-Shares-The-Law-Offices-of-Frank-R.-Cruz-Investigates-Potential-Securities-Fraud-After-15.06-Stock-Decline"
+    },
+    {
+     "title": "StreetInsider - Goosehead gets Nasdaq notice over late 10-Q filing",
+     "url": "https://www.streetinsider.com/Corporate+News/Goosehead+Insurance+gets+Nasdaq+notice+over+late+10-Q+filing/27397714.html"
+    },
+    {
+     "title": "SEC EDGAR - GSHD 공시 목록",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001726978&type=&dateb=&owner=include&count=40"
+    },
+    {
+     "title": "Investing.com - Durable Capital Partners buys $7.1m in Goosehead shares",
+     "url": "https://www.investing.com/news/insider-trading-news/durable-capital-partners-buys-71m-in-goosehead-insurance-shares-93CH-4916301"
+    },
+    {
+     "title": "Investing.com - Goosehead president buys $99,375 in stock",
+     "url": "https://www.investing.com/news/insider-trading-news/goosehead-insurance-president-buys-99375-in-company-stock-93CH-4694206"
+    },
+    {
+     "title": "GuruFocus - Martin Thornthwaite insider buying",
+     "url": "https://www.gurufocus.com/news/8868008/insider-buying-martin-thornthwaite-acquires-shares-in-goosehead-insurance-inc-gshd"
+    },
+    {
+     "title": "Goosehead Q2 2026 10-Q (자사주 매입 한도)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001726978/000172697826000060/gshd-20260630.htm"
+    },
+    {
+     "title": "Reinsurance News - Goosehead names Mark Jones Jr as CEO",
+     "url": "https://www.reinsurancene.ws/goosehead-names-mark-jones-jr-as-ceo-mark-miller-to-retire-at-year-end/"
+    },
+    {
+     "title": "Investing.com - Q2 2026 earnings call transcript",
+     "url": "https://m.investing.com/news/transcripts/earnings-call-transcript-goosehead-beats-q2-2026-estimates-shares-rebound-after-hours-93CH-4807139?ampMode=1"
+    },
+    {
+     "title": "Defense World - Piper Sandler raises GSHD target",
+     "url": "https://www.defenseworld.net/2026/11/11/piper-sandler-issues-positive-forecast-for-goosehead-insurance-nasdaqgshd-stock-price.html"
+    },
+    {
+     "title": "GuruFocus - GSHD plunges 36% in 3 months",
+     "url": "https://www.gurufocus.com/news/9230817/goosehead-insurance-gshd-stock-plunges-36-in-3-months-is-the-50-discount-to-intrinsic-value-real"
+    }
+   ]
+  }
+ },
+ "holdings": {},
+ "short": {
+  "PANW": {
+   "short_score": 3,
+   "why_moving": "① 11/18(장 마감 후) FY27 1분기 실적 발표. 매출은 34.45억 달러로 전년보다 39% 늘었습니다(CyberArk 인수 효과 포함, 자체 성장률은 공개 안 됨). 조정 EPS는 1.05달러로 예상치 0.97달러를 넘었고, NGS ARR은 66% 늘어 97.3억 달러, RPO는 35% 늘어 210억 달러였습니다. 회사는 연간 가이던스를 '대폭 상향'했다고 밝혔고(연매출 145.2억~145.7억 달러, EPS 4.26~4.30달러), 오픈웨이트 AI 모델 플랫폼 Applied Compute를 주식 약 45억 달러에 인수하겠다고 발표했습니다. 11/19 주가는 거래량 약 3배 속에 +8.4% 올랐습니다. ② 11/23 CrowdStrike가 Zscaler를 약 439억 달러(전액 주식)에 인수한다고 발표해 업계 재편 기대가 커졌습니다. ③ 11/25 전 지역 부사장 Dan McGill이 내부고발 소송을 냈습니다. 고객 승인 전에 리셀러가 발주서를 먼저 내도록 했다는 매출 선인식 의혹입니다. 장외에서 약 -5.4% 빠졌지만 금요일까지 회복했습니다. ④ 11/30 회사 자체 뉴스 없이 +10.1%(종가 403.96달러). 'AI 연구소가 RSA-2048 암호를 깼다'는 확인되지 않은 소문에 사이버보안주 전체가 급등했습니다(CRWD +8%, ZS +9%, NET +12%). 11/17 종가 309.29달러에서 8거래일 만에 약 +30.6%입니다.",
+   "catalyst": "FY27 2분기(11~1월) 실적 발표입니다. 회사 가이던스는 매출 35.3억~35.5억 달러(+36~37%), NGS ARR 102.0억~102.2억 달러, 조정 EPS 1.01~1.03달러입니다. 그 밖의 촉매: Applied Compute 인수 완료와 AI 보안 제품 출시 소식, CrowdStrike–Zscaler 합병에 따른 업계 재편과 플랫폼 통합 기대, 연말 IT 예산 집행. 반대로 RSA 소문이 부인되면 주가가 되돌림을 받을 수 있습니다.",
+   "catalyst_date": "FY27 2분기 실적은 2027년 2월 중순으로 추정합니다(작년 같은 분기 발표일이 2026-02-17이었음, 정확한 날짜는 회사 공지 전이라 확인 불가). Applied Compute 인수 완료 시점은 확인 불가입니다.",
+   "priced_in": "이미 반영",
+   "risks": [
+    "밸류에이션 부담: FY27 EPS 가이던스 중간값 기준 PER 약 94배. 주가가 애널리스트 평균 목표가(약 409~412달러)에 이미 닿아 추가 상승 여지가 작음",
+    "소문 기반 급등: 11/30의 +10%는 확인되지 않은 RSA 암호 해독 소문 때문이고, 다음 날 1.6% 하락하는 등 되돌림이 시작되는 모습",
+    "내부고발 소송(매출 선인식 의혹): 회사는 '전혀 근거 없다'고 부인. 현재는 퇴직자 보복 소송이지만 증권 집단소송이나 SEC 조사로 번지면 회계 신뢰도에 타격",
+    "자체 성장률 불투명: 39% 성장에는 CyberArk 인수 효과가 크고, 연간 ARR 가이던스는 성장률이 26~27%로 둔화됨을 시사. GAAP 영업이익도 3.09억에서 0.96억 달러로 감소",
+    "희석: Applied Compute를 주식 45억 달러로 인수(발행주식의 약 1.4%)하고 CyberArk 인수 관련 주식 발행도 있었음",
+    "내부자 매도: 이사 Goetz가 47,500주(약 1,900만 달러) 매도를 신고(Form 144)",
+    "432달러(10월 고점) 돌파에 실패하면 이중 천장 우려. 기술적 지지선은 377달러"
+   ],
+   "exit_plan": "신규 진입이라면 추격 매수보다 377~390달러대 눌림을 기다리는 편이 낫습니다. 일부 익절: 432달러(10월 고점) 부근에 도달했는데 종가로 돌파하지 못하면 일부를 이익 실현합니다. 계속 보유: 종가가 432달러를 넘어서면 2월 실적까지 들고 가고, 실적 직전에 비중을 줄일지 다시 판단합니다. 손절·정리: 종가가 377달러 밑으로 내려가면(소문으로 오른 몫이 사라졌다는 뜻) 정리합니다. 또 매출 선인식 소송이 SEC 조사나 증권 집단소송으로 커지거나, 회사가 매출 재작성 가능성을 언급하면 즉시 정리합니다. 기간은 2월 중순 2분기 실적 발표까지이고, 이때 NGS ARR이나 가이던스가 기대에 못 미치면 정리합니다.",
+   "news_tone": 1,
+   "crowd_tone": 1,
+   "summary": "한 줄 결론: 실적은 좋지만 주가가 이미 그만큼 올라서, 지금 들어가면 1~3개월 상승 확률은 중립(3점)입니다.\n\n1분기 실적이 예상을 넘었고(매출 +39%, NGS ARR +66%), 연간 가이던스도 올렸습니다. 업계에서는 CrowdStrike가 Zscaler를 인수하며 재편이 진행 중이고, 거래량 급증도 실적이라는 실제 이벤트에 맞춰 나왔습니다. 펀더멘털 측면의 상승 근거는 진짜입니다.\n\n다만 주가는 8거래일 만에 약 31% 올라 10월 고점보다 4% 낮은 수준까지 왔습니다. 이 상승분의 상당 부분(11/30 +10%)은 확인되지 않은 RSA 암호 해독 소문에서 나왔습니다. 주가는 이미 애널리스트 평균 목표가에 닿았고, 실적 대비 주가 수준(PER 약 94배)도 높습니다.\n\n가장 가까운 확실한 촉매는 2월 중순으로 예상되는 2분기 실적이라 아직 두 달 넘게 남았습니다. 그 사이에는 소문이 꺼지면서 되돌림이 나올 위험과 매출 선인식 내부고발 소송이라는 꼬리 위험이 있습니다. 소송은 현재 퇴직자 보복 소송 단계이고 회사가 부인하고 있어 '치명적 악재가 확인된 것'은 아니지만, 계속 지켜봐야 합니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (IR)",
+     "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
+    },
+    {
+     "title": "SEC 8-K Ex.99.1 Q1 FY27 earnings release",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
+    },
+    {
+     "title": "StockTitan - PANW Q1 FY27 results & guidance",
+     "url": "https://www.stocktitan.net/news/PANW/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-z0ztbt5rypny.html"
+    },
+    {
+     "title": "Motley Fool - Why Palo Alto Networks Stock Rallied Today (2026-11-19)",
+     "url": "https://www.fool.com/investing/2026/11/19/why-palo-alto-networks-stock-rallied-today/"
+    },
+    {
+     "title": "TradingKey - Palo Alto Jumps 10% on an Unproven Encryption Rumor",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329335-palo-alto-jumps-10-percent-encryption-rumor-432-35-december-1-2026-tradingkey"
+    },
+    {
+     "title": "MarketBeat - PANW Shares Climb 10.1% (2026-11-30)",
+     "url": "https://www.marketbeat.com/instant-alerts/price-palo-alto-networks-nasdaq-panw-shares-climb-101-heres-why-2026-11-30/"
+    },
+    {
+     "title": "FX Leaders - PANW Rebounds Above $400 as Investors Look Past Lawsuit",
+     "url": "https://www.fxleaders.com/news/2026/11/30/palo-alto-networks-rebounds-above-400-as-investors-look-past-lawsuit-while-panw-stock-targets-record-highs/"
+    },
+    {
+     "title": "Sulat - Ex-executive sues Palo Alto Networks over alleged pre-booked deals",
+     "url": "https://news.sulat.com/2026/11/27/palo-alto-mcgill-lawsuit/"
+    },
+    {
+     "title": "SettlementInsight - Palo Alto Networks Ex-VP Whistleblower Suit",
+     "url": "https://settlementinsight.com/palo-alto-networks-lawsuit"
+    },
+    {
+     "title": "Benzinga - Cybersecurity Stocks Jump Thursday",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63442591/cybersecurity-stocks-jump-thursday-whats-driving-the-rally"
+    },
+    {
+     "title": "Motley Fool - PANW Q1 2027 Earnings Call Transcript",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/19/palo-alto-panw-q1-2027-earnings-call-transcript/"
+    }
+   ]
+  },
+  "PSX": {
+   "summary": "PSX는 2026년 중동(호르무즈) 사태와 러시아 정제설비 피해로 정제마진이 사상 최고 수준까지 오른 덕을 크게 봤습니다. 3분기 조정 EPS는 $14.08(순이익 $5.6B), 실현 정제마진은 배럴당 $38로 사상 최고였고, 주가는 10/19에 52주 고점 $299.39를 찍었습니다. 이후 11월에 연료 공급이 회복되면서 크랙스프레드가 급락했고(미국 3-2-1 기준 9월 약 $72 → 11월 말 약 $38~41), 정유주 전반이 7거래일 연속 하락했습니다. PSX도 고점 대비 약 20% 빠져 $236 부근까지 내려갔습니다. 최근 5일 +6.7% 반등은 12/2 골드만삭스의 매수 상향(목표가 $305)과 호르무즈 추가 공격 이후 디젤 가격 반등(ULSD +4.6%)이 겹친 결과입니다. 회사 펀더멘털은 오히려 좋아졌습니다. 3분기 순부채를 $3.8B 줄였고, 배당을 인상했으며, 경영진은 높은 마진이 2027년 상당 기간 이어질 것으로 봅니다. 확인된 치명적 악재(회계 문제, 대규모 희석, 소송)는 없습니다. 다만 단기 주가는 회사 고유 이슈보다 크랙스프레드와 중동 지정학에 좌우되는 사이클 베타 성격이 강합니다. 4분기 실적(2027년 2월 초 예상)은 전년 대비로는 매우 좋겠지만, 3분기보다는 마진이 꺾인 게 이미 알려져 있습니다. 증권사 목표가가 일제히 오르고 있어 상승 여력은 있지만, 공급 정상화로 마진이 더 떨어질 위험도 그만큼 큽니다. 그래서 중립보다 약간 긍정인 3점으로 봅니다.",
+   "short_score": 3,
+   "why_moving": "상승 국면: 호르무즈 해협 사태와 러시아 정제설비 피해로 디젤 공급이 막혀 크랙스프레드가 사상 최고를 기록했습니다. 3분기(10/28 발표) 조정 EPS는 $14.08로 전년 동기 $1.0B 대비 약 5.6배인 $5.6B를 벌었고, 실현마진은 $38/bbl로 사상 최고였습니다. 그 결과 10/19 52주 고점 $299.39를 찍었습니다. 하락 국면(11월, -7.6%): 연료 공급이 회복되고 수요가 둔해지면서 정제마진이 수개월 만의 최저로 떨어졌습니다(Bloomberg 11/26). 3-2-1 스프레드는 9월 약 $72에서 11월 말 약 $38~41로 내려왔고, 'Hormuz 트레이드'가 되돌려지며 MPC·VLO·PSX가 7거래일 연속 하락했습니다. PSX는 고점 대비 약 -20.6%였습니다. 반등(최근 5일 +6.7%): 12/2 골드만삭스가 중립에서 매수로 올리고 목표가 $305를 제시했습니다(정제 운영 개선, 부채 감축 가속, 미드스트림 저평가). 같은 날 호르무즈 추가 공격으로 디젤이 4.6% 뛰었습니다. 이 밖에 Wells Fargo가 목표가 $346, Citi가 $302로 올렸습니다.",
+   "catalyst": "① 2026년 4분기 실적과 2027년 자본배분 가이던스 발표(부채 감축 목표, 자사주 매입 확대 여부). ② 중동(호르무즈·후티) 긴장 재고조와 낮은 미국 디젤 재고(1억 배럴 미만, 22년 최저 보도)로 인한 크랙스프레드 재확대. ③ 골드만을 비롯한 증권사의 연이은 상향(90일간 목표가 상향 18건, 하향 0건). ④ 겨울철 난방유·디젤 수요 시즌. 회사 고유의 신규 계약이나 지수 편입 같은 이벤트는 확인 불가.",
+   "catalyst_date": "4분기 실적 2027-02-02 전후(추정, 회사 확정 공지 확인 불가). 미국 EIA 주간 재고는 매주 수요일. 중동 지정학 이벤트는 날짜 불명.",
+   "priced_in": "이미 반영",
+   "risks": [
+    "크랙스프레드 추가 하락: 공급 회복으로 정제마진이 수개월 최저(Bloomberg 11/26)이고, 11월 쌓인 투기적 숏 포지션이 그대로 남아 있음",
+    "중동 긴장 완화나 호르무즈 정상화 시 '지정학 프리미엄'이 한꺼번에 빠질 위험",
+    "4분기 실적이 3분기(실현마진 $38/bbl) 대비 크게 꺾이고, 마케팅·화학(폴리에틸렌 마진) 부진이 이어질 가능성",
+    "미국 정제제품 재고 증가(10/30~11/20 매주 증가)",
+    "사이클 정점 논쟁: 2026년 이익을 정점(peak earnings)으로 보고 멀티플이 깎일 가능성",
+    "Elliott 등 행동주의 관련 새로운 이벤트는 2026년 3월 이사 선임 이후 확인 불가. 미드스트림 분리 기대가 약해질 수 있음"
+   ],
+   "exit_plan": "보유 기간은 4분기 실적 발표(2027년 2월 초)까지 최대 약 2~3개월로 잡습니다. 1차 목표 $280~285(고점 $299 부근 저항 전), 2차 목표 $300 근처(골드만 목표가 $305)이며, 도달하면 분할 매도합니다. 3-2-1 크랙스프레드가 $35 아래로 계속 떨어지거나 중동 휴전·호르무즈 정상화가 공식화되면 근거가 깨진 것으로 보고 정리합니다. 손절은 11월 저점 $236을 종가로 이탈할 때(약 -7%)입니다. 4분기 실적에서 2027년 마진 지속 발언이 철회되거나 자사주 매입이 축소되면 반등 시 매도합니다.",
+   "news_tone": 1,
+   "crowd_tone": 0,
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "Goldman Sachs upgrades Phillips 66 to Buy (Investing.com)",
+     "url": "https://www.investing.com/news/analyst-ratings/phillips-66-stock-rating-upgraded-by-goldman-sachs-on-refining-midstream-outlook-93CH-5060588"
+    },
+    {
+     "title": "Goldman Sachs Upgrades PSX to Buy With $305 Target (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9235878/goldman-sachs-upgrades-phillips-66-psx-to-buy-with-305-target"
+    },
+    {
+     "title": "MarketBeat: PSX rating raised to Buy at Goldman (2026-12-02)",
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-phillips-66-nyse-psx-stock-rating-raised-to-buy-at-the-goldman-sachs-group-2026-12-02/"
+    },
+    {
+     "title": "Phillips 66 Q3 2026 results (Benzinga/BusinessWire)",
+     "url": "https://www.benzinga.com/node/62647885"
+    },
+    {
+     "title": "Phillips 66 Posts Record $5.6 Billion Profit as Refining Margins Soar (Oilprice)",
+     "url": "https://oilprice.com/Company-News/Phillips-66-Posts-Record-56-Billion-Profit-as-Refining-Margins-Soar.html"
+    },
+    {
+     "title": "RBN: Q3 2026 earnings calls - P66 higher refinery throughputs",
+     "url": "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-p66-reports-higher-refinery-throughputs"
+    },
+    {
+     "title": "CNBC: Refinery stocks fall as crack spreads narrow (2026-11-23)",
+     "url": "https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html"
+    },
+    {
+     "title": "Benzinga: Marathon, Phillips 66, Valero head for 7th straight loss",
+     "url": "https://www.benzinga.com/markets/equities/26/11/63600208/marathon-phillips-66-valero-seventh-straight-loss-hormuz-refiners-crack-spread"
+    },
+    {
+     "title": "Bloomberg: Oil refining profits crash with global fuel supply rebounding (2026-11-26)",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-26/oil-refining-profits-crash-with-global-fuel-supply-rebounding"
+    },
+    {
+     "title": "Investing.com: Diesel prices rebound after fresh Strait of Hormuz attacks",
+     "url": "https://uk.investing.com/news/stock-market-news/diesel-prices-rebound-after-fresh-strait-of-hormuz-attacks-93CH-5013761"
+    },
+    {
+     "title": "Seeking Alpha: Phillips 66 adds two directors to avoid proxy battle with Elliott",
+     "url": "https://seekingalpha.com/news/4562305-phillips-66-adds-two-directors-to-avoid-proxy-battle-with-elliott"
+    },
+    {
+     "title": "Phillips 66 Q4 2025 earnings call transcript (Motley Fool) - capital allocation framework",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/04/phillips-66-psx-q4-2025-earnings-call-transcript/"
+    }
+   ]
+  },
+  "MPC": {
+   "short_score": 3,
+   "why_moving": "MPC는 2026년 10월 14일 종가 기준 사상 최고가(약 $485)를 찍은 뒤 크게 떨어졌습니다. 회사 고유의 악재는 아니었고 정유 업종 전체가 함께 하락한 것입니다.\n① 10월 27일: 전쟁 종식 가능성이 거론되면서 '전시 정제마진이 정점을 찍었다'는 우려가 커졌습니다. 이날 VLO -8%, MPC -7% 등 정유주가 2025년 4월 이후 가장 크게 떨어졌습니다.\n② 11월 3일: 3분기 실적은 아주 좋았습니다. 조정 EPS $26.93, 조정 EBITDA $11.7B, 정제설비 가동률 100%, 배당 10% 인상, 자사주 매입 한도 $5B 추가. 그런데도 다음 날인 11월 4일 -8.1% 하락해 전형적인 '고점 실적' 반응이 나왔습니다.\n③ 11월: 미 걸프만 3-2-1 크랙스프레드가 10월보다 약 30% 하락했습니다. 주된 원인은 휘발유 마진 약화입니다. 걸프 해상 원유 수송이 회복되면서 유가도 월간 하락했습니다. 11월 18일에는 업종 전체가 매도돼 MPC -5.2%였고, 11월 25일까지 8거래일 연속 하락해 누적 -16%, 종가 $346.27을 기록했습니다.\n④ 최근 5일 +6.6% 반등: 11월 30일 +3.3%에 이어 12월 1~2일 호르무즈 해협에서 유조선이 기뢰에 맞는 사건이 이어졌습니다. 이란은 역내 에너지 인프라를 공격하겠다고 위협했고, 유가는 하루 +$4 이상 올랐습니다. 지정학적 공급 우려가 다시 커진 것이 반등 배경입니다.\nSEC 공시에서 회계 문제, 대규모 희석, 경영진 교체 같은 구조적 악재는 확인되지 않았습니다. Mid-Con 자산 매각과 걸프코스트 재투자 계획은 3분기 실적 때 이미 발표된 내용입니다.",
+   "catalyst": "① 호르무즈 해협 긴장 재고조: 12월 초 유조선 기뢰 피격과 이란의 인프라 공격 위협이 이어지고 있어 공급 차질 우려가 다시 커지는 중입니다. 경유(디젤) 마진은 러시아 경유 공급 감소 등으로 구조적으로 강세라는 분석도 있습니다.\n② 경영진 발언에 따르면 전 세계 정제능력 약 1,000만 배럴/일이 가동 중단 상태입니다(평소보다 약 300만 배럴 많음). 업황이 공급 부족 쪽에 있다는 뜻입니다.\n③ 자사주 매입: 기존 한도에 $5B가 추가됐고, 분기마다 수십억 달러를 주주에게 돌려주고 있어 하락 시 매수 지지 요인이 됩니다. 주당 $1.10 배당은 12월 10일 지급됩니다.\n④ 2027년 1월 말~2월 초 4분기 실적 발표: 11월 마진이 크게 줄었지만 10월 마진은 매우 높았습니다. 전년 대비 여전히 높은 이익과 주주환원 규모를 확인할 기회입니다.\n⑤ 겨울철 난방유·경유 수요와 일부 정유사의 정기보수 지연 효과가 끝나는 시점.",
+   "catalyst_date": "2026-12-10 배당 지급(주당 $1.10)과 12월 내내 호르무즈 관련 뉴스 흐름이 이어집니다. 4분기 실적 발표는 2027년 1월 말~2월 초로 예상되지만 정확한 날짜는 아직 발표되지 않았습니다(확인 불가).",
+   "priced_in": "판단 불가",
+   "risks": [
+    "정제마진 정상화: 11월 걸프코스트 크랙스프레드가 10월보다 약 30% 하락했습니다. 시장은 이익 정점(peak earnings)을 우려하고 있어, PER 6.6배라는 저평가 지표가 함정일 수 있습니다",
+    "지정학 리스크가 해소되면(휴전·평화 협상, 해상 수송 정상화) 10월 27일처럼 정유주가 하루에 7~8% 급락할 수 있습니다",
+    "공급 과잉: ING는 2027년 원유 공급 과잉을 예상합니다. 미국 휘발유·경유 재고도 증가하고 있습니다",
+    "애널리스트 시각이 엇갈립니다. 씨티는 목표가를 $518에서 $415로 내렸고, 제프리스는 9월에 Hold로 하향했습니다. 최근 90일 투자의견 하향 2건, 상향 0건입니다",
+    "최근 5일 반등(+6.6%)은 호르무즈 사건 뉴스에 기댄 것이라 뉴스가 잠잠해지면 되돌림이 나올 수 있습니다",
+    "4분기 가이던스: 정제설비 가동률이 95%로 낮아질 예정이고, 4분기 마진이 크게 둔화된 것으로 확인될 가능성이 있습니다"
+   ],
+   "exit_plan": "1차 목표는 $410~415입니다(11월 13일 종가 수준이자 씨티의 하향 목표가). 이 구간에서는 일부 차익실현을 권합니다. 크랙스프레드가 다시 확대되면 2차 목표는 $440 부근입니다. 보유 기간은 4분기 실적 발표(2027년 1월 말~2월 초)까지로 잡으세요. 정리 조건: ① 종가가 11월 25일 저점 $346을 깨면 손절합니다(약 -9%). ② 미국-이란 휴전이나 협상 소식으로 유가와 크랙스프레드가 함께 급락하면 정리합니다. ③ 12월 걸프코스트 3-2-1 크랙스프레드가 11월보다 더 떨어지는 추세가 확인되면 비중을 줄이세요.",
+   "news_tone": 0,
+   "crowd_tone": 0,
+   "summary": "MPC가 사상 최고가 대비 약 22% 떨어진 것은 회사 고유의 악재 때문이 아닙니다. 전쟁 특수로 높아졌던 정제마진이 정점을 지났다는 우려 속에 정유 업종 전체가 다시 가격을 매긴(재평가된) 결과입니다. 3분기 실적은 사상 최대급이었고 배당 인상과 자사주 매입 한도 $5B 추가도 있어 펀더멘털과 주주환원은 탄탄합니다. 다만 11월 크랙스프레드가 30% 하락한 것은 실제 데이터입니다.\n12월 초 호르무즈 해협 기뢰 사건으로 지정학적 프리미엄이 일부 돌아와 단기 반등(+6.6%)이 나왔습니다. 대규모 자사주 매입과 낮은 PER이 하방을 받쳐 줍니다. 하지만 상승 여부가 회사 자체의 사건보다 지정학 뉴스와 마진 흐름에 달려 있어 방향성 확신은 낮습니다.\n가까운 촉매는 4분기 실적 정도이고, 이마저 마진 둔화를 확인시킬 수 있습니다. 1~3개월 상승 가능성은 중립인 3점입니다. 제외할 만한 치명적 악재는 없습니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "MPC Q3 2026 Earnings Release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001510295/000151029526000069/mpcq32026earningsrelease.htm"
+    },
+    {
+     "title": "MPC 10-Q Q3 2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001510295/000151029526000071/mpc-20260930.htm"
+    },
+    {
+     "title": "Pulse 2.0 - MPC Q3 2026 $7.4B net income, $11.7B adj. EBITDA",
+     "url": "https://pulse2.com/marathon-petroleum-reports-7-4-billion-in-third-quarter-2026-net-income-and-11-7-billion-in-adjusted-ebitda/"
+    },
+    {
+     "title": "Trefis - MPC 8-day losing streak, 16% loss (2026-11-26)",
+     "url": "https://www.trefis.com/stock/mpc/articles/629287/marathon-petroleum-stock-extends-an-8-day-losing-streak-to-a-16-loss/2026-11-26"
+    },
+    {
+     "title": "Trefis - What moved MPC stock (2026-11-19)",
+     "url": "https://www.trefis.com/stock/mpc/articles/626943/what-moved-marathon-petroleum-stock/2026-11-19"
+    },
+    {
+     "title": "GuruFocus - MPC up 3.3% (Nov 30)",
+     "url": "https://www.gurufocus.com/news/9230708/marathon-petroleum-corp-mpc-stock-up-33-but-gf-value-says-overvalued-gf-score-66100"
+    },
+    {
+     "title": "Benzinga - Refiner stocks worst day since April 2025",
+     "url": "https://www.benzinga.com/markets/equities/26/10/62634697/refiner-stocks-valero-marathon-worst-day-since-april-2025-iran-russian-diesel"
+    },
+    {
+     "title": "24/7 Wall St - Refiner stocks worst day since tariff shock",
+     "url": "https://247wallst.com/investing/2026/10/28/refiner-stocks-just-had-their-worst-day-since-the-tariff-shock/"
+    },
+    {
+     "title": "OGJ - North American refiners benefit from strong margins",
+     "url": "https://ogj.com/general-interest/economics-markets/news/55422138/north-american-refiners-benefit-from-strong-margins-as-distillate-markets-remain-tight"
+    },
+    {
+     "title": "Reuters via Investing.com - Oil extends gains on Hormuz shipping attacks (Dec 2, 2026)",
+     "url": "https://investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
+    {
+     "title": "StockAnalysis - MPC price history",
+     "url": "https://stockanalysis.com/stocks/mpc/history/"
+    }
+   ]
+  },
+  "ANF": {
+   "short_score": 3,
+   "why_moving": "2026-11-24 3분기(FY2026) 실적이 예상을 크게 넘었습니다. 매출은 14.35억달러로 11% 늘었고 동일점포매출은 6% 늘었습니다. 브랜드별로 Abercrombie는 +12%(동일점포 +6%), Hollister는 +11%(동일점포 +5%)였습니다. 주당순이익(EPS)은 3.82달러로 62% 늘었고, 시장 예상은 3.09달러였습니다. 영업이익률은 15.5%로 회사 가이던스 13~14%를 넘었습니다. 연간 가이던스도 올렸습니다. 매출 성장률은 약 6%, EPS는 13.70~13.90달러입니다. 4분기 가이던스는 매출 약 +7%, EPS 4.40~4.60달러입니다. 연간 자사주 매입은 최소 5억달러를 유지했고, 연초 이후 주식 수가 9% 줄었습니다. 발표 당일 주가는 20~25% 급등했고 거래량은 평소의 약 4배였습니다. 다만 3분기 EPS에는 관세(IEEPA) 환급금이 주당 약 0.40달러, 연간 가이던스에는 약 2.15달러 포함돼 있습니다. 환급금을 빼면 3분기는 약 3.42달러, 연간은 약 11.6달러로 추정됩니다(제 계산). 발표 뒤 Needham은 목표가를 165달러에서 190달러로 올렸습니다.",
+   "catalyst": "① 1월 ICR 컨퍼런스 전후 연말 시즌(홀리데이) 매출 업데이트. 회사가 매년 이때 4분기 가이던스를 다시 확인하거나 수정합니다. ② 4분기·연간 실적 발표와 2027 회계연도 첫 가이던스. ③ 4분기 최소 1.2억달러 자사주 매입. ④ 실적 발표 후 증권사 목표가 상향(최근 90일 8건 상향, 0건 하향).",
+   "catalyst_date": "연말 시즌 업데이트는 2027년 1월 중순 ICR 컨퍼런스 무렵으로 예상되지만 정확한 날짜는 확인 불가입니다. 4분기 실적은 2027년 3월 초로 예상되며 날짜는 확인 불가입니다.",
+   "priced_in": "이미 반영",
+   "risks": [
+    "이익의 질: 연간 EPS 가운데 약 2.15달러가 일회성 관세 환급금입니다. 2027 회계연도에는 이 효과가 사라져, 겉으로 보이는 EPS 성장률이 낮아지거나 역성장할 수 있습니다.",
+    "1월 연말 시즌 업데이트 위험: 회사가 연말 매출 업데이트 때 가이던스를 낮추면 주가가 크게 빠질 수 있습니다. 과거 'Revised view' 발표 후 17% 넘게 하락한 기사가 있습니다(시점은 확인 불가).",
+    "가격 부담: 현재 주가 187달러가 실적 후 올라간 Needham 목표가 190달러와 거의 같아 증권사 목표가 기준 상승 여력이 작습니다. 52주 고점에서 2% 아래라서 차익 실현 매물이 나올 수 있습니다.",
+    "재고가 7.63억달러로 1년 전보다 4.5% 늘었습니다. 연말 할인 판매가 늘면 이익률이 떨어질 수 있습니다.",
+    "관세 정책이 다시 바뀌거나 새 관세가 생기면 원가가 오를 수 있습니다.",
+    "의류 소매업 특유의 유행 변화와 소비 둔화 위험이 있습니다."
+   ],
+   "exit_plan": "목표는 190~200달러 구간(현재가 대비 +2~7%)에서 일부 이익을 확정하는 것입니다. 1월 연말 시즌 업데이트에서 4분기 가이던스(매출 약 +7%, EPS 4.40~4.60달러)를 유지하거나 올리면 2027년 3월 실적 발표까지 보유할 수 있습니다. 가이던스를 낮추거나 동일점포매출이 둔화하면 바로 정리합니다. 실적 급등일의 상승분을 반납하고 170달러를 밑돌면 손절합니다. 보유 기간은 최대 3개월입니다.",
+   "news_tone": 2,
+   "crowd_tone": 1,
+   "summary": "ANF는 3분기에 16분기 연속 성장, 예상을 넘는 실적, 연간 가이던스 상향을 발표해 하루 20% 넘게 급등했고 지금은 52주 고점 부근입니다. 회사가 확인할 치명적 악재는 찾지 못했습니다(유상증자, 소송, 경영진 교체 등). 펀더멘털은 좋아지고 있고 자사주 매입도 꾸준합니다. 다만 이익의 상당 부분이 일회성 관세 환급금입니다. 환급금을 뺀 연간 EPS는 약 11.6달러로 추정되며, 이 기준 주가수익비율(PER)은 약 16배입니다. 주가는 이미 상향된 목표가 근처까지 올라 좋은 소식이 상당 부분 반영된 상태입니다. 1~3개월 안의 핵심 이벤트는 1월 연말 시즌 업데이트 하나이고, 결과에 따라 오를 수도 내릴 수도 있습니다. 단기 상승 가능성은 중립(3점)으로 봅니다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "SEC 8-K: Q3 FY2026 Press Release",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001018840/000101884026000052/q32026pressrelease.htm"
+    },
+    {
+     "title": "Abercrombie posts record third-quarter sales (StockTitan)",
+     "url": "https://www.stocktitan.net/news/ANF/abercrombie-fitch-co-reports-third-quarter-fiscal-2026-2dii8udhgn0h.html"
+    },
+    {
+     "title": "Earnings call transcript: Abercrombie & Fitch Q3 2026 beats estimates, shares jump (Investing.com)",
+     "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-abercrombie--fitch-q3-2026-beats-estimates-shares-jump-93CH-4978605"
+    },
+    {
+     "title": "Abercrombie Defies Freight Headwinds, Delivers Record Sales, Raises Outlook (Needham PT $190)",
+     "url": "https://www.webull.com/news/15980037469266944"
+    },
+    {
+     "title": "Abercrombie & Fitch Soars 37% on a $100M Tariff Refund (Q2, 247WallSt)",
+     "url": "https://247wallst.com/investing/2026/08/26/abercrombie-fitch-soars-37-on-a-100m-tariff-refund-and-raised-guidance-ross-stores-holds-flat/"
+    },
+    {
+     "title": "Abercrombie Down More Than 17% on Revised View (Nasdaq)",
+     "url": "https://www.nasdaq.com/articles/abercrombie-down-more-17-revised-view-issues-business-update"
+    }
+   ]
+  },
+  "VLO": {
+   "short_score": 3,
+   "why_moving": "1) 2026년 상승 배경: 미국-이란 전쟁과 호르무즈 해협 차질, 그리고 중동·러시아 정제설비 차질로 디젤 크랙스프레드가 사상 최고 수준까지 올랐습니다. 그 덕에 VLO는 올해 약 100% 올랐고, 10월에는 52주 고점 약 $424를 찍었습니다. 3분기(10/22 발표) 조정 EPS는 $23.90로 컨센서스 약 $20.30을 웃돌았습니다(전년 $3.66). 배럴당 정제마진은 $39.24로 전년 $13.14의 약 3배였고, 증가분은 대부분 디젤 마진에서 나왔습니다. 10/30에는 LyondellBasell의 옛 휴스턴 정제소 인수 계약도 발표했습니다. 2) 11월 조정: 개별 기업 악재는 확인되지 않았습니다. '마진이 정점을 찍었다'는 우려와 원유 약세가 겹치면서 정유 섹터 전체가 팔렸습니다. 11/4에 장중 최대 약 8%, 11/18에 약 4~5.5% 빠졌고, 정유주가 7거래일 연속 하락하기도 했습니다. 고점 대비 낙폭은 최대 약 29.5%였습니다. 디젤 수출 금지 검토 리스크도 남아 있었습니다. 3) 최근 5일 +9.9% 반등: 캘리포니아·멕시코 정제소 차질로 지역 크랙스프레드가 넓어졌다는 보도가 있습니다. 그날 VLO는 4.6% 올라 $355 수준이었다고 하지만, 이 기사는 날짜와 다른 매체 교차확인이 되지 않았습니다. 12/1 기준 디젤 그로스 스프레드는 약 $71/bbl로 여전히 높습니다. 정제사들이 유지보수를 미루며 가동률을 최대로 올리고 있고, 미국 재고는 계절 평균보다 9~14% 낮다고 보도됐습니다.",
+   "catalyst": "① 2027년 1월 28일 4분기·연간 실적 발표: 4분기에도 디젤 마진이 높아 EPS는 크게 나올 가능성이 높습니다. 다만 투자자들은 실적 자체보다 자사주 매입·배당 확대와 2027년 마진 전망에 더 반응할 것으로 봅니다. ② 겨울철 디젤 수요와 낮은 재고: 유지보수를 미룬 탓에 2027년 설비 차질 가능성이 거론되고 있고(Morningstar DBRS), 이 경우 크랙스프레드가 높게 유지될 수 있습니다. ③ 캘리포니아·멕시코·중동 정제설비 차질 같은 공급 쇼크가 이어지는지 여부. ④ 증권사 목표가: 최근 90일 동안 상향 16건, 하향 2건입니다(Citi $490 상향, BofA $465로 하향, Goldman 12/2 목표가 하향 $384·매수 유지). ⑤ 휴스턴 정제소 인수 진행 상황. 반대로 미-이란 종전 합의나 디젤 수출 제한은 주가를 끌어내릴 수 있는 촉매입니다.",
+   "catalyst_date": "2027-01-28 4분기 실적 발표(확정). 매주 수요일 EIA 재고 발표. 디젤 수출 규제 결정과 미-이란 협상 일정은 불명",
+   "priced_in": "이미 반영",
+   "risks": [
+    "미-이란 종전이나 호르무즈 완전 정상화로 크랙스프레드가 급격히 줄어들 위험(Citi 등이 정유주 급락 트리거로 지목)",
+    "트럼프 행정부의 디젤 수출 금지·제한(9월 공식 검토, 90일 금지안 보도). 전면 금지 시 걸프코스트 재고 과잉과 마진 붕괴 우려",
+    "역사적 최고 마진에 따른 '피크 마진' 리스크: 4분기 실적이 좋아도 2027년 마진이 정상화될 것이라는 전망이 주가를 누를 수 있음",
+    "BTIG 지적: 정유 지수가 200주 이동평균보다 50% 이상 높은 수준으로, 과거에는 이후 8주 안에 하락한 경우가 많았음",
+    "높은 변동성: 11월 중 하루 -5~8% 급락이 여러 번 나옴",
+    "12/2 Goldman 목표가 하향($384)처럼 증권사 목표가 하향이 시작되는 조짐(같은 기간 등급 하향 2건)"
+   ],
+   "exit_plan": "목표가는 $390~$400입니다. 이 구간은 Goldman 목표가 $384를 지나 10월 고점 $424로 되돌아가는 중간 지점입니다. 1월 28일 실적 발표 전후에 반등이 나오면 그때 일부 또는 전부 익절하세요. 손절 기준은 다음과 같습니다. 11월 저점인 $320대 초중반(종가 기준)을 깨면 정리합니다. 미-이란 종전 합의가 발표되거나 디젤 수출 제한이 확정되면 가격과 상관없이 즉시 정리합니다. NYMEX 디젤 스프레드가 $50/bbl 아래로 떨어져도 정리합니다. 보유 기간은 실적 발표 직후인 2월 초까지로 두세요.",
+   "news_tone": 0,
+   "crowd_tone": 0,
+   "summary": "VLO는 2026년 이란 전쟁발 디젤 대란의 최대 수혜주 중 하나입니다. 3분기 EPS $23.90, 배럴당 마진 $39로 펀더멘털은 기록적입니다. 11월에 '피크 마진' 우려로 고점 대비 약 22~30% 조정을 받았는데, 기업 고유의 악재는 확인되지 않았습니다. 회계 문제, 대규모 증자, 경영진 이슈 같은 치명적 악재도 찾지 못했습니다. 최근 5일 +10% 반등은 캘리포니아·멕시코 정제 차질과 여전히 높은 디젤 스프레드(약 $71/bbl) 덕분입니다. 1월 28일 실적은 강할 것으로 보이지만, 시장은 이미 고마진을 알고 있어 서프라이즈 여지는 제한적입니다. 결국 단기 주가는 실적보다 지정학(종전 여부)과 정책(디젤 수출 규제) 같은 거시 이벤트에 크게 좌우됩니다. 상승 여력(목표가 $384~$490)과 급락 리스크가 비슷한 수준이어서 중립인 3점으로 평가합니다. 트레이딩으로 접근한다면 손절선을 분명히 두는 것을 권합니다.",
+   "confidence": "낮음",
+   "sources": [
+    {
+     "title": "Valero 10-Q (Q3 2026) - SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001035002/000162828026067679/vlo-20260930.htm"
+    },
+    {
+     "title": "Valero Energy Reports Third Quarter 2026 Results (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-valero-energy-reports-third-quarter-2026-results"
+    },
+    {
+     "title": "Zacks: Valero Q3 earnings top estimates on refining strength",
+     "url": "https://www.zacks.com/stock/news/3013255/valero-energy-q3-earnings-top-estimates-on-refining-strength"
+    },
+    {
+     "title": "MarketBeat: Goldman Sachs lowered Valero price target (2026-12-02)",
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-the-goldman-sachs-group-has-lowered-expectations-for-valero-energy-nyse-vlo-stock-price-2026-12-02/"
+    },
+    {
+     "title": "Valero Energy stock: Goldman Sachs lowers target to 384 dollars",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/valero-energy-stock-goldman-sachs-lowers-target-to-384-dollars/70580550"
+    },
+    {
+     "title": "Yahoo Finance: What Sent Valero Energy Stock Lower? (Nov 18)",
+     "url": "https://finance.yahoo.com/energy/articles/sent-valero-energy-stock-lower-124140999.html"
+    },
+    {
+     "title": "Benzinga: Marathon, Phillips 66, Valero Head for 7th Straight Loss",
+     "url": "https://www.benzinga.com/markets/equities/26/11/63600208/marathon-phillips-66-valero-seventh-straight-loss-hormuz-refiners-crack-spread"
+    },
+    {
+     "title": "Chartmill: Refiners' Strong Profits Meet a Sharp Selloff",
+     "url": "https://www.chartmill.com/news/VLO/Chartmill-58234-Refiners-Strong-Profits-Meet-a-Sharp-Selloff-in-a-Test-of-Peak-Margin-Fears"
+    },
+    {
+     "title": "FinExus: Outages send Valero surging 4.6%",
+     "url": "https://api.finexus.net/api/news/earnings/130926/html"
+    },
+    {
+     "title": "Energy News Beat: Refiners put off maintenance to chase diesel",
+     "url": "https://energynewsbeat.co/downstream/refiners-put-off-maintenance-to-chase-diesel-as-venezuelas-heavy-crude-slips/"
+    },
+    {
+     "title": "CNBC: Trump seriously considering diesel export ban",
+     "url": "https://www.cnbc.com/2026/09/28/diesel-oil-trump-export-ban-fuel-prices.html"
+    },
+    {
+     "title": "CNBC: U.S., Iran hold separate mediator talks",
+     "url": "https://www.cnbc.com/2026/09/29/us-iran-war-trump-hormuz-.html"
+    },
+    {
+     "title": "Seeking Alpha: Refiner stocks among this year's biggest winners",
+     "url": "https://seekingalpha.com/news/4635806-refiner-stocks-rally-this-year"
+    },
+    {
+     "title": "Yahoo Finance: Crude is sliding but diesel isn't",
+     "url": "https://finance.yahoo.com/energy/articles/crude-sliding-diesel-isn-t-160500544.html"
+    }
+   ]
+  },
+  "GPN": {
+   "short_score": 3,
+   "why_moving": "최근 주가는 실적보다 사모펀드(PE)의 인수 관련 보도에 따라 움직였다. ① 11/5 3분기 실적: 조정 EPS 3.58달러(+10%)로 컨센서스를 소폭 넘었다. 2026년 가이던스(조정 EPS 13.60~13.80달러)는 유지했고, Worldpay 비용 시너지 목표는 6.5억 달러로 올렸다. 다만 GAAP EPS는 1.06달러로 약했다. 실적 후 11/10 52주 고점권(종가 약 101.6달러)까지 올랐다. ② 11/12 약 -12%: CD&R·GTCR이 비상장화(take-private) 인수 추진을 접었다는 Reuters 보도가 나왔다. 11/17에도 -5% 추가 하락했다. ③ 11/20 +13.6%(거래량 약 3.3배, 스크리너가 잡은 급등일): Bloomberg가 GTCR이 부채 포함 약 500억 달러 규모의 인수를 검토한다고 보도했다. 같은 날 장 마감 후 GTCR(지분 16.35%, 최대주주)이 13G를 13D로 바꿔 제출했다. 공시에는 '전체 지분 인수 제안 가능성 포함, 전략적 거래 검토'라는 문구가 들어갔다. ④ 11/24 Reuters는 Blackstone·Apollo·Warburg Pincus가 인수 자금 출자를 논의 중이라고 보도했다(+3.5%). ⑤ 12/2 +3.6%: 회사가 UBS 기술 컨퍼런스 참석을 철회해 거래가 진행 중이라는 추측이 커졌다. 철회 사유는 공식적으로 확인되지 않았다. 따라서 11/20의 거래량 급등은 기관이 조용히 매집한 흔적이라기보다 공개된 M&A 뉴스에 반응한 이벤트성 거래로 보는 것이 맞다.",
+   "catalyst": "GTCR(Blackstone·Apollo·Warburg 공동 출자 가능성)의 정식 인수 제안이나 확정 계약(definitive agreement) 발표, 또는 이사회 특별위원회 구성 공시. 보조 촉매는 2027년 2월 4분기 실적과 2027년 첫 공식 가이던스, 그리고 Worldpay 시너지 진척이다.",
+   "catalyst_date": "인수 제안·계약: 날짜 불명. 12월 2일 UBS 컨퍼런스 철회로 협상 진전 추측이 나오지만 확인되지 않았다. 12/10 배당락(0.25달러). 2027-01-09 GTCR 보유분 중 35%의 락업(일정 기간 매도 금지) 해제. 2027-02-17(예정) 4분기 실적 발표.",
+   "priced_in": "이미 반영",
+   "risks": [
+    "인수 무산 위험: 11/12에 '인수 추진 중단' 보도만으로 하루 -12%가 났다. 무산이 확인되면 85~88달러 이하로 되돌아갈 수 있다. Reuters도 거래 규모와 회사 사정 때문에 자금 조달이 복잡하다고 보도했다.",
+    "인수가가 높지 않을 가능성: 부채 포함 약 500억 달러는 현재 시가총액(약 255억 달러)에 순부채 약 220억 달러 안팎(추정)을 더한 수준과 크게 다르지 않다. 확정 시 남은 상승 여력이 10~15% 안팎에 그칠 수 있다(추정치).",
+    "GTCR 스탠드스틸 조항: 지분 5% 초과 보유 중에는 추가 매수가 제한된다. 이사회 동의 없이는 공개매수가 어려워 협상이 길어질 수 있다.",
+    "락업 해제 물량: 2027-01-09에 GTCR 보유분 35%(약 1,500만 주)의 매도 제한이 풀린다. 인수가 무산되면 매물 부담이 생긴다.",
+    "펀더멘털 약점: 높은 부채, 음(-)의 잉여현금흐름 지적, GAAP 이익 부진, Worldpay 통합 실행 위험이 있다. 증권사 컨센서스는 Hold, 평균 목표가는 약 98.8달러로 현재가와 비슷하다.",
+    "확인 불가: 2026년 Elliott 지분 변동 여부"
+   ],
+   "exit_plan": "이벤트 드리븐(인수 기대) 포지션으로만 접근한다. ① 정식 인수 발표 시: 발표가의 95% 이상에 도달하면 차익을 실현한다. 남은 스프레드는 규제·자금조달 위험 대비 작다. ② 인수 중단·무산 보도가 나오면 즉시 정리하고, 손절선은 11/20 급등 전 수준인 약 88달러 아래로 잡는다. ③ 2027-01-09 락업 해제 전까지 구체적 진전(제안가 공개, 특별위원회 구성, 확정 계약)이 없으면 비중을 줄인다. ④ 길어도 2027-02-17 실적 전후까지만 보유하고, 그 뒤에는 2027 가이던스를 보고 다시 판단한다. ⑤ 103달러(52주 고점) 위로 루머만으로 오르면 일부 정리한다.",
+   "news_tone": 1,
+   "crowd_tone": 0,
+   "summary": "GPN은 스크리너 입력값처럼 52주 고점 대비 6% 아래로, 바닥권 종목이 아니다. 주가 흐름은 최대주주 GTCR의 인수 추진 여부에 달려 있다. 사실로 확인된 것은 세 가지다. GTCR이 11/20 13D를 제출해 전체 인수 제안 가능성을 밝혔고, 대형 PE들이 출자를 논의 중이라는 보도가 있으며, 회사가 12/2 UBS 컨퍼런스 참석을 철회했다. 반면 제안가와 확정 계약은 아직 없다. 3분기 실적은 무난했다(조정 EPS 소폭 상회, 가이던스 유지, 시너지 목표 상향). 다만 고부채와 Worldpay 통합 부담 때문에 펀더멘털만으로 단기 상승 동력은 약하다. 현재가 95달러는 인수 기대를 상당 부분 반영하고 있다. 확정되면 추가 상승은 제한적(+10~15% 추정)이고, 무산되면 하락폭(-10~15%)이 비슷하거나 더 클 수 있는 이분법적 구조다. 가까운 촉매가 있지만 이미 상당 부분 반영됐다고 보고 3점(중립)으로 평가한다. 투자한다면 이벤트 베팅으로 보고 손절 기준을 엄격히 지켜야 한다. 개인투자자 여론은 신뢰할 만한 자료를 확인하지 못해 0으로 매겼다.",
+   "confidence": "보통",
+   "sources": [
+    {
+     "title": "Global Payments 8-K Q3 2026 실적 보도자료 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001123360/000112336026000091/exhibit99120260930.htm"
+    },
+    {
+     "title": "Global Payments Q3 2026: Worldpay Synergy Target Raised to $650 Million (247wallst)",
+     "url": "https://247wallst.com/cards/global-payments-q3-2026-earnings-gpn-01m6ntjmq900v0dbneyymbsdpm"
+    },
+    {
+     "title": "GPN Q3 earnings beat estimates (Zacks)",
+     "url": "https://www.zacks.com/stock/news/3024800/gpn-q3-earnings-beat-estimates-on-genius-growth-margins-rise"
+    },
+    {
+     "title": "Global Payments Q3 2026 earnings summary (Quartr)",
+     "url": "https://quartr.com/events/global-payments-inc-gpn-q3-2026_3g4iKIv1"
+    },
+    {
+     "title": "CD&R and GTCR reportedly end talks to acquire Global Payments (The Paypers)",
+     "url": "https://thepaypers.com/mergers-aquisitions-and-investments/news/cdr-and-gtcr-reportedly-drop-pursuit-of-global-payments"
+    },
+    {
+     "title": "GTCR says it may propose to buy all of Global Payments (MLQ)",
+     "url": "https://mlq.ai/news/gtcr-says-it-may-propose-to-buy-all-of-global-payments-a-week-after-reports-it-dropped-its-pursuit/"
+    },
+    {
+     "title": "Blackstone Leads Talks to Back GTCR's $50 Billion Global Payments Deal (PYMNTS)",
+     "url": "https://www.pymnts.com/news/acquiring/2026/blackstone-warburg-pincus-and-apollo-weigh-backing-50-billion-global-payments-acquisition/"
+    },
+    {
+     "title": "GTCR Seeks Equity Backing for US$50B Global Payments Buyout (FintechNewsCH)",
+     "url": "https://fintechnews.ch/funding/global-payments-buyout-gtcr-blackstone-apollo/87382/"
+    },
+    {
+     "title": "Global Payments Jumps 10% on a GTCR Takeover Report (TradingKey)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262317695-global-payments-jumps-10-percent-gtcr-takeover-report-gpn-92-32-pivot-november-23-2026-tradingkey"
+    },
+    {
+     "title": "What Triggered The Move In Global Payments Stock? (Trefis)",
+     "url": "https://www.trefis.com/stock/gpn/articles/624902/what-triggered-the-move-in-global-payments-stock/2026-11-13"
+    },
+    {
+     "title": "Global Payments (GPN) Gains After Exiting UBS Conference Amid Takeover Interest (GuruFocus)",
+     "url": "https://www.gurufocus.com/news/9235516/global-payments-gpn-gains-after-exiting-ubs-conference-amid-takeover-interest"
+    },
+    {
+     "title": "GPN Forecast and Price Target (MarketBeat)",
+     "url": "https://www.marketbeat.com/stocks/NYSE/GPN/forecast/"
+    },
+    {
+     "title": "Yahoo Finance GPN quote",
+     "url": "https://finance.yahoo.com/quote/GPN/"
+    }
+   ]
+  }
+ },
+ "rank": {
+  "key": [
+   "ACMR",
+   "CVI",
+   "GSHD",
+   "GTM",
+   "ICHR",
+   "MXL",
+   "SNDK",
+   "UCTT",
+   "|",
+   "ANF",
+   "GPN",
+   "MPC",
+   "PANW",
+   "PSX",
+   "VLO"
+  ],
+  "best_ideas": "1) MXL: 바닥권 후보 중 유일하게 '매수 고려' 판정입니다. 펀더멘털이 좋아지는 중이고(매출 +72%, 4분기 두 자릿수 성장 가이던스, 1.6T 앞당김), 아직 덜 반영됐으며, 희석이 없습니다. 2027년 1월 말~2월 초 4분기 실적이라는 확인 시점도 분명합니다. 시장이 금리 인상과 AI 반도체 변동성 속에 있으니 4분기 실적 전후로 나눠 사는 것이 적절합니다. Silicon Motion 중재 결과는 꼭 지켜봐야 합니다.\n2) PSX: 단기 후보 가운데 증권사 의견이 가장 한쪽으로 모였습니다(상향 18건, 하향 0건, 골드만 매수 상향). 부채 감축과 미드스트림 저평가라는 회사 고유의 근거도 있습니다. 정유주를 하나만 고른다면 PSX입니다. 다만 크랙스프레드와 중동 정세에 크게 좌우되므로 손절 기준을 정해 두세요.\n3) (보조) GTM 또는 ACMR: GTM은 FCF 대비 매우 싼 가치평가와 13D 대주주의 매수로 하방이 단단합니다. ACMR는 순현금 9억 달러에 희석이 없어 반도체 장비 업종 대표로 볼 만합니다. 다만 각각 2027년 2월 가이던스와 2027-01-10 수출통제 결정을 확인한 뒤 들어가는 편이 낫습니다.",
+  "bottom": {
+   "MXL": {
+    "ticker": "MXL",
+    "score": 4,
+    "reason": "바닥권 후보 중 유일하게 '매수 고려' 판정입니다. 실적이 좋아지는 중이고(4분기 전분기 대비 +10~19% 가이던스, 1.6T 출하 앞당김), 아직 덜 반영됐으며, 희석 공시도 없습니다. 4분기 실적이라는 확인 시점도 분명합니다. Silicon Motion 중재 결과라는 꼬리위험이 있어 5점이 아닌 4점입니다."
+   },
+   "ACMR": {
+    "ticker": "ACMR",
+    "score": 3,
+    "reason": "같은 반도체 장비 업황인 ICHR·UCTT 가운데 가장 낫다고 봅니다. 순현금이 약 9억 달러이고, 180일 안 희석이 없으며, 가이던스를 올렸습니다. 다만 2027-01-10 수출통제 유예 만료라는 결과가 크게 갈릴 이벤트가 있어 3점입니다."
+   },
+   "SNDK": {
+    "ticker": "SNDK",
+    "score": 3,
+    "reason": "순현금 구조, 분기 FCF $5.7B, $14B 자사주 매입으로 재무는 후보 중 가장 탄탄합니다. 다만 NAND 가격 하락 사이클 우려가 이미 반영된 상태(priced_in '이미 반영')이고, PER 3배가 정점 이익 함정일 수 있습니다. 내부자도 매도만 하고 있어 MXL보다 낮습니다."
+   },
+   "GTM": {
+    "ticker": "GTM",
+    "score": 3,
+    "reason": "FCF가 시가총액의 약 40%를 넘고, 13D 대주주 HighSage가 추가 매수했으며, 자사주 매입도 하고 있어 하방은 단단합니다. 하지만 하락 원인이 AI 대체라는 구조적 문제이고 매출 바닥이 아직 확인되지 않아 MXL보다 낮게 봤습니다."
+   },
+   "ICHR": {
+    "ticker": "ICHR",
+    "score": 2,
+    "reason": "ACMR와 같은 장비 업황이지만 상대적으로 약합니다. FCF 적자, 이익률 15%대, 두 고객 의존도 75%이고 올해 ATM 증자도 있었습니다. 장비 업종 대표 자리는 ACMR에 주고 2점으로 낮췄습니다."
+   },
+   "UCTT": {
+    "ticker": "UCTT",
+    "score": 2,
+    "reason": "실적 성장은 강합니다. 하지만 $400M ATM으로 시가총액 대비 대규모 희석이 진행 중이고(잔여 약 $193M), 전환사채 레버리지도 있어 상한 규칙상 최대 2점입니다. 장비 업종 안에서도 ACMR·ICHR보다 위험이 큽니다."
+   },
+   "CVI": {
+    "ticker": "CVI",
+    "score": 2,
+    "reason": "약 1/3 규모의 희석이 확인됐고, 9.25% 고금리 차입과 사이클 고점 인수 논란이 있어 상한 규칙상 최대 2점입니다. 인수 완료라는 촉매는 있지만, 주가가 발행가를 밑돌아 대기 물량(오버행) 부담이 큽니다."
+   },
+   "GSHD": {
+    "ticker": "GSHD",
+    "score": 1,
+    "reason": "회계 재작성(8-K 4.02), 10-Q 제출 지연, 나스닥 통지, 내부통제 취약점 인정 예정이 겹쳐 있습니다. 해결 시점도 불명이라 후보 중 가장 낮습니다. 영업 성장과 대주주 매수가 있지만 회계 불확실성이 이를 압도합니다."
+   }
+  },
+  "short": {
+   "PSX": {
+    "ticker": "PSX",
+    "score": 4,
+    "reason": "정유주 3개(PSX·MPC·VLO) 가운데 가장 낫다고 봅니다. 90일간 목표가 상향 18건에 하향 0건이고, 골드만이 매수로 올렸습니다. 부채 감축과 미드스트림 저평가라는 회사 고유의 근거도 있습니다. 디젤 재고가 낮은 겨울 시즌이라는 점도 유리합니다."
+   },
+   "ANF": {
+    "ticker": "ANF",
+    "score": 3,
+    "reason": "실적 서프라이즈와 가이던스 상향이 실제로 나왔고, 자사주 매입도 꾸준합니다. 다만 52주 고점 부근이고 목표가에 거의 닿았으며, EPS에 일회성 관세 환급이 섞여 있습니다. 1월 연말 시즌 업데이트 결과가 위아래 어느 쪽으로든 갈릴 수 있어 중립입니다."
+   },
+   "GPN": {
+    "ticker": "GPN",
+    "score": 3,
+    "reason": "GTCR의 13D 제출과 PE 출자 보도로 가까운 촉매는 분명합니다. 하지만 인수가 확정되면 추가 상승 여력이 +10~15% 수준이고, 무산되면 그만큼 이상 빠질 수 있는 이분법 구조입니다. 기대가 상당 부분 반영돼 있어 중립입니다."
+   },
+   "VLO": {
+    "ticker": "VLO",
+    "score": 2,
+    "reason": "1/28 실적 발표 날짜가 확정돼 있지만, 정유 업황 안에서 PSX보다 근거가 약합니다. 골드만이 목표가를 내렸고, 디젤 수출 규제 위험이 있으며, 분석 신뢰도도 '낮음'입니다. 같은 업황 규칙에 따라 낮췄습니다."
+   },
+   "MPC": {
+    "ticker": "MPC",
+    "score": 2,
+    "reason": "자사주 매입이 하방을 받쳐 주지만, 최근 90일 투자의견이 하향 2건에 상향 0건이고 씨티가 목표가를 내렸습니다. 반등도 호르무즈 뉴스에 기대고 있습니다. 정유주 중 PSX보다 열위라 2점입니다."
+   },
+   "PANW": {
+    "ticker": "PANW",
+    "score": 2,
+    "reason": "실적은 좋지만 8거래일 만에 31% 올라 PER이 약 94배이고, 주가가 평균 목표가에 이미 닿았습니다. 상승분의 상당 부분이 확인되지 않은 RSA 소문에서 나왔고, 매출 선인식 내부고발 소송도 있습니다. 1~3개월 기준 위험 대비 보상이 가장 나쁩니다."
+   }
+  }
+ }
+}

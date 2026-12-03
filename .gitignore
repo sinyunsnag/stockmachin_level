@@ -6,3 +6,4 @@ data/cache/
 reports/
 .env
 research/*.pkl
+data/long/

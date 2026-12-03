@@ -1,4 +1,4 @@
-"""'바닥권 고래 매집' 점수 모델 (v3: 백테스트로 검증된 요소만 사용).
+"""'바닥권 고래 매집' 점수 모델. 주의: 2005~2024년 20년 검증에서 초과수익이 확인되지 않았다 (README '20년 검증 결과').
 
 원점수 80 = 고래 매집 40 + 바닥 성숙·할인 30 + 변동성 수축 10 → 100점으로 환산(score100).
 검증되지 않은 수급 점수(13F 기관·내부자·공매도)는 v3에서 제거했다.
@@ -185,6 +185,7 @@ def trade_plan(m: dict) -> dict:
     stop = min(stop, entry * (1 - MIN_STOP))   # 너무 촘촘하면 일상 변동에 털린다
     risk = entry - stop
     return dict(
+        target50=entry * 1.5,                                                  # 검증된 매도 기준: +50% 또는 1년
         entry=entry, entry_type=entry_type, stop=stop, risk_pct=risk / entry,
         target1=entry + 2 * risk,                                              # 1차: 2R
         target2=max(entry + 3 * risk, m["l52"] + 0.5 * (m["h52"] - m["l52"])),  # 2차: 52주 범위 50% 회복

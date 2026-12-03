@@ -8,7 +8,7 @@ from dataclasses import dataclass
 class StrategyConfig:
     # ── 유니버스 / 유동성 필터 ─────────────────────────────
     min_price: float = 3.0              # 페니스톡 제외
-    max_price: float = 100.0            # '저가' 상한 (CLI --max-price)
+    max_price: float = float("inf")     # 가격 상한 없음 ("저가" = 고점 대비 하락폭으로 판단, min_drawdown). CLI --max-price 로만 제한
     min_market_cap: float = 300e6       # 시총 3억 달러 미만 제외 (all 유니버스에서만 적용)
     min_dollar_volume: float = 5e6      # 50일 평균 거래대금 하한 (고래가 들어올 수 있는 유동성)
 
@@ -27,3 +27,5 @@ class StrategyConfig:
     top_n: int = 20                     # 최종 추천 개수
     min_score100: float = 55.0          # 최종 추천 최소 점수 (100점 환산)
     ai_top_n: int = 8                   # Claude 가 뉴스·공시를 조사할 상위 종목 수
+    short_top_n: int = 12               # 단기 상승 후보 수 (바닥권과 무관)
+    short_ai_n: int = 6                 # 그중 Claude 가 단기 판단할 종목 수

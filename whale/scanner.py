@@ -1,6 +1,6 @@
-"""스캔 파이프라인 (검증된 로직만).
+"""스캔 파이프라인.
 
-시세 → 바닥권 필터 → 고래 매집·바닥 성숙·변동성 수축 점수(백테스트 검증) → 상위 종목
+시세 → 바닥권 필터 → 고래 매집·바닥 성숙·변동성 수축 점수 → 상위 종목 (20년 검증에서 초과수익 없음: README 참고)
 → 경고: 주도 섹터 내 단독 급락(검증) / 선행 신호: 애널리스트 전망 변화·13D 공시
 """
 from __future__ import annotations
@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 
 import pandas as pd
 
-from . import early
+from . import bottom, early
 from .config import StrategyConfig
 from .data import BENCH, download
 from .gics_ko import industry_ko, sector_ko
@@ -74,17 +74,37 @@ def scan(tickers: list[str], cfg: StrategyConfig, period: str = "2y",
             stats[ps.fail_reason.split(" (")[0]] += 1
             continue
         stats["필터 통과"] += 1
-        scored.append((t, ps))
+        fx = bottom.features(features, len(df) - 1, ps.metrics, ps.metrics["parts"], ps.total, ps.whale, bench)
+        scored.append((t, ps, fx, bottom.news_jump(df, bench)))
 
-    scored.sort(key=lambda x: x[1].total, reverse=True)
-    picks = [_row(t, ps, meta, sectors) for t, ps in scored if ps.score100 >= cfg.min_score100][: cfg.top_n]
+    # 바닥권 통과 종목 전체 안에서 '크게 움직일 가능성' 순위 (20년 검증: 고래 점수 순서는 효과 없음)
+    move = bottom.move_percentile([fx for _, _, fx, _ in scored])
+    order = sorted(range(len(scored)), key=lambda k: -move[k])
+    picks = []
+    for k in order[: cfg.top_n]:
+        t, ps, fx, jump = scored[k]
+        r = _row(t, ps, meta, sectors)
+        r.update(move=float(move[k]), move_band=bottom.band(move[k]), jump=jump)
+        picks.append(r)
     scenarios = summarize_samples(samples)
     for r in picks:
         r["scenarios"] = scenarios_for(scenarios, r["metrics"]["setup"], r["grade"])
+    print(f"  증권사 목표가 변경 조회 (최근 90일): {len(picks)}종목", flush=True)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(3) as ex:
+        for r, a in zip(picks, ex.map(lambda r: bottom.analyst_flow(r["ticker"]), picks)):
+            r["analyst"] = a
     print(f"  선행 신호 조회 (애널리스트 전망·13D): {len(picks)}종목", flush=True)
     _add_early(picks)
     stats["추천"] = len(picks)
-    return picks, dict(stats, as_of=str(last_date.date()), market_breadth=market_breadth(data))
+    print("  단기 상승 후보 추리기 (잔차 모멘텀·급등·목표가)", flush=True)
+    from .short_term import candidates as short_candidates
+    try:
+        shorts = short_candidates(data, targets, bench, meta, cfg.short_top_n)
+    except Exception as e:  # noqa: BLE001
+        print(f"  [warn] 단기 후보 실패: {e}")
+        shorts = []
+    return picks, dict(stats, as_of=str(last_date.date()), market_breadth=market_breadth(data), short=shorts)
 
 
 def check_holdings(hold: dict, cfg: StrategyConfig, use_cache: bool = True) -> list[dict]:

@@ -195,3 +195,18 @@ def test_real_price_uses_previous_month_cpi_when_splicing(monkeypatch):
     monkeypatch.setattr("whale.outlook.fred", lambda _: cpi)
     monkeypatch.setattr("whale.outlook._monthly_close", lambda _: prices)
     assert real_price().tolist() == pytest.approx([1.20, 1.20])
+
+
+def test_timing_rules_stay_invested_unless_both_signals_fall():
+    from whale.timing import rules
+    idx = pd.date_range("2000-01-31", periods=30, freq="ME")
+    rf = pd.Series(0.002, index=idx)
+    up = pd.Series(0.02, index=idx)
+    sig = rules(up, rf)
+    assert sig["둘 다 하락 시 현금 (기본)"].iloc[12:].all()
+    crash = pd.Series([0.02] * 15 + [-0.08] * 15, index=idx)
+    sig = rules(crash, rf)
+    both = sig["둘 다 하락 시 현금 (기본)"]
+    assert not both.iloc[-1] and not sig["10개월선"].iloc[-1] and not sig["12개월 모멘텀"].iloc[-1]
+    # 하락 첫 달에는 아직 두 신호가 모두 꺾이지 않는다 (미래 정보 없음)
+    assert both.iloc[15]

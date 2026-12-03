@@ -33,6 +33,18 @@ STOCK_SCHEMA = {
         "early_signs": {"type": "array", "items": {"type": "string"}},
         "key_dates": {"type": "array", "items": {"type": "string"}},
         "summary": {"type": "string"},
+        "news_tone": {"type": "integer", "description": "최근 30일 기사 논조 -2(매우 부정)~+2(매우 긍정)"},
+        "crowd_tone": {"type": "integer", "description": "개인투자자 여론(레딧·X·StockTwits 등) -2~+2, 확인 불가면 0"},
+        "tone_shift": {"type": "string", "enum": ["좋아지는 중", "변화 없음", "나빠지는 중"],
+                       "description": "최근 2주 논조가 그 전보다 어떻게 바뀌었나"},
+        "dilution": {"type": "string", "enum": ["최근 증자·발행 있음", "발행 등록만 있음", "없음", "확인 불가"],
+                     "description": "최근 180일 유상증자·전환사채·S-3/424B 공시"},
+        "reversal_catalyst": {"type": "string", "description": "분위기를 바꿀 만한 새 소식(신기술·대형 계약·업황 반전 등), 없으면 '없음'"},
+        "priced_in": {"type": "string", "enum": ["아직 덜 반영", "이미 반영", "판단 불가"],
+                      "description": "그 소식이 주가에 이미 반영됐는지"},
+        "recovery_score": {"type": "integer", "description": "회복 가능성 1(매우 낮음)~5(매우 높음)"},
+        "resolution_path": {"type": "string", "description": "하락 원인이 풀리는 경로 (무엇이 확인되면 반등하나)"},
+        "resolution_timing": {"type": "string", "description": "그 경로가 확인될 시점 (날짜·이벤트, 모르면 '불명')"},
         "confidence": {"type": "string", "enum": ["높음", "보통", "낮음"]},
         "sources": {"type": "array", "items": {
             "type": "object",
@@ -40,8 +52,41 @@ STOCK_SCHEMA = {
             "required": ["title", "url"], "additionalProperties": False}},
     },
     "required": ["verdict", "drop_cause", "drop_nature", "fatal_risks", "catalysts", "early_signs",
-                 "key_dates", "summary", "confidence", "sources"],
+                 "key_dates", "summary", "news_tone", "crowd_tone", "tone_shift", "dilution",
+                 "reversal_catalyst", "priced_in", "recovery_score", "resolution_path", "resolution_timing",
+                 "confidence", "sources"],
     "additionalProperties": False,
+}
+
+SHORT_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "short_score": {"type": "integer", "description": "향후 1~3개월 상승 가능성 1(매우 낮음)~5(매우 높음)"},
+        "why_moving": {"type": "string", "description": "최근 주가가 움직인 이유 (사실 기반)"},
+        "catalyst": {"type": "string", "description": "앞으로 1~3개월 주가를 올릴 수 있는 촉매, 없으면 '없음'"},
+        "catalyst_date": {"type": "string", "description": "촉매 날짜·이벤트, 모르면 '불명'"},
+        "priced_in": {"type": "string", "enum": ["아직 덜 반영", "이미 반영", "판단 불가"]},
+        "risks": {"type": "array", "items": {"type": "string"}},
+        "exit_plan": {"type": "string", "description": "언제 팔지 (목표·기간·무엇이 틀리면 정리)"},
+        "news_tone": {"type": "integer", "description": "최근 30일 기사 논조 -2~+2"},
+        "crowd_tone": {"type": "integer", "description": "개인투자자 여론 -2~+2, 확인 불가면 0"},
+        "summary": {"type": "string"},
+        "confidence": {"type": "string", "enum": ["높음", "보통", "낮음"]},
+        "sources": STOCK_SCHEMA["properties"]["sources"],
+    },
+    "required": ["short_score", "why_moving", "catalyst", "catalyst_date", "priced_in", "risks", "exit_plan",
+                 "news_tone", "crowd_tone", "summary", "confidence", "sources"],
+    "additionalProperties": False,
+}
+
+_RANK_ITEM = {"type": "object", "properties": {
+    "ticker": {"type": "string"}, "score": {"type": "integer"}, "reason": {"type": "string"}},
+    "required": ["ticker", "score", "reason"], "additionalProperties": False}
+RANK_SCHEMA = {
+    "type": "object",
+    "properties": {"bottom": {"type": "array", "items": _RANK_ITEM}, "short": {"type": "array", "items": _RANK_ITEM},
+                   "best_ideas": {"type": "string", "description": "전체 후보 중 지금 가장 좋은 1~3개와 이유"}},
+    "required": ["bottom", "short", "best_ideas"], "additionalProperties": False,
 }
 
 HOLD_SCHEMA = json.loads(json.dumps(STOCK_SCHEMA))
@@ -101,7 +146,8 @@ def _claude_cli() -> str | None:
     return str(cands[0]) if cands else None
 
 
-def _ask_cli(exe: str, prompt: str, schema: dict, max_searches: int = 8, *, system: str = SYSTEM) -> dict | None:
+def _ask_cli(exe: str, prompt: str, schema: dict, max_searches: int = 8, *,
+             system: str = SYSTEM, timeout: int = 900) -> dict | None:
     """Claude Code 비대화형(-p) 호출. 구독 로그인으로 실행되며 웹 검색·페이지 읽기만 허용한다."""
     import subprocess
     import tempfile
@@ -112,8 +158,11 @@ def _ask_cli(exe: str, prompt: str, schema: dict, max_searches: int = 8, *, syst
            "--json-schema", json.dumps(schema, ensure_ascii=False)]
     try:
         out = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
-                             cwd=tempfile.gettempdir(), timeout=900)
+                             cwd=tempfile.gettempdir(), timeout=timeout)
         res = json.loads(out.stdout)
+    except subprocess.TimeoutExpired:
+        print(f"    Claude CLI 응답 시간 초과 ({timeout}초)", flush=True)
+        return None
     except Exception as e:  # noqa: BLE001
         print(f"    Claude CLI 실패: {e}", flush=True)
         return None
@@ -179,11 +228,11 @@ def _ask(client, prompt: str, schema: dict, max_searches: int = 8, *, system: st
     return None
 
 
-def research(prompt: str, schema: dict, *, system: str) -> dict | None:
+def research(prompt: str, schema: dict, *, system: str, cli_timeout: int = 900) -> dict | None:
     """기존 Claude 조회 도구로 별도의 리서치 질문을 실행한다."""
     exe = _claude_cli()
     if exe:
-        return _ask_cli(exe, prompt, schema, system=system)
+        return _ask_cli(exe, prompt, schema, system=system, timeout=cli_timeout)
     client = _client()
     if client is None:
         return None
@@ -208,7 +257,55 @@ def _stock_prompt(r: dict, today: str) -> str:
     return (f"오늘은 {today}입니다. 아래 종목을 점검해 주세요.\n\n"
             f"{json.dumps(facts, ensure_ascii=False, indent=1)}\n\n"
             "1) 고점 대비 하락의 원인과 성격(일시적/구조적), 2) 치명적 악재 여부, 3) 향후 3~6개월 촉매와 일정, "
-            "4) 아직 기사화가 덜 된 선행 징후를 조사해 판정해 주세요.")
+            "4) 아직 기사화가 덜 된 선행 징후를 조사해 판정해 주세요.\n"
+            "5) 뉴스·여론: 최근 30일 기사 논조와 개인투자자 커뮤니티(레딧·X·StockTwits 등) 여론을 각각 -2~+2로 매기고, "
+            "최근 2주 논조가 좋아지는지 나빠지는지 판단하세요. 6) 최근 180일 유상증자·전환사채·S-3/424B 발행 공시가 있는지 "
+            "SEC EDGAR 에서 확인하세요. 7) 분위기를 바꿀 만한 새 소식(신기술, 대형 계약, 업황 반전 등)이 있으면 적고, "
+            "그것이 주가에 이미 반영됐는지 판단하세요. 여론 점수는 사실 확인 없이 분위기만 기록하는 값입니다.\n"
+            "8) 최종 판단: 하락 원인이 해결 가능한 문제인지(업황·일회성·자금조달·소송 등) 구조적 문제인지(경쟁력 상실·"
+            "회계·사업 축소) 따져, 무엇이 확인되면 반등하는지(resolution_path)와 그 시점(resolution_timing)을 적고 "
+            "향후 6~12개월 회복 가능성을 1~5점으로 매기세요. 5점은 '해결 경로가 분명하고 아직 덜 반영됨', "
+            "1점은 '구조적 문제이거나 망할 위험'입니다. 주가가 이미 많이 빠졌다는 사실만으로 점수를 올리지 마세요.")
+
+
+def _short_prompt(s: dict, today: str) -> str:
+    facts = {
+        "종목": f"{s['name']} ({s['ticker']})", "섹터/업종": f"{s['sector_ko']} / {s['industry_ko']}",
+        "가격": round(s["price"], 2), "최근 5일": f"{s['ret5']:+.1%}", "최근 1개월": f"{s['ret21']:+.1%}",
+        "52주 고점 대비": f"{s['hi52']:+.0%}",
+        "잔차 모멘텀 순위": f"{s['resid_rank']}/{s['universe_n']}" if s.get("resid_rank") else "-",
+        "최근 10일 거래량 급등": s["jump"] or "없음",
+        "증권사 최근 90일": s.get("analyst") or "-",
+    }
+    return (f"오늘은 {today}입니다. 아래 종목이 앞으로 1~3개월 안에 오를 만한지 판단해 주세요. "
+            "바닥권 여부와 무관하게 단기 관점입니다.\n\n"
+            f"{json.dumps(facts, ensure_ascii=False, indent=1)}\n\n"
+            "1) 최근 주가가 움직인 이유, 2) 앞으로 1~3개월 촉매와 날짜(실적, 제품 출시, 규제 결정, 계약, 지수 편입, "
+            "업황 변화 등), 3) 그 촉매가 이미 주가에 반영됐는지, 4) 위험 요인, 5) 언제 팔지를 조사하세요. "
+            "기사 논조와 개인투자자 여론을 각각 -2~+2로 매기세요. 마지막으로 향후 1~3개월 상승 가능성을 1~5점으로 "
+            "매기세요. 5점은 '분명한 촉매가 가까이 있고 아직 덜 반영됨', 1점은 '이미 다 반영됐거나 악재 위험이 큼'입니다. "
+            "이미 많이 올랐다는 사실만으로 점수를 올리지 마세요.")
+
+
+def _rank_prompt(stocks: dict, shorts: dict, market: dict | None, today: str) -> str:
+    keep = ("verdict", "drop_nature", "fatal_risks", "catalysts", "resolution_path", "resolution_timing",
+            "priced_in", "dilution", "news_tone", "summary", "confidence")
+    b = {t: {k: v.get(k) for k in keep if k in v} for t, v in stocks.items()}
+    keep_s = ("why_moving", "catalyst", "catalyst_date", "priced_in", "risks", "summary", "confidence")
+    s = {t: {k: v.get(k) for k in keep_s if k in v} for t, v in shorts.items()}
+    mk = {k: market.get(k) for k in ("stance", "market_view")} if market else None
+    return (f"오늘은 {today}입니다. 아래는 개별 조사가 끝난 후보들입니다. 새로 검색하지 말고 이 자료만으로 "
+            "후보끼리 서로 비교해 점수를 다시 매기세요.\n\n"
+            f"[시장] {json.dumps(mk, ensure_ascii=False)}\n"
+            f"[바닥권 후보: 6~12개월 회복 가능성] {json.dumps(b, ensure_ascii=False)}\n"
+            f"[단기 후보: 1~3개월 상승 가능성] {json.dumps(s, ensure_ascii=False)}\n\n"
+            "규칙:\n"
+            "- 각 목록 안에서 상대 비교로 1~5점을 주세요. 목록마다 가장 좋은 종목은 4점 이상, 가장 나쁜 종목은 2점 이하로 "
+            "하고, 3점은 목록의 절반을 넘지 않게 하세요.\n"
+            "- 회계 재작성·감사 문제, 상장 유지 기준 위반, 파산·유동성 위험, 확인된 대규모 희석이 있으면 최대 2점입니다.\n"
+            "- 해결 경로와 시점이 분명하고 아직 덜 반영된 종목일수록 높게, 이미 반영됐거나 촉매가 불명확할수록 낮게 주세요.\n"
+            "- 같은 업황에 묶인 종목(예: 정유주 여러 개)은 그중 가장 나은 하나만 높게 주세요.\n"
+            "- reason 에는 다른 후보와 비교해 왜 그 점수인지 한두 문장으로 쓰세요.")
 
 
 def _hold_prompt(h: dict, today: str) -> str:
@@ -248,13 +345,16 @@ def _market_prompt(outlook: dict, picks: list[dict], today: str) -> str:
             "(섹터 쏠림, 비중, 매수 시점)을 주세요. 정량 지표와 뉴스가 엇갈리면 그 사실을 분명히 적으세요.")
 
 
-def review(picks: list[dict], outlook: dict, top_n: int = 8, holdings: list[dict] | None = None) -> dict:
+def review(picks: list[dict], outlook: dict, top_n: int = 8, holdings: list[dict] | None = None,
+           shorts: list[dict] | None = None, short_n: int = 6) -> dict:
     """{"market": {...}|None, "stocks": {ticker: {...}}, "holdings": {ticker: {...}}, "source": "cli"|"api"|"file"|"none"}"""
     today = f"{date.today():%Y-%m-%d}"
     path = AI_DIR / f"{date.today():%Y%m%d}.json"
     cached = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"market": None, "stocks": {}}
     cached.setdefault("holdings", {})
+    cached.setdefault("short", {})
     holdings = holdings or []
+    shorts = shorts or []
 
     # 1순위: Claude Code CLI(구독 로그인), 2순위: ANTHROPIC_API_KEY
     exe, client = _claude_cli(), None
@@ -263,7 +363,8 @@ def review(picks: list[dict], outlook: dict, top_n: int = 8, holdings: list[dict
     else:
         client = _client()
         if client is None:
-            src = "file" if (cached.get("market") or cached.get("stocks") or cached.get("holdings")) else "none"
+            src = "file" if (cached.get("market") or cached.get("stocks") or cached.get("holdings")
+                             or cached.get("short")) else "none"
             return {**cached, "source": src}
         ask, src = (lambda prompt, schema, n=8: _ask(client, prompt, schema, n)), "api"
 
@@ -278,6 +379,14 @@ def review(picks: list[dict], outlook: dict, top_n: int = 8, holdings: list[dict
             if res:
                 cached["stocks"][p["ticker"]] = res
                 save()   # 중간에 끊겨도 완료분은 남긴다
+        short_todo = [s for s in shorts[:short_n] if s["ticker"] not in cached["short"]]
+        if short_todo:
+            print(f"  Claude 단기 상승 판단: {len(short_todo)}종목", flush=True)
+        for s, res in zip(short_todo, ex.map(lambda s: ask(_short_prompt(s, today), SHORT_SCHEMA), short_todo)):
+            print(f"    {s['ticker']}: {str(res['short_score']) + '점' if res else '실패'}", flush=True)
+            if res:
+                cached["short"][s["ticker"]] = res
+                save()
         hold_todo = [h for h in holdings if h["ticker"] not in cached["holdings"]]
         if hold_todo:
             print(f"  Claude 보유 종목 점검: {len(hold_todo)}종목", flush=True)
@@ -286,6 +395,17 @@ def review(picks: list[dict], outlook: dict, top_n: int = 8, holdings: list[dict
             if res:
                 cached["holdings"][h["ticker"]] = res
                 save()
+    stocks_now = {p["ticker"]: cached["stocks"][p["ticker"]] for p in picks[:top_n] if p["ticker"] in cached["stocks"]}
+    shorts_now = {s["ticker"]: cached["short"][s["ticker"]] for s in shorts[:short_n] if s["ticker"] in cached["short"]}
+    key = sorted(stocks_now) + ["|"] + sorted(shorts_now)
+    if (stocks_now or shorts_now) and (cached.get("rank") or {}).get("key") != key:
+        print("  Claude 후보 비교 순위 (상대 평가)", flush=True)
+        rk = ask(_rank_prompt(stocks_now, shorts_now, cached.get("market"), today), RANK_SCHEMA, 1)
+        if rk:
+            cached["rank"] = {"key": key, "best_ideas": rk.get("best_ideas", ""),
+                              "bottom": {x["ticker"]: x for x in rk.get("bottom", [])},
+                              "short": {x["ticker"]: x for x in rk.get("short", [])}}
+            save()
     if not cached.get("market") and picks:
         print("  Claude 시장 종합", flush=True)
         cached["market"] = ask(_market_prompt(outlook, picks, today), MARKET_SCHEMA, 10)
