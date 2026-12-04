@@ -1,20 +1,20 @@
-"""미국주식 가격 전망과 매수·매도 판단.
+"""미국주식 시장 신호 · 관심 종목 분석기.
+
+흐름: ① 시장 신호(지수 보유/현금) → ② 숫자로 후보 추리기(바닥권·단기) → ③ Claude·내 판단 → ④ 성과 채점.
 
 사용 예:
-  python main.py forecast KLIC MXL          # 3개월 가격 시나리오와 매수 판단
-  python main.py forecast KLIC --held       # 보유 중인 종목의 보유·매도 판단
-  python main.py momentum                   # 잔차 모멘텀 월간 교체 후보 (콘솔)
-  python main.py rebound --slots 3          # 공개 촉매가 있는 급락 반등 후보 최대 3개
-  python main.py scan                       # 전체 분석 → reports/분석리포트_YYYYMMDD.docx
-  python main.py scan --setup base          # 장기 바닥형만 (가장 안정적)
-  python main.py scan --max-price 30        # $30 이하만
-  python main.py scan --no-ai               # Claude 점검 생략
-  python main.py analyze KLIC MXL           # 개별 종목 상세 (콘솔)
+  python main.py scan                       # 전체 분석 → reports/분석리포트_YYYYMMDD.docx (매일 자동 실행: run_daily.bat)
+  python main.py scan --ai-top 20 --short-ai 10   # Claude 판단 종목 수 늘리기
+  python main.py scan --no-ai               # Claude 판단 생략 (숫자만)
+  python main.py timing                     # 시장 신호: 지수 ETF 보유/현금, 바닥권 매수 적기
+  python main.py track                      # 지난 관심 종목·판단 점수의 실제 성과
+  python main.py analyze ORCL TTD           # 개별 종목 숫자 점검 (콘솔)
   python main.py holdings                   # 나무증권 보유 종목 점검 (콘솔, .env 필요)
-  python main.py timing                     # 시장 신호: 지수 ETF 보유/현금 판단
-  python main.py track                      # 지난 관심 종목의 실제 성과
+  python main.py momentum                   # 잔차 모멘텀 월간 후보 (콘솔, 20년간 S&P500 미달 · 참고용)
   python main.py market                     # 12개월 시장 수익률 분포 (콘솔)
-  python main.py backtest                   # 정량 전략 과거 성과 검증
+  python main.py forecast ORCL              # [실험용·미검증] Claude 3개월 가격 시나리오
+
+장기 검증은 research/ 스크립트 (README '20년 검증 결과' 참고).
 """
 from __future__ import annotations
 
@@ -46,6 +46,7 @@ def _print_forecast(args) -> None:
     from whale.forecast import price_outlooks
 
     tickers = list(dict.fromkeys(t.strip().upper().replace(".", "-") for t in args.tickers))
+    print("[실험용] 이 기능의 가격 시나리오와 매수·매도 판단은 과거 검증을 거치지 않았습니다. 참고로만 보세요.")
     print("최신 실적·공시 및 가격 가정 조사 중", flush=True)
     for outlook in price_outlooks(tickers, held=args.held, use_cache=not args.no_cache):
         print(f"\n{outlook['ticker']} · {outlook['action']}")
@@ -91,54 +92,6 @@ def _print_momentum(held: list[str], use_cache: bool) -> None:
         print("  시세 확인 보류  " + ", ".join(plan["pending"]))
 
 
-def _print_rebound(args) -> None:
-    import pandas as pd
-
-    from whale.rebound import FINAL_TARGET, HOLD_DAYS, PARTIAL_TARGET, RESEARCH_LIMIT, review, run_screen, select_candidates
-    from whale.rebound_evidence import describe_financials
-
-    rows, signal = run_screen(use_cache=not args.no_cache)
-    print(f"급락 반등 후보 · {signal} 미국장 종가 기준 · 실적 반영 후 {len(rows)}종목")
-    for row in (rows if args.no_ai else rows[:RESEARCH_LIMIT]):
-        print(f"  {row['ticker']:<6} {row['sector']} · ${row['price']:.2f} · 52주 고점 대비 "
-              f"{-row['drawdown']:.0%} · 거래량 흐름 {row['whale']:.1f}/40")
-        if pd.notna(row["actual"]) and pd.notna(row["est"]):
-            reported = row["when"].tz_convert("America/New_York").date()
-            print(f"    {reported} 발표 EPS ${row['actual']:.2f} · 컨센서스 ${row['est']:.2f}")
-        if row["filings"] is None:
-            print("    SEC 직접 조회 자료 없음")
-        if row["financials"]:
-            print("    SEC XBRL " + describe_financials(row["financials"]))
-        for filing in (row["filings"] or [])[:2]:
-            print(f"    {filing['published']} {filing['form']} {'·'.join(filing['items'])} {filing['url']}")
-    if args.no_ai or not rows:
-        return
-    checked = review(rows, signal)
-    selected = select_candidates(checked, args.slots)
-    print(f"\n공개 자료 검토 후 {len(selected)}/{args.slots}칸 · 전략 자금의 칸당 {1 / args.slots:.0%}")
-    if selected:
-        print(f"+50%에서 절반 · +100% 또는 최대 {HOLD_DAYS}거래일에 나머지 검토")
-    for row in checked:
-        if row["status"] != "통과":
-            print(f"  {row['ticker']} {row['status']} · {row['reason']}")
-            for source in row.get("references", [])[:1]:
-                print(f"    {source['title']} {source['url']}")
-    for row in selected:
-        price = row["price"]
-        levels = " / ".join(f"${row['scenarios'][case]['price']:.2f}" for case in ("bear", "base", "bull"))
-        catalyst = row["catalyst"]
-        print(f"  {row['ticker']} · 약세/기준/강세 {levels}")
-        print(f"    {catalyst['milestone_by']}까지 {catalyst['mechanism']}")
-        print(f"    강세 가정  {row['earnings_period']} · {_valuation_formula(row, 'bull')} · "
-              f"{row['scenarios']['bull']['reason']}")
-        print(f"    자금 점검  {row['financing']}")
-        print(f"    판단 철회 조건  {catalyst['invalidation']}")
-        print(f"    종가 기준 분할 목표  ${price * (1 + PARTIAL_TARGET):.2f} / ${price * (1 + FINAL_TARGET):.2f}")
-        shown = set()
-        for source in row["references"]:
-            if source["url"] not in shown:
-                print(f"    {source['title']} {source['url']}")
-                shown.add(source["url"])
 
 
 def _holdings(cfg: StrategyConfig, use_cache: bool) -> dict | None:
@@ -189,12 +142,12 @@ def _print_track(use_cache: bool) -> None:
         print("\n진행 중 (진입 후 현재까지):")
         for r in live.sort_values(["as_of", "rank"]).itertuples():
             print(f"  {r.as_of:%m-%d} {r.ticker:<6} {r.grade} {r.verdict or '-':<6} {r.days:>3}일 {r.ret_now:+7.1%} "
-                  f"(SPY {r.spy_now:+.1%}){' · 손절가 터치' if r.stopped else ''}")
+                  f"(SPY {r.spy_now:+.1%})")
 
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
-    p = argparse.ArgumentParser(description="미국주식 3개월 가격 전망과 매수·매도 판단")
+    p = argparse.ArgumentParser(description="미국주식 시장 신호 · 관심 종목 분석기")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     def common(sp):
@@ -219,7 +172,7 @@ def main() -> None:
     a.add_argument("tickers", nargs="+")
     common(a)
 
-    f = sub.add_parser("forecast", help="최신 실적·공시로 3개월 가격 범위와 매수·매도 판단")
+    f = sub.add_parser("forecast", help="[실험용·미검증] 최신 실적·공시로 3개월 가격 범위와 매수·매도 판단")
     f.add_argument("tickers", nargs="+")
     f.add_argument("--held", action="store_true", help="입력한 종목을 보유 중인 것으로 평가")
     f.add_argument("--no-cache", action="store_true", help="기준 종가를 새로 조회")
@@ -228,10 +181,6 @@ def main() -> None:
     m.add_argument("--held", nargs="+", default=[], metavar="TICKER", help="모멘텀 전략에 이미 보유 중인 종목")
     m.add_argument("--no-cache", action="store_true", help="구성 종목과 시세를 새로 조회")
 
-    r = sub.add_parser("rebound", help="저가 급락주에서 공개 촉매가 있는 2~3종목을 조사")
-    r.add_argument("--slots", type=int, choices=(2, 3), default=3)
-    r.add_argument("--no-ai", action="store_true", help="실적·SEC 직접 조회까지만 실행")
-    r.add_argument("--no-cache", action="store_true")
 
     h = sub.add_parser("holdings", help="나무증권 보유 종목 점검 (콘솔, 조회 전용)")
     common(h)
@@ -241,13 +190,6 @@ def main() -> None:
     tr = sub.add_parser("track", help="지난 추천의 실제 성과 채점 (콘솔)")
     tr.add_argument("--no-cache", action="store_true")
 
-    b = sub.add_parser("backtest", help="정량 점수 백테스트")
-    b.add_argument("--universe", default="sp1500")
-    b.add_argument("--period", default="3y")
-    b.add_argument("--top", type=int, default=10)
-    b.add_argument("--step", type=int, default=10, help="리밸런싱 간격(거래일)")
-    b.add_argument("--min-score", type=float, default=40.0, help="원점수(80점 만점) 최소치")
-    common(b)
 
     args = p.parse_args()
     if args.cmd == "forecast":
@@ -261,12 +203,6 @@ def main() -> None:
             m.exit(1, f"잔차 모멘텀 평가 불가. {exc}\n")
         return
 
-    if args.cmd == "rebound":
-        try:
-            _print_rebound(args)
-        except ValueError as exc:
-            r.exit(1, f"급락 반등 평가 불가. {exc}\n")
-        return
 
     if args.cmd == "market":
         from whale.outlook import market_baseline, market_return_history
@@ -343,21 +279,6 @@ def main() -> None:
         for r in analyze([t.upper().replace(".", "-") for t in args.tickers], cfg, use_cache=use_cache):
             report.print_detail(r)
 
-    elif args.cmd == "backtest":
-        from whale.backtest import run_backtest
-        from whale.data import download
-        tickers = load_universe(args.universe, cfg)
-        print(f"유니버스 {args.universe}: {len(tickers)}종목, 기간 {args.period}")
-        data = download(tickers, period=args.period, use_cache=use_cache)
-        res = run_backtest(data, cfg, step=args.step, top=args.top, min_score=args.min_score)
-        print(f"\n평가 {res['start']} ~ {res['end']} ({res['n_dates']}회, {res['n_tickers']}종목)")
-        sm = res["summary"].copy()
-        for c in ("mean", "median", "win_rate", "p10"):
-            sm[c] = sm[c].map(lambda x, c=c: f"{x:.1%}" if c == "win_rate" else f"{x:+.2%}", na_action="ignore")
-        sm["spy_excess"] = sm["spy_excess"].map(lambda x: f"{x * 100:+.2f}%p", na_action="ignore")
-        print(sm.to_string(index=False))
-        print("\n다음 거래일 시가 진입 기준. observed는 진입·종료 시세가 모두 있는 신호 수입니다.")
-        print("현재 상장 종목 기준이라 생존 편향이 있습니다.")
 
 
 if __name__ == "__main__":

@@ -2,11 +2,9 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from whale.backtest import run_backtest
 from whale.config import StrategyConfig
 from whale.indicators import compute_features, obv, rsi
 from whale.outlook import _market_returns, _monthly_close, market_baseline, real_price
-from whale.scenarios import historical_samples, scenarios_for, signal_windows, summarize_samples
 from whale.sector import market_breadth
 from whale.strategy import MIN_BARS, PriceScore, score_at, trade_plan
 
@@ -97,41 +95,8 @@ def test_trade_plan_sane():
     assert 0 < p["risk_pct"] <= 0.5
 
 
-def test_historical_samples_use_next_open_and_available_market_exit(monkeypatch):
-    dates = pd.bdate_range("2024-01-01", periods=MIN_BARS + 61)
-    i = MIN_BARS
-    benchmark = pd.DataFrame({"Open": 100.0, "Close": 104.0}, index=dates)
-    stock = pd.DataFrame({"Open": 50.0, "Close": 60.0}, index=dates).drop(dates[i + 60])
-    windows = signal_windows(benchmark)
-    assert windows[dates[i]][0] == dates[i + 1]
-    assert windows[dates[i]][1][1][1] == dates[i + 60]
-    assert all(len(exits) == 1 for _, exits in list(windows.values())[1:])
-
-    score = PriceScore(True, whale=40, bottom=24, metrics={"setup": "장기 바닥형"})
-    monkeypatch.setattr("whale.scenarios.score_at", lambda features, row, cfg: score)
-    observations = list(historical_samples(stock, stock, {dates[i]: windows[dates[i]]}, StrategyConfig()))
-    [(group, (signal_day, ret, beat_spy))] = observations
-    assert group == ("장기 바닥형", "A", 20)
-    assert signal_day == dates[i]
-    assert ret == pytest.approx(0.20)
-    assert beat_spy
 
 
-def test_scenario_summary_reports_dates_and_suppresses_thin_cohorts():
-    dates = pd.bdate_range("2024-01-01", periods=5)
-    summary = summarize_samples({
-        ("장기 바닥형", "A", 20): [(date, 0.15, True) for date in dates for _ in range(6)],
-        ("장기 바닥형", "A", 60): [(dates[0], 0.15, True)] * 30,
-    })
-    sample = summary[("장기 바닥형", "A", 20)]
-    assert sample["count"] == 30 and sample["n_dates"] == 5
-    assert sample["start"] == dates[0].date() and sample["end"] == dates[-1].date()
-    assert sample["median"] == 0.15 and sample["beat_spy"] == 1
-    assert "median" not in summary[("장기 바닥형", "A", 60)]
-    assert scenarios_for(summary, "장기 바닥형", "A")[20]["same_grade"]
-    fallback = scenarios_for(summary, "장기 바닥형", "B")
-    assert fallback[20]["median"] == 0.15 and not fallback[20]["same_grade"]
-    assert "median" not in fallback[60]
 
 
 def test_market_breadth_uses_same_trade_dates_and_counts_available_sectors():
@@ -145,23 +110,6 @@ def test_market_breadth_uses_same_trade_dates_and_counts_available_sectors():
     assert (breadth["sectors_ahead"], breadth["sectors_observed"], breadth["sectors_total"]) == (1, 2, 11)
 
 
-def test_backtest_keeps_ranked_signal_with_missing_exit(monkeypatch):
-    n = MIN_BARS + 10 + 61
-    spy = _frame(np.full(n, 110.0), 1e6, 1e6).assign(Open=100.0)
-    rank_one = _frame(np.full(n, 60.0), 1e6, 1e6).assign(Open=40.0).iloc[:-1]
-    rank_two = _frame(np.full(n, 70.0), 1e6, 1e6)
-
-    def score(features, i, cfg):
-        return PriceScore(True, whale=40 if features["close"].iat[i] == 60 else 35)
-
-    monkeypatch.setattr("whale.backtest.score_at", score)
-    summary = run_backtest({"SPY": spy, "A": rank_one, "B": rank_two}, StrategyConfig(), top=1,
-                           min_score=30)["summary"]
-    ranked = summary[summary["group"] == "전략 상위 1"].set_index("hold")
-    assert ranked.loc[20, "mean"] == pytest.approx(0.50)
-    assert ranked.loc[20, "spy_excess"] == pytest.approx(0.40)
-    assert ranked.loc[60, "signals"] == 1 and ranked.loc[60, "observed"] == 0
-    assert pd.isna(ranked.loc[60, "mean"])
 
 
 def test_market_windows_do_not_skip_missing_calendar_month():

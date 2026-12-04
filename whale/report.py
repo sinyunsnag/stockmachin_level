@@ -15,7 +15,6 @@ from docx.shared import Cm, Pt, RGBColor
 from rich.console import Console
 from rich.table import Table
 
-from .scenarios import HOLDS, MIN_SAMPLES, MIN_SIGNAL_DATES
 
 REPORT_DIR = Path(__file__).resolve().parent.parent / "reports"
 console = Console()
@@ -29,16 +28,6 @@ def _pct(x, d=0):
     return "-" if x is None or not np.isfinite(x) else f"{x:+.{d}%}"
 
 
-def _scenario_cells(sample: dict | None) -> tuple:
-    if not sample:
-        return "표본 부족", "0건"
-    match = "유형·등급 일치" if sample["same_grade"] else "유형만 일치"
-    context = [f"{sample['count']:,}건 · 신호일 {sample['n_dates']}일",
-               (f"{sample['start']:%y.%m.%d}~{sample['end']:%y.%m.%d}", GRAY)]
-    if "median" not in sample:
-        return ["표본 부족", (match, GRAY)], context
-    returns = " / ".join(_pct(sample[key], 1) for key in ("p10", "median", "p90"))
-    return [returns, (match, GRAY)], [f"{sample['beat_spy']:.0%}", *context]
 
 
 # ═════════════════════════════ 콘솔 ═════════════════════════════
@@ -65,13 +54,13 @@ def print_holdings(held: dict, ai: dict | None = None) -> None:
     revs = (ai or {}).get("holdings", {})
     tb = Table(title=f"보유 종목 점검 (계좌 {', '.join(held['accounts']) or '-'}, 평가액 ${held['total']:,.0f})")
     for c, j in [("종목", "left"), ("비중", "right"), ("평단", "right"), ("현재가", "right"), ("손익", "right"),
-                 ("고래", "right"), ("상태", "center"), ("Claude", "center"), ("점검 사항", "left")]:
+                 ("목표가90일", "center"), ("상태", "center"), ("Claude", "center"), ("점검 사항", "left")]:
         tb.add_column(c, justify=j, min_width=34 if c == "점검 사항" else None, no_wrap=c in ("상태", "손익"))
     for h in held["checks"]:
         r = h["analysis"] or {}
         st = "[red]점검 필요[/red]" if h["flags"] else "[green]유지[/green]"
         tb.add_row(f"{h['name'][:20]}\n[dim]{h['ticker']}[/dim]", f"{h['weight']:.0%}", f"{h['avg']:.2f}",
-                   f"{h['price']:.2f}", f"{h['pnl_pct']:+.1%}", f"{r['whale']:.0f}/40" if "whale" in r else "-",
+                   f"{h['price']:.2f}", f"{h['pnl_pct']:+.1%}", analyst_label(r.get("analyst")) if r else "-",
                    st, revs.get(h["ticker"], {}).get("verdict", "-"), "\n".join(h["flags"]) or "-")
     console.print(tb)
 
@@ -81,18 +70,19 @@ def print_detail(r: dict) -> None:
         console.print(f"[red]{r['ticker']}: {r['error']}[/red]")
         return
     m, p = r["metrics"], r["plan"]
-    console.print(f"[bold]{r['name']} ({r['ticker']})[/bold]  {r['sector_ko']} › {r['industry_ko']}  "
-                  f"[{m['setup']}]  등급 {r['grade']}  점수 {r['score']:.1f}/100")
+    console.print(f"[bold]{r['name']} ({r['ticker']})[/bold]  {r['sector_ko']} › {r['industry_ko']}  [{m['setup']}]  "
+                  f"가격 {m['price']:.2f} · 고점 대비 {-m['drawdown']:.0%} · 52주 범위 하위 {m['pos52']:.0%}")
     if not r["passed"]:
-        console.print(f"  [yellow]※ 스캔 필터 미통과: {r['fail_reason']}[/yellow]")
-    for s in r["reasons"]:
-        console.print(f"  [green]+[/green] {s}")
+        console.print(f"  [yellow]※ 바닥권 필터 미통과: {r['fail_reason']}[/yellow]")
+    a = r.get("analyst")
+    if a is not None:
+        flow = "90일간 의견 변경 없음 (관심 없음)" if not a["n"] else f"목표가 상향 {a['pt_up']} / 하향 {a['pt_down']}"
+        console.print(f"  증권사: {flow}")
     for s in r["early_pos"]:
         console.print(f"  [cyan]▲[/cyan] {s}")
-    for s in r["warnings"] + r["early_neg"]:
+    for s in r["early_neg"]:
         console.print(f"  [red]![/red] {s}")
-    console.print(f"  ▶ {p['entry_type']}: {p['entry']:.2f} | 손절 {p['stop']:.2f} ({-p['risk_pct']:.1%}) | "
-                  f"목표 {p['target1']:.2f} / {p['target2']:.2f}\n")
+    console.print(f"  ▶ 매도 기준: +50% ({p['target50']:.2f}) 도달 시 매도, 아니면 1년 뒤 정리 · 판단 점수 1~2점이면 정리\n")
 
 
 # ═════════════════════════════ Word 도우미 ═════════════════════════════
@@ -301,14 +291,14 @@ def _holdings_section(doc: "Doc", held: dict, revs: dict) -> None:
         rows.append([[h["name"][:28], (h["ticker"], GRAY)], h.get("sector_ko") or "-", f"{h['weight']:.0%}",
                      f"{h['avg']:.2f}", f"{h['price']:.2f}",
                      (f"{h['pnl_pct']:+.1%}", FILL_GOOD if h["pnl_pct"] > 0 else FILL_BAD),
-                     f"{r['whale']:.0f}/40" if "whale" in r else "-",
+                     analyst_label(r.get("analyst")) if r else "-",
                      ("점검 필요", FILL_BAD) if h["flags"] else ("유지", FILL_GOOD),
                      (v or "-", HOLD_FILL.get(v))])
-    doc.table(["종목", "섹터", "비중", "평단", "현재가", "손익", "고래", "정량 점검", "Claude"], rows,
+    doc.table(["종목", "섹터", "비중", "평단", "현재가", "손익", "목표가 90일", "정량 점검", "Claude"], rows,
               [22, 11, 7, 9, 9, 9, 8, 12, 13], [L, L, R, R, R, R, R, C, C])
-    doc.note("정량 점검 '점검 필요' 조건: 평단 대비 -15% 이하, 주도 섹터 안 단독 급락, 이익 전망 하향, "
-             "거래량상 매도 우위(고래 12/40 미만이면서 고점 대비 -15% 이상), 단일 종목 비중 25% 이상. "
-             "고래 점수는 0~40이며 높을수록 매집 우위입니다.")
+    doc.note("정량 점검 '점검 필요' 조건: 증권사 목표가 하향 우세 또는 90일간 의견 변경 없음, 이익 전망 하향, "
+             "단일 종목 비중 25% 이상. 손절선·고래 점수는 20년 검증에서 근거가 없어 쓰지 않습니다. "
+             "최종 판단은 Claude 보유 점검(보유 유지·비중 축소·매도 검토)과 내 판단으로 합니다.")
     sec = Counter()
     for h in held["checks"]:
         sec[h.get("sector_ko") or "-"] += h["weight"]
@@ -339,7 +329,8 @@ def _holdings_section(doc: "Doc", held: dict, revs: dict) -> None:
                 doc.bullet(" · ".join(rev["key_dates"]), label="일정")
             doc.sources(rev.get("sources"), limit=4)
         if r.get("plan"):
-            doc.note(f"기술적 손절선(20일 저점·2.5ATR 기준): {r['plan']['stop']:.2f}")
+            doc.note(f"매도 기준 참고: 판단 점수 1~2점으로 하락하거나 해결 경로가 틀린 것으로 확인되면 정리 · 바닥권 매수분은 "
+                     f"+50%({r['plan']['target50']:.2f}) 또는 1년")
 
 
 def _timing_section(doc: "Doc", t: dict) -> None:
@@ -384,7 +375,7 @@ def _short_section(doc: "Doc", shorts: list[dict], revs: dict, ranked: dict | No
     if not shorts:
         return
     from .judgment import LABEL
-    doc.h("4.7 단기 상승 후보 (바닥권과 무관, 1~3개월)", 2)
+    doc.h("4.5 단기 상승 후보 (바닥권과 무관, 1~3개월)", 2)
     doc.p("S&P1500 전체에서 지금 움직이는 종목(시장과 무관한 꾸준한 상승, 최근 뉴스성 급등, 증권사 목표가 상향)을 추리고, "
           "Claude 가 앞으로 1~3개월 촉매·반영 여부를 조사해 점수를 매깁니다. 추리기 기준은 20년 검증에서 단독 효과가 "
           "약했으므로 최종 판단은 점수와 근거로 하세요.")
@@ -547,19 +538,20 @@ def build_report(picks: list[dict], stats: dict, outlook: dict, ai: dict, univer
         doc.note("Claude 분석이 실행되지 않았습니다 (Claude Code CLI·API 키 없음, data/ai 결과 파일 없음).")
 
     # 3. 추천 종목
-    doc.h("4. 관심 종목 (참고용)", 1)
-    doc.h("4.1 선정 방법", 2)
+    doc.h("4. 관심 종목", 1)
+    doc.h("4.1 고르는 방법: 숫자로 추리고 판단으로 고른다", 2)
     for label, text in [
-        ("바닥권 필터", "52주 고점 대비 -35% 이상 하락, 52주 범위 하위 50%, 최근 10거래일 내 신저가 없음, 50일 평균 거래대금 $5M 이상"),
-        ("고래 매집 50%", "A/D 라인 순매집, CMF(20), OBV 순매수 거래량, 상승일/하락일 거래량 비율"),
-        ("바닥 성숙·할인 37.5%", "52주 신저가 이후 경과일, 고점 대비 할인 폭"),
-        ("변동성 수축 12.5%", "ATR10/ATR50 — 매도 물량 소진, 하방 꼬리위험 감소"),
-        ("셋업 유형", "장기 바닥형(52주 저점 대비 +30% 이내, 가장 안정적) · 중간형 · 급등 후 조정형(+60% 초과, 변동성 큼)"),
+        ("① 바닥권 필터", "S&P1500 중 52주 고점 대비 -35% 이상 하락, 52주 범위 하위 50%, 최근 10거래일 신저가 없음, 주가 $3·거래대금 $5M 이상 (가격 상한 없음)"),
+        ("② 움직임 순위", "필터 통과 종목끼리 변동성·하락폭·저점 대비 반등·최근 약세 등 12개 요인 순위 → 상위 20개. 크게 오를 확률과 크게 빠질 확률이 함께 높음"),
+        ("③ 참고 신호", "증권사 목표가 90일 흐름(상향 우세가 더 좋았음, 연도별 편차 큼), 최근 거래량 급등, 이익 전망 변화, 13D"),
+        ("④ Claude 판단", "상위 종목의 하락 원인·해결 경로·시점·악재를 조사 → 후보끼리 비교해 1~5점 (회계·상장유지·파산·대규모 희석은 최대 2점)"),
+        ("⑤ 내 판단", "data/my_judgment.csv 점수가 있으면 우선. 최종 순위 = 판단 점수, 같으면 움직임 순"),
+        ("⑥ 시기", "바닥권 매수는 시장이 하락 추세이거나 막 상승 전환했을 때. 상승 지속기에는 지수보다 1년 중앙값 -10%p (20년 검증)"),
+        ("⑦ 매도", "+50% 도달 시 매도, 아니면 1년 뒤 정리. 판단 점수가 1~2점으로 떨어지면 정리. 기계적 손절은 쓰지 않음(20년 검증에서 수익을 깎음)"),
     ]:
         doc.bullet(text, label=label)
-    doc.note("20년 검증(2005~2024.9, 과거 시점 지수 구성 종목, 가격 상한 없음, 60일 보유): 고래 점수 상위 10종목 +2.4% vs "
-             "S&P500 +2.6% vs 바닥권 전체 +3.1%. 고래 점수로 고르는 초과수익은 없었습니다(95% 구간 -2.5%~+2.4%). "
-             "그래서 목록은 '크게 움직일 가능성' 순으로 정렬합니다.")
+    doc.note("고래 매집 점수는 20년 검증(2005~2024.9)에서 초과수익이 없어(상위 10종목 +2.4% vs S&P500 +2.6% vs 바닥권 전체 +3.1%) "
+             "정렬에 쓰지 않습니다. 판단 점수는 과거 검증이 불가능해 성과 추적으로 확인합니다.")
 
     from .judgment import LABEL, apply as judge
     final = judge(final, stocks_ai, ai.get("rank"))
@@ -606,55 +598,15 @@ def build_report(picks: list[dict], stats: dict, outlook: dict, ai: dict, univer
              "판단 점수는 과거 검증이 불가능해 성과 추적으로만 확인합니다. Claude 판정은 상위 종목만 점검.")
     _track_block(doc, track)
 
-    if any("scenarios" in r for r in final):
-        doc.h("4.3 유사 종목 신호의 과거 성과", 2)
-        doc.p("같은 유니버스에서 바닥 유형·등급이 일치한 신호를 우선 사용하고, 표본이 부족하면 같은 유형의 전체 등급을 사용합니다. "
-              "10거래일 간격으로 신호를 골라 다음 거래일 시가부터 보유 종료일 종가까지 계산합니다.")
-        rows = []
-        for r in final:
-            row = [r["ticker"]]
-            for hold in HOLDS:
-                row.extend(_scenario_cells(r.get("scenarios", {}).get(hold)))
-            rows.append(row)
-        doc.table(["티커", "20일 하위10% / 중앙 / 상위10%", "20일 SPY 초과 비율 · 표본",
-                   "60일 하위10% / 중앙 / 상위10%", "60일 SPY 초과 비율 · 표본"],
-                  rows, [10, 23, 22, 23, 22], [L, R, R, R, R])
-        doc.note(f"하위·상위 10%는 각각 수익률 분포의 10·90번째 백분위입니다. 기간별 {MIN_SAMPLES}건·"
-                 f"{MIN_SIGNAL_DATES}일 이상의 신호가 있을 때 수익률을 표시합니다. "
-                 "표본 기간은 신호일 기준이며 종목이나 보유 구간이 중복될 수 있습니다. 거래비용과 생존 편향의 영향이 있습니다.")
-
-    doc.h("4.4 선행 신호 (뉴스보다 먼저 움직이는 데이터)", 2)
-    doc.p("애널리스트 이익 전망 변화(학계에서 반복 확인된 이익 수정 모멘텀)와 SEC 13D 공시(경영 참여 목적 5% 이상 지분, "
-          "백테스트상 큰 상승 확률↑)만 씁니다. 점수에는 넣지 않고 경고·참고로만 표시합니다.")
-
-    def interp(r):
-        if r["early_neg"] and not r["early_pos"]:
-            return ("주의", FILL_BAD)
-        if r["early_pos"] and not r["early_neg"]:
-            return ("긍정", FILL_GOOD)
-        return ("혼재", FILL_WARN) if r["early_pos"] else "-"
-    rows = []
-    for r in final:
-        e = r.get("early_raw", {})
-        e90 = e.get("eps_90d")
-        rows.append([f"{r['ticker']}", (_pct(e90), FILL_GOOD if (e90 or 0) >= .1 else FILL_BAD if (e90 or 0) <= -.1 else None),
-                     f"{e.get('rev_up30', '-')} / {e.get('rev_dn30', '-')}",
-                     "있음" if e.get("f13d_new", 0) + e.get("f13d_amend", 0) else "-", interp(r)])
-    doc.table(["티커", "이익 전망 90일 변화", "30일 상향 / 하향 (명)", "13D 공시 (90일)", "해석"], rows,
-              [14, 22, 24, 20, 20], [L, R, C, C, C])
-
-    doc.h("4.5 종목별 상세", 2)
+    doc.h("4.3 종목별 상세", 2)
     for n, r in enumerate(final, 1):
         rev = stocks_ai.get(r["ticker"])
         if n > 10 and not rev:
             break
         m, p = r["metrics"], r["plan"]
         doc.h(f"{n}. {r['name']} ({r['ticker']}) — {r['sector_ko']} › {r['industry_ko']}", 3)
-        doc.p((f"{m['setup']} · 등급 {r['grade']} · 점수 {r['score']:.1f}", {"bold": True}),
-              f"  (고래 {r['whale']:.1f}/40 · 바닥 {r['bottom']:.1f}/30 · 수축 {r['vcp']:.1f}/10 원점수) · "
-              f"가격 {m['price']:.2f} · 52주 {m['l52']:.2f}~{m['h52']:.2f} · 고점 대비 {-m['drawdown']:.0%}")
-        for s in r["reasons"]:
-            doc.bullet(s, label="매집·바닥", label_color=GREEN)
+        doc.p((f"움직임 {r.get('move_band', '-')} · 증권사 목표가 90일 {analyst_label(r.get('analyst'))}", {"bold": True}),
+              f"  · 가격 {m['price']:.2f} · 52주 {m['l52']:.2f}~{m['h52']:.2f} · 고점 대비 {-m['drawdown']:.0%} · {m['setup']}")
         for s in r["early_pos"]:
             doc.bullet(s, label="선행", label_color=BLUE)
         for s in r["warnings"] + r["early_neg"]:
@@ -679,9 +631,9 @@ def build_report(picks: list[dict], stats: dict, outlook: dict, ai: dict, univer
             if rev.get("key_dates"):
                 doc.bullet(" · ".join(rev["key_dates"]), label="일정")
             doc.sources(rev.get("sources"), limit=5)
-        para = doc.p(("매매 계획  ", {"bold": True}),
-                     f"{p['entry_type']} {p['entry']:.2f} → 손절 {p['stop']:.2f} ({-p['risk_pct']:.1%}) → "
-                     f"목표 {p['target1']:.2f} / {p['target2']:.2f}", after=10)
+        para = doc.p(("매도 기준  ", {"bold": True}),
+                     f"+50% ({p['target50']:.2f}) 도달 시 매도, 아니면 1년 뒤 정리 · 판단 점수가 1~2점으로 떨어지거나 "
+                     "해결 경로가 틀린 것으로 확인되면 정리", after=10)
         pPr = para._p.get_or_add_pPr()
         shd = OxmlElement("w:shd")
         shd.set(qn("w:val"), "clear")
@@ -689,7 +641,7 @@ def build_report(picks: list[dict], stats: dict, outlook: dict, ai: dict, univer
         pPr.append(shd)
 
     if excluded:
-        doc.h("4.6 Claude 점검에서 제외된 종목", 2)
+        doc.h("4.4 Claude 점검에서 제외된 종목", 2)
         for r in excluded:
             rev = stocks_ai[r["ticker"]]
             doc.bullet(f"{rev['summary']} (치명적 위험: {'; '.join(rev.get('fatal_risks', [])) or '-'})",
@@ -703,20 +655,19 @@ def build_report(picks: list[dict], stats: dict, outlook: dict, ai: dict, univer
 
     # 5. 검증 근거
     doc.h(f"{6 if held else 5}. 이 리포트의 근거와 한계", 1)
-    doc.table(["항목", "사용 여부", "근거"], [
-        ["고래 매집·바닥 성숙·변동성 수축 점수", ("정렬용", FILL_WARN), "최근 2년에만 효과. 2005~2024년 20년 검증에서는 초과수익 없음"],
-        ["손절 -15%·목표가 2R", ("위험 관리", FILL_WARN), "20년 검증: 평균 수익 +3.1%→+1.6%로 감소, 대신 하위10% 손실 -35%→-15%"],
-        ["시장 지표 6개", ("과거 비교", FILL_WARN), "지표별 역사적 분위의 이후 12개월 수익률"],
-        ["주도 섹터 내 단독 급락 경고", ("경고", FILL_GOOD), "두 계산법 모두 하위10% 손실 최대"],
-        ["애널리스트 이익 전망 변화", ("참고·경고", FILL_WARN), "학계 근거 강함, 과거 데이터 없어 자체 검증 불가"],
-        ["13D 공시", ("참고", FILL_WARN), "큰 상승 확률↑, 승률 개선은 없음 (표본 23종목)"],
-        ["Claude 뉴스·공시 점검", ("제외 필터·해설", FILL_WARN), "백테스트 불가 — 치명적 악재 확인 시에만 제외"],
-        ["섹터 방향 예측, 13G, 위키피디아 관심도, VIX·신용스프레드·금리차", ("제외", FILL_BAD),
-         "백테스트에서 효과 없음 또는 기간별로 결과가 뒤집힘"],
-        ["기관 13F·내부자 수급, 옵션·공매도·개인 여론", ("제외", FILL_BAD), "과거 데이터가 없어 검증 불가"],
+    doc.table(["항목", "쓰는 곳", "근거"], [
+        ["시장 추세 규칙 (10개월선 + 12개월 수익)", ("시장 신호", FILL_GOOD), "1927~2026 세 구간 모두 최대 낙폭을 절반 안팎으로 줄임"],
+        ["시장 국면별 바닥권 매수 시기", ("매수 시기", FILL_GOOD), "2005~2025: 하락·전환기 +5~9%p, 상승 지속기 -10%p (S&P500 대비 1년 중앙값)"],
+        ["움직임 점수", ("후보 정렬", FILL_WARN), "2016~2025 검증: +50% 도달 확률 10년 모두 ↑, 반토막 확률도 ↑"],
+        ["증권사 목표가 흐름", ("참고", FILL_WARN), "학습(2012~17)·검증(2018~25) 모두 상향 우세가 더 좋았음, 연도별 편차 큼"],
+        ["매도 기준 (+50% 또는 1년)", ("매도", FILL_WARN), "20년 검증에서 보통의 결과(중앙값)가 가장 좋았음"],
+        ["Claude·내 판단 점수", ("최종 순위", FILL_WARN), "과거 검증 불가 → 성과 추적으로 확인 중"],
+        ["시장 지표 6개 (호황 지표)", ("시장 전망 참고", FILL_WARN), "100년 검증, 1년 설명력 2~4% (약함)"],
+        ["고래 매집 점수, 손절, 재무·내부자·증자·매출 추세, 섹터 단독 급락", ("쓰지 않음", FILL_BAD),
+         "20년 검증에서 효과 없음 또는 기간별로 뒤집힘"],
     ], [38, 16, 46], [L, C, L])
     for s in ["모든 수치는 과거 평균이며 미래 수익을 보장하지 않습니다. 같은 조건에서도 결과의 편차가 큽니다.",
-              "바닥권 종목은 60일 하위 10% 결과가 -20~-25%입니다. 손절가 이탈 시 기계적으로 정리하세요.",
+              "바닥권 종목은 1년 안에 반토막을 경험할 확률이 15~28%입니다. 여러 종목에 나누고 한 종목 비중을 작게 두세요.",
               "데이터: Yahoo Finance, SEC EDGAR, FRED, Ken French 데이터 라이브러리, Shiller, Wikipedia, Anthropic Claude(웹 검색).",
               "본 문서는 데이터 기반 스크리닝 결과이며 매수·매도 권유가 아닙니다. 투자 판단과 책임은 투자자 본인에게 있습니다."]:
         doc.bullet(s)

@@ -1,19 +1,13 @@
-"""섹터 상대강도와 시장 참여도.
+"""시장 참여도 (SPY 200일선 격차, 동일가중 RSP/SPY, 63일간 SPY 를 앞선 섹터 수) — 리포트 2장 참고 정보.
 
-RS = 동일가중 섹터 ETF / SPY.  RS 수준 = RS / RS 63일 평균 - 1,  RS 모멘텀 = RS 수준의 10일 변화.
-수준 > 0 이고 모멘텀 > 0 이면 '주도'.
-
-백테스트(2024-10~2026-09)에서 섹터 국면 자체는 종목 수익을 일관되게 예측하지 못했다.
-두 계산법(구성종목 동일가중 / 섹터 ETF) 모두에서 일관된 결과는 하나뿐:
-주도 섹터인데 혼자 크게 빠진 종목은 60일 하위10% 손실이 약 -30%로 가장 컸다 (다른 국면 -21~-23%).
-→ 섹터 강세와 무관한 회사 고유 악재일 가능성이 높으므로 경고로 표시한다.
+예전의 "주도 섹터 안 단독 급락" 경고는 2년 자료에서만 통했고 20년 검증(research/rebound.py, 혼자 빠진 정도)에서
+효과가 없어 제거했다.
 """
 from __future__ import annotations
 
 import numpy as np
 import pandas as pd
 
-from .gics_ko import sector_ko
 
 EQUAL_WEIGHT = "RSP"
 SECTOR_ETF = {
@@ -51,28 +45,3 @@ def market_breadth(data: dict[str, pd.DataFrame]) -> dict:
         sectors_total=len(SECTOR_ETF),
     )
 
-
-def leading_sectors(data: dict[str, pd.DataFrame]) -> dict[str, dict]:
-    """{GICS 섹터: {leading: bool, r3m: float}} — data 에 SECTOR_ETF 와 SPY 시세 필요."""
-    spy = data["SPY"]["Close"]
-    out = {}
-    for sec, etf in SECTOR_ETF.items():
-        if etf not in data:
-            continue
-        idx = data[etf]["Close"].dropna()
-        if len(idx) < 80:
-            continue
-        rs = idx / spy.reindex(idx.index).ffill()
-        lvl = rs / rs.rolling(63).mean() - 1
-        mom = lvl - lvl.shift(10)
-        out[sec] = dict(leading=bool(lvl.iloc[-1] > 0 and mom.iloc[-1] > 0),
-                        r3m=float(idx.iloc[-1] / idx.iloc[-64] - 1), sector_ko=sector_ko(sec))
-    return out
-
-
-def lone_faller_warning(sector: str | None, drawdown: float, sectors: dict) -> str | None:
-    s = sectors.get(sector or "")
-    if s and s["leading"] and np.isfinite(drawdown) and drawdown >= 0.35:
-        return (f"섹터({s['sector_ko']})는 시장 대비 강세인데 이 종목만 고점 대비 {-drawdown:.0%} — "
-                "회사 고유 악재 가능성. 백테스트상 큰 손실 위험이 가장 큰 유형이므로 실적·공시 확인 필요")
-    return None
